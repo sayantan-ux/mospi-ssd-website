@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "serve exact-site -l 3000",
+    "build": "node scripts/build-static.mjs",
+    "build:next": "next build",
+    "start": "serve out -l 3000",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
@@ -21,6 +22,7 @@
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.1",
     "eslint-config-next": "16.4.6",
+    "serve": "^14.2.5",
     "tailwindcss": "4.3.5",
     "typescript": "^5.9.3"
   }

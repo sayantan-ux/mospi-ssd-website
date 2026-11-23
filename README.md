@@ -1,4 +1,19 @@
-# MoSPI SSD website: Codex handoff pack
+# MoSPI SSD website
+
+The default site is now the exact, self-contained Claude prototype supplied on 24 November 2026.
+
+## Run the exact site
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` copies the byte-identical prototype to `out/index.html` for Netlify deployment. The source artifact is `exact-site/index.html`.
+
+The earlier Next.js implementation remains under `app/`, `components/`, and `lib/` for a future component migration. Run it with `npm run build:next`. It is intentionally not the default build because it does not yet match the supplied prototype exactly.
+
+## Original handoff notes
 
 Everything needed to rebuild the approved prototype as a production website with OpenAI Codex.
 
