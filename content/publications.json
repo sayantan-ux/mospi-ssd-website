@@ -1,0 +1,200 @@
+[
+  {
+    "id": "pub-env-strategy-2026",
+    "division": "env",
+    "type": "Strategy",
+    "year": 2026,
+    "title": "Strategy for Environmental-Economic Accounts in India 2026-2030",
+    "meta": [
+      "7 October 2026"
+    ],
+    "coverImage": "img/env_mangrove.jpg"
+  },
+  {
+    "id": "pub-brics-jsp-2026",
+    "division": "brics",
+    "type": "Joint publication",
+    "year": 2026,
+    "title": "BRICS Joint Statistical Publication 2026 (Draft)",
+    "meta": [
+      "3 August 2026"
+    ],
+    "coverImage": "img/brics_hero.jpg"
+  },
+  {
+    "id": "pub-brics-snapshot-2026",
+    "division": "brics",
+    "type": "Joint publication",
+    "year": 2026,
+    "title": "Snapshot BRICS JSP 2026",
+    "meta": [
+      "3 August 2026"
+    ],
+    "coverImage": "img/brics_conf_b.jpg"
+  },
+  {
+    "id": "pub-sdg-nif-report-2026",
+    "division": "sdg",
+    "type": "Report",
+    "year": 2026,
+    "title": "SDG-NIF Progress Report 2026",
+    "meta": [
+      "29 June 2026"
+    ],
+    "coverImage": "img/sdg_wind.jpg"
+  },
+  {
+    "id": "pub-sdg-data-snapshot-2026",
+    "division": "sdg",
+    "type": "Handbook",
+    "year": 2026,
+    "title": "Data Snapshot on SDG-NIF Progress Report 2026",
+    "meta": [
+      "29 June 2026"
+    ],
+    "coverImage": "img/sdg_school.jpg"
+  },
+  {
+    "id": "pub-sdg-nif-2026",
+    "division": "sdg",
+    "type": "Framework",
+    "year": 2026,
+    "title": "SDG National Indicator Framework 2026, with Metadata",
+    "meta": [
+      "29 June 2026"
+    ],
+    "coverImage": "img/sdg_water.jpg"
+  },
+  {
+    "id": "pub-sws-wmi-2025",
+    "division": "sws",
+    "type": "Compendium",
+    "year": 2026,
+    "title": "Women and Men in India 2025",
+    "meta": [
+      "29 April 2026"
+    ],
+    "coverImage": "img/sws_stem.jpg"
+  },
+  {
+    "id": "pub-sdg-planet-in-focus",
+    "division": "sdg",
+    "type": "Bulletin",
+    "year": 2026,
+    "title": "Planet in Focus: SDG Bulletin",
+    "meta": [
+      "18 March 2026"
+    ],
+    "coverImage": "img/env_pond.jpg"
+  },
+  {
+    "id": "pub-sdg-prosperity",
+    "division": "sdg",
+    "type": "Bulletin",
+    "year": 2026,
+    "title": "Delivering Prosperity at Scale: SDG Bulletin",
+    "meta": [
+      "18 March 2026"
+    ],
+    "coverImage": "img/sws_farmer.jpg"
+  },
+  {
+    "id": "pub-env-pollination",
+    "division": "env",
+    "type": "Explainer",
+    "year": 2026,
+    "title": "Explainer Series: Pollination Services",
+    "meta": [
+      "18 March 2026"
+    ],
+    "coverImage": "img/env_bee.jpg"
+  },
+  {
+    "id": "pub-sws-children-2025",
+    "division": "sws",
+    "type": "Compendium",
+    "year": 2025,
+    "title": "Children in India 2025",
+    "meta": [
+      "25 September 2025"
+    ],
+    "coverImage": "img/sdg_school.jpg"
+  },
+  {
+    "id": "pub-env-envistats-2025",
+    "division": "env",
+    "type": "Compendium",
+    "year": 2025,
+    "title": "EnviStats India 2025: Environment Statistics",
+    "meta": [
+      "5 June 2025"
+    ],
+    "coverImage": "img/env_hero.jpg"
+  },
+  {
+    "id": "pub-brics-statement-2025",
+    "division": "brics",
+    "type": "Statement",
+    "year": 2025,
+    "title": "Joint Statement of the Heads of BRICS NSOs",
+    "meta": [
+      "June 2025"
+    ],
+    "coverImage": "img/brics_conf.jpg"
+  },
+  {
+    "id": "pub-env-envistats-2024",
+    "division": "env",
+    "type": "Accounts",
+    "year": 2024,
+    "title": "EnviStats India 2024: Environment Accounts",
+    "meta": [
+      "30 September 2024"
+    ],
+    "coverImage": "img/env_pond.jpg"
+  },
+  {
+    "id": "pub-sws-youth-2022",
+    "division": "sws",
+    "type": "Compendium",
+    "year": 2022,
+    "title": "Youth in India 2022",
+    "meta": [
+      "2022"
+    ],
+    "coverImage": "img/sws_youth.jpg"
+  },
+  {
+    "id": "pub-brics-jsp-2021",
+    "division": "brics",
+    "type": "Joint publication",
+    "year": 2021,
+    "title": "BRICS Joint Statistical Publication 2021",
+    "meta": [
+      "28 October 2021"
+    ],
+    "coverImage": "img/sdg_hero.jpg"
+  },
+  {
+    "id": "pub-sws-disability-2021",
+    "division": "sws",
+    "type": "Compendium",
+    "year": 2021,
+    "title": "Persons with Disabilities in India: A Statistical Profile 2021",
+    "meta": [
+      "2021"
+    ],
+    "coverImage": "img/sws_disab.jpg"
+  },
+  {
+    "id": "pub-sws-elderly-2021",
+    "division": "sws",
+    "type": "Compendium",
+    "year": 2021,
+    "title": "Elderly in India 2021",
+    "meta": [
+      "2021"
+    ],
+    "coverImage": "img/sws_elderly.jpg"
+  }
+]

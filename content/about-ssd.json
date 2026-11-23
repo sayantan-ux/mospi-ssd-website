@@ -1,0 +1,63 @@
+{
+  "title": "Social Statistics Division",
+  "kicker": "National Statistics Office · MoSPI",
+  "lead": "Coordinating India’s social, environment and multi-domain statistics, across four divisions.",
+  "statement": "We bring together India’s social, environmental and international statistics, so the country can plan with evidence.",
+  "statementNote": "Draft copy written for the prototype. Needs approval.",
+  "mandate": "SSD is responsible for coordinating development of social, environment and multi-domain statistics. One of its major activities is the development of the National Indicator Framework (NIF) for facilitating the monitoring of Sustainable Development Goals (SDGs) at national and subnational level. The division also develops the methodology and compiles environment accounts using the UN System of Environmental Economic Accounting (UN SEEA) framework, and environment statistics using the UN Framework for Development of Environment Statistics (UN FDES, 2013).",
+  "frameworks": [
+    {
+      "code": "NIF",
+      "name": "Sustainable Development Goals"
+    },
+    {
+      "code": "UN SEEA",
+      "name": "Environment accounts"
+    },
+    {
+      "code": "UN FDES 2013",
+      "name": "Environment statistics"
+    }
+  ],
+  "whereWeSit": [
+    "Ministry of Statistics and Programme Implementation",
+    "National Statistics Office",
+    "Central Statistics wing",
+    "Social Statistics Division"
+  ],
+  "facts": [
+    {
+      "label": "Divisions",
+      "value": "4"
+    },
+    {
+      "label": "Based at",
+      "value": "Khurshid Lal Bhawan, New Delhi"
+    }
+  ],
+  "contact": {
+    "email": "cso.ssd-mospi@gov.in",
+    "address": "Social Statistics Division, National Statistics Office, Khurshid Lal Bhawan, Janpath, New Delhi 110001",
+    "responseTime": "Within five working days"
+  },
+  "nodalOfficers": [
+    {
+      "name": "Dr. Ziaul Haque",
+      "designation": "Director",
+      "email": "dir1.ssdiv@mospi.gov.in",
+      "address": "Social Statistics Division, Room no 524, Khurshid Lal Bhawan, New Delhi"
+    },
+    {
+      "name": "Ms. Saumya Sakshi",
+      "designation": "Joint Director",
+      "email": "dir3.ssdiv@mospi.gov.in",
+      "address": "Social Statistics Division, Room No. 515, Khurshid Lal Bhawan, New Delhi 110001"
+    },
+    {
+      "name": "Ms. Kirti Nandkishor Gaikwad",
+      "designation": "Director",
+      "email": "dir5-ssdiv@mospi.gov.in",
+      "address": "Social Statistics Division, Room No. 109, Khurshid Lal Bhawan, New Delhi 110001"
+    }
+  ]
+}

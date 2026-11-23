@@ -1,0 +1,2256 @@
+[
+  {
+    "id": "pub-sdg-nif-report-2026",
+    "d": "sdg",
+    "n": "SDG-NIF Progress Report 2026",
+    "c": [
+      {
+        "n": "Goal 1 · No Poverty",
+        "t": [
+          [
+            "1.1.1",
+            "Proportion of population living below the national poverty line"
+          ],
+          [
+            "1.2.2",
+            "Proportion of population living in multidimensional poverty"
+          ],
+          [
+            "1.3.1",
+            "Proportion of population covered by social protection floors"
+          ],
+          [
+            "1.4.1",
+            "Proportion of households with access to basic services"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 2 · Zero Hunger",
+        "t": [
+          [
+            "2.1.1",
+            "Proportion of beneficiaries covered under the National Food Security Act"
+          ],
+          [
+            "2.2.1",
+            "Proportion of children under 5 years who are stunted"
+          ],
+          [
+            "2.2.2",
+            "Proportion of children under 5 years who are wasted"
+          ],
+          [
+            "2.3.1",
+            "Agricultural productivity of rice and wheat"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 3 · Good Health and Well-being",
+        "t": [
+          [
+            "3.1.1",
+            "Maternal mortality ratio"
+          ],
+          [
+            "3.2.1",
+            "Under-five mortality rate"
+          ],
+          [
+            "3.2.2",
+            "Neonatal mortality rate"
+          ],
+          [
+            "3.b.1",
+            "Proportion of children aged 12 to 23 months fully immunised"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 4 · Quality Education",
+        "t": [
+          [
+            "4.1.1",
+            "Gross enrolment ratio in higher secondary education"
+          ],
+          [
+            "4.3.1",
+            "Gross enrolment ratio in higher education"
+          ],
+          [
+            "4.6.1",
+            "Literacy rate of youth aged 15 to 24 years"
+          ],
+          [
+            "4.a.1",
+            "Proportion of schools with access to electricity"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 5 · Gender Equality",
+        "t": [
+          [
+            "5.5.1",
+            "Proportion of seats held by women in Parliament"
+          ],
+          [
+            "5.5.2",
+            "Proportion of women in managerial positions"
+          ],
+          [
+            "5.b.1",
+            "Proportion of women who own a mobile phone"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 6 · Clean Water and Sanitation",
+        "t": [
+          [
+            "6.1.1",
+            "Proportion of population using safely managed drinking water"
+          ],
+          [
+            "6.2.1",
+            "Proportion of population using safely managed sanitation"
+          ],
+          [
+            "6.3.1",
+            "Proportion of wastewater safely treated"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 7 · Affordable and Clean Energy",
+        "t": [
+          [
+            "7.1.1",
+            "Proportion of households with access to electricity"
+          ],
+          [
+            "7.1.2",
+            "Proportion of population with primary reliance on clean fuels"
+          ],
+          [
+            "7.2.1",
+            "Share of renewable energy in total installed capacity"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 8 · Decent Work and Economic Growth",
+        "t": [
+          [
+            "8.1.1",
+            "Annual growth rate of real GDP per capita"
+          ],
+          [
+            "8.5.2",
+            "Unemployment rate"
+          ],
+          [
+            "8.10.1",
+            "Number of bank branches per 100,000 adults"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 9 · Industry, Innovation and Infrastructure",
+        "t": [
+          [
+            "9.1.1",
+            "Proportion of rural population within 2 km of an all-season road"
+          ],
+          [
+            "9.2.1",
+            "Manufacturing value added as a proportion of GDP"
+          ],
+          [
+            "9.c.1",
+            "Proportion of population covered by a mobile network"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 10 · Reduced Inequalities",
+        "t": [
+          [
+            "10.1.1",
+            "Growth in household expenditure per capita among the bottom 40%"
+          ],
+          [
+            "10.4.1",
+            "Labour share of GDP"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 11 · Sustainable Cities and Communities",
+        "t": [
+          [
+            "11.1.1",
+            "Proportion of urban population living in slums"
+          ],
+          [
+            "11.6.1",
+            "Proportion of municipal solid waste collected and managed"
+          ],
+          [
+            "11.6.2",
+            "Annual mean levels of fine particulate matter (PM2.5) in cities"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 12 · Responsible Consumption and Production",
+        "t": [
+          [
+            "12.2.2",
+            "Domestic material consumption per capita"
+          ],
+          [
+            "12.4.2",
+            "Hazardous waste generated per capita"
+          ],
+          [
+            "12.5.1",
+            "National recycling rate"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 13 · Climate Action",
+        "t": [
+          [
+            "13.1.1",
+            "Number of deaths and missing persons due to disasters"
+          ],
+          [
+            "13.2.2",
+            "Total greenhouse gas emissions per year"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 14 · Life Below Water",
+        "t": [
+          [
+            "14.1.1",
+            "Coastal water quality index"
+          ],
+          [
+            "14.5.1",
+            "Coverage of protected areas in marine areas"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 15 · Life on Land",
+        "t": [
+          [
+            "15.1.1",
+            "Forest area as a proportion of total land area"
+          ],
+          [
+            "15.1.2",
+            "Proportion of important sites for biodiversity covered by protected areas"
+          ],
+          [
+            "15.3.1",
+            "Proportion of land that is degraded"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 16 · Peace, Justice and Strong Institutions",
+        "t": [
+          [
+            "16.1.1",
+            "Victims of intentional homicide per 100,000 population"
+          ],
+          [
+            "16.9.1",
+            "Proportion of births registered"
+          ]
+        ]
+      },
+      {
+        "n": "Goal 17 · Partnerships for the Goals",
+        "t": [
+          [
+            "17.1.1",
+            "Total government revenue as a proportion of GDP"
+          ],
+          [
+            "17.6.1",
+            "Fixed broadband subscriptions per 100 inhabitants"
+          ],
+          [
+            "17.8.1",
+            "Proportion of individuals using the internet"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-sdg-data-snapshot-2026",
+    "d": "sdg",
+    "n": "Data Snapshot on SDG-NIF Progress Report 2026",
+    "c": []
+  },
+  {
+    "id": "pub-sdg-nif-2026",
+    "d": "sdg",
+    "n": "SDG National Indicator Framework 2026, with Metadata",
+    "c": []
+  },
+  {
+    "id": "pub-sdg-planet-in-focus",
+    "d": "sdg",
+    "n": "Planet in Focus: SDG Bulletin",
+    "c": []
+  },
+  {
+    "id": "pub-sdg-prosperity",
+    "d": "sdg",
+    "n": "Delivering Prosperity at Scale: SDG Bulletin",
+    "c": []
+  },
+  {
+    "id": "pub-sws-wmi-2025",
+    "d": "sws",
+    "n": "Women and Men in India 2025",
+    "c": [
+      {
+        "n": "Population",
+        "t": [
+          [
+            "1.1",
+            "Trend in Population, Sex Ratio and Average Annual Growth Rate of Population of Post Independence India"
+          ],
+          [
+            "1.2",
+            "Age-Group wise Percentage Distribution of Projected Population (till 2036)"
+          ],
+          [
+            "1.4",
+            "State-wise sex ratio in various age-groups in the context of developmental planning as of last census (2011)"
+          ],
+          [
+            "1.5",
+            "Sex Ratio at Birth based on registered events"
+          ],
+          [
+            "1.6",
+            "Sex ratio at birth for bigger States based on Sample Registration System (2014-16 to 2021-23)"
+          ]
+        ]
+      },
+      {
+        "n": "Health",
+        "t": [
+          [
+            "2.1",
+            "Fertility Indicators in India: GFR, ASFR, TFR and Percentage Distribution of Live Births by Birth Order"
+          ],
+          [
+            "2.3",
+            "Age Specific Fertility Rate by level of education of women"
+          ],
+          [
+            "2.4",
+            "Women's Mean Age at Marriage in Major States"
+          ],
+          [
+            "2.5",
+            "Year-wise Infant Mortality Rate"
+          ],
+          [
+            "2.7",
+            "Under-Five Mortality Rates (U5MR) by sex in India and bigger States/UTs,"
+          ],
+          [
+            "2.8(a)",
+            "Life Expectancy at birth by sex"
+          ],
+          [
+            "2.8(c)",
+            "Life Expectation at age 60, India and bigger States/Union Territory"
+          ],
+          [
+            "2.9",
+            "Maternal Mortality Ratio"
+          ],
+          [
+            "2.10",
+            "State-wise Maternity Care indicators"
+          ],
+          [
+            "2.11",
+            "Percentage of Births Attended by Skilled Health Personnel"
+          ],
+          [
+            "2.12",
+            "Percentage of currently married women aged 15-49 years who use any modern method of family planning"
+          ],
+          [
+            "2.13",
+            "Unmet Need for Family Planning (currently married women aged 15-49 years)"
+          ],
+          [
+            "2.14",
+            "Proportion of Women of Reproductive Age who have their Need for Family Planning Satisfied with Modern Methods"
+          ],
+          [
+            "2.15",
+            "State-wise current tobacco use among adults aged 15 or above, by Sex (in percentage)"
+          ],
+          [
+            "2.16",
+            "Proportion of Adults who are Obese (BMI ≥ 30.0)"
+          ],
+          [
+            "2.17",
+            "Number of new HIV infections per 1,000 uninfected population"
+          ],
+          [
+            "2.18",
+            "Number of PLHIV alive and on ART at the end of November 2025#"
+          ],
+          [
+            "2.19",
+            "State/ UT wise Cases and Deaths due to Acute Diarrhoeal Diseases in India"
+          ],
+          [
+            "2.20",
+            "TB cases notified for the year 2024"
+          ],
+          [
+            "2.21",
+            "Women age 30-49 years ever undergone a screening test for cervical cancer and a breast examination for breast cancer (%)"
+          ],
+          [
+            "2.22",
+            "Women who have comprehensive knowledge* of HIV/AIDS (%)"
+          ],
+          [
+            "2.23",
+            "Women (age 15-49 years) whose Body Mass Index (BMI) is below normal (BMI<18.5 kg/m2)* (%) and who are overweight or obese (BMI≥25.0 kg/m2)* (%)"
+          ],
+          [
+            "2.24",
+            "State-wise & sex-wise Ayush Registered Practitioners (Doctors)"
+          ],
+          [
+            "2.25",
+            "State/UT wise Number of Registered Nurses"
+          ],
+          [
+            "2.26",
+            "Percentage of Disabled (Differently abled persons) by Sex and area"
+          ],
+          [
+            "2.27",
+            "Percentage of persons with broad type of disabilities"
+          ],
+          [
+            "2.28",
+            "State-wise Sex-wise percentage of Disabled persons to Total population"
+          ],
+          [
+            "2.29",
+            "Percentage of females by type of disability"
+          ],
+          [
+            "2.30",
+            "Distribution of Deaths by Major Cause Groups in India"
+          ]
+        ]
+      },
+      {
+        "n": "Education",
+        "t": [
+          [
+            "3.1",
+            "Literacy Rates for persons aged 7 years and above"
+          ],
+          [
+            "3.2",
+            "Gender Gap in Literacy Rate for persons of age 7 years and above for Rural & Urban population"
+          ],
+          [
+            "3.4.1",
+            "Literacy Rate of Youth in the Age Group of 15-24 Years"
+          ],
+          [
+            "3.5.1",
+            "Gross Enrolment Ratio in Different Stages of Education"
+          ],
+          [
+            "3.5.2",
+            "Gross Enrolment Ratio in Different Stages of Education"
+          ],
+          [
+            "3.6.1",
+            "Adjusted Net Enrolment Rate by Level of School Education - all India"
+          ],
+          [
+            "3.6.2",
+            "Adjusted Net Enrolment Rate by level of School Education, all India (As per NEP Structure)"
+          ],
+          [
+            "3.7.1",
+            "Year-wise Gender Parity Index (GPI) for all Categories of Students"
+          ],
+          [
+            "3.7.2",
+            "Year-wise Gender Parity Index (GPI) for all Categories of Students"
+          ],
+          [
+            "3.8.1",
+            "State-wise Gender Parity Indices (GPI)"
+          ],
+          [
+            "3.8.2",
+            "State-wise Gender Parity Indices (GPI)"
+          ],
+          [
+            "3.8.3",
+            "State-wise Gender Parity Indices (GPI) in Higher Education"
+          ],
+          [
+            "3.9",
+            "Enrolment at Under Graduate Level in Major Disciplines/ Subjects"
+          ],
+          [
+            "3.10",
+            "Enrolment at Ph.D., M.Phil. & Post Graduate Level in Major Disciplines/ Subjects"
+          ],
+          [
+            "3.11",
+            "Female per 100 Male Students in important Programmes at Under Graduate & Post Graduate Level in Regular mode of Education"
+          ],
+          [
+            "3.12.1",
+            "Average number of years completed in formal education by persons with level of education pre-primary or above"
+          ],
+          [
+            "3.12.2",
+            "Mean years of schooling in formal education (including pre-primary level of education)"
+          ],
+          [
+            "3.12.3",
+            "Mean years of schooling in formal education for each State/UT"
+          ],
+          [
+            "3.12.4",
+            "Mean years of schooling in formal education for each State/UT"
+          ],
+          [
+            "3.13",
+            "Percentage of the population of age 25 years and above with at least secondary as the highest level of education successfully completed for each State/UT"
+          ],
+          [
+            "3.14",
+            "Examination Result Level-wise Out-turn/Pass out in Higher Education"
+          ],
+          [
+            "3.15.1",
+            "Dropout Rate by Sex and Level of School Education"
+          ],
+          [
+            "3.15.2",
+            "Dropout Rate by Sex and Level of School Education"
+          ],
+          [
+            "3.16",
+            "Percentage of students reported expenditure on course fees by type of school for each State/UT"
+          ],
+          [
+            "3.17",
+            "Average expenditure (₹) per reported student on school education by type of school for each State/UT"
+          ],
+          [
+            "3.18.1",
+            "Number of Female Teachers per 100 Male Teachers at Different Levels of Education"
+          ],
+          [
+            "3.18.2",
+            "Number of Female Teachers per 100 Male Teachers at Different Levels of Education"
+          ],
+          [
+            "3.19",
+            "State-wise Proportion of females among tertiary education teachers or professors"
+          ],
+          [
+            "3.20",
+            "State/UTs-Wise Distribution of Male and Female Teachers by Position"
+          ],
+          [
+            "3.21",
+            "Results Of Secondary Examination (Class X) - Regular Board"
+          ],
+          [
+            "3.22",
+            "Results Of Secondary Examination (Class X) – Open Board"
+          ],
+          [
+            "3.23",
+            "Results of Secondary Examination (Class XII) - Regular Board"
+          ],
+          [
+            "3.24",
+            "Results Of Secondary Examination (Class XII) - Open Board"
+          ],
+          [
+            "3.25",
+            "State-wise Enrolment in STEM courses"
+          ],
+          [
+            "3.26",
+            "Number of Indian Students Pursuing Education Abroad"
+          ],
+          [
+            "3.27",
+            "Overall Performance Comparison – Grades 3, 6, and 9"
+          ]
+        ]
+      },
+      {
+        "n": "Participation in economy",
+        "t": [
+          [
+            "4.1",
+            "Age-Group Wise Labour Force Participation Rate (LFPR) (in percent) in usual status (ps+ss)"
+          ],
+          [
+            "4.2",
+            "State-wise Labour Force Participation Rate for persons of all ages"
+          ],
+          [
+            "4.4",
+            "Worker Population Ratio for persons of all ages"
+          ],
+          [
+            "4.5",
+            "State-Wise Worker Population Ratio for Persons Aged 15 Years & Above"
+          ],
+          [
+            "4.6.1",
+            "Worker Population Ratio (WPR) in usual status (ps+ss) for persons of age 15 years and above"
+          ],
+          [
+            "4.6.2",
+            "Age Group wise Worker Population Ratio (WPR) (in %)"
+          ],
+          [
+            "4.7",
+            "Average Wage Earning (in Rs.) received per day by Casual Labourers in works other than Public Works"
+          ],
+          [
+            "4.8.1",
+            "Average Wage (in Rs.) Per Hour Earned by Occupation Divisions as per National Classification of Occupations (NCO) 2015 for 15 years and above - Rural Male"
+          ],
+          [
+            "4.8.2",
+            "Average Wage (in Rs.) Per Hour Earned by Occupation Divisions as per National Classification of Occupations (NCO) 2015 for 15 years and above Rural - Female"
+          ],
+          [
+            "4.8.3",
+            "Average Wage (in Rs.) Per Hour Earned by Occupation Divisions as per National Classification of Occupations (NCO) 2015 for 15 years and above - Urban Male"
+          ],
+          [
+            "4.8.4",
+            "Average Wage (in Rs.) Per Hour Earned by Occupation Divisions as per National Classification of Occupations (NCO) 2015 for 15 years and above - Urban Female"
+          ],
+          [
+            "4.9",
+            "State wise Percentage Distribution of Workers According to Broad Employment Status"
+          ],
+          [
+            "4.10",
+            "Percentage distribution of workers in usual status (ps+ss) by broad status in employment"
+          ],
+          [
+            "4.11",
+            "Percentage distribution of workers in usual status (ps+ss) by broad industry division"
+          ],
+          [
+            "4.12",
+            "State-wise Proportion (in per cent) of worker in usual status (ps+ss) in informal sector among workers engaged in non-agriculture sector"
+          ],
+          [
+            "4.13",
+            "Unemployment rates in the labour force according to usual status"
+          ],
+          [
+            "4.14",
+            "Age-wise Unemployment rates in the labour force according to usual status"
+          ],
+          [
+            "4.15",
+            "State-wise Unemployment Rate for Persons aged 15 years & above"
+          ],
+          [
+            "4.16.1",
+            "Percentage of persons participating in different activities in a day"
+          ],
+          [
+            "4.16.2",
+            "Percentage of persons of age 6 years and above participating in different activities in a day"
+          ],
+          [
+            "4.17.1",
+            "Average time (in minutes) spent in a day per participant in different activities"
+          ],
+          [
+            "4.17.2",
+            "Average time (in minutes) spent in a day in different activities"
+          ],
+          [
+            "4.18",
+            "Percentage of persons in different age groups participating in the activities in a day"
+          ],
+          [
+            "4.19",
+            "Percentage of persons participating in learning activities and average time (in minutes) spent in a day per participant in learning activities"
+          ],
+          [
+            "4.20",
+            "Average time (in minutes) spent in a day per person in unpaid activities, paid activities and residual other activities"
+          ],
+          [
+            "4.21.1",
+            "Average time (in minutes) spent in a day per person in unpaid activities (SNA and Non-SNA), paid activities and residual other activities (6 years and above)"
+          ],
+          [
+            "4.21.2",
+            "Average time (in minutes) spent in a day in unpaid and paid activities"
+          ],
+          [
+            "4.22",
+            "Percentage of Women Employed in various Bank-Groups at various levels in Scheduled Commercial Banks"
+          ],
+          [
+            "4.23",
+            "State-wise Distribution of Employees of Scheduled Commercial Banks by Employee Category"
+          ],
+          [
+            "4.24",
+            "State-Wise Deposits of Scheduled Commercial Banks According to Broad Ownership Category"
+          ],
+          [
+            "4.25",
+            "State-Wise Deposits of Scheduled Commercial Banks According to Broad Ownership Category"
+          ],
+          [
+            "4.26",
+            "State-wise Gender-wise Cumulative Enrolments of PMJJBY and PMSBY"
+          ],
+          [
+            "4.28",
+            "Gender-wise No. of Accounts under Pradhan Mantri Jan Dhan Yojan (PMJDY)"
+          ],
+          [
+            "4.29",
+            "Gender-wise accounts and amount disbursed under Pradhan Mantri Mudra Yojana"
+          ],
+          [
+            "4.30",
+            "Gender-wise subscribers under Atal Pension Yojana (APY)"
+          ],
+          [
+            "4.31",
+            "Gender-wise account and amount sanctioned under Stand Up India (SUPI)"
+          ],
+          [
+            "4.32",
+            "State-Gender wise details of Demat accounts with CDSL"
+          ],
+          [
+            "4.33",
+            "Progress under Microfinance - Savings of SHGs with banks"
+          ],
+          [
+            "4.34",
+            "Progress under Microfinance - Bank loans disbursed by banks to SHGs"
+          ],
+          [
+            "4.35",
+            "Progress under Microfinance - Bank Loans outstanding against SHGs"
+          ],
+          [
+            "4.37",
+            "Percentage Share of estimated number of Female Workers by State and Establishment Type for each Broad Activity Category for top 3 States (all-India)"
+          ],
+          [
+            "4.39",
+            "Per 1000 distribution of number of establishments of major states by type of ownership"
+          ],
+          [
+            "4.40",
+            "Percentage share of female workers to total number of workers by broad activity category, sector and establishment type"
+          ]
+        ]
+      },
+      {
+        "n": "Participation in decision making",
+        "t": [
+          [
+            "5.1",
+            "Representation of Women in the Central Council of Ministers"
+          ],
+          [
+            "5.2",
+            "Persons Contesting and Elected in Various Lok Sabha Elections"
+          ],
+          [
+            "5.3",
+            "State-wise Women Elected in 18th Lok Sabha, 2024"
+          ],
+          [
+            "5.4",
+            "State-wise Elected Women and Men in State Assemblies"
+          ],
+          [
+            "5.5",
+            "Status of representation of women in Panchayati Raj Institutions (PRIs)"
+          ],
+          [
+            "5.6",
+            "Number of Electors and Percentage of Electors Voting in Various General Elections"
+          ],
+          [
+            "5.7",
+            "State-wise Women Voters Turnout for General Election-2024"
+          ],
+          [
+            "5.8",
+            "Women Judges in Supreme Court and High Courts"
+          ],
+          [
+            "5.9",
+            "Persons Engaged at Managerial Positions in Companies"
+          ],
+          [
+            "5.10",
+            "Strength of Female Police Officers in India"
+          ],
+          [
+            "5.11",
+            "Strength Of Women Police, Reservation Of Women Police, Women Population Per Woman Police"
+          ],
+          [
+            "5.12",
+            "Number of Women-led Start-ups recognized by DPIIT across the States/Uts"
+          ],
+          [
+            "5.13",
+            "Gender-wise number of officers"
+          ],
+          [
+            "5.14",
+            "Gender wise participation of officers in Indian Army,Navy, Airforce, Indian Coast Guard and DRDO"
+          ],
+          [
+            "5.15",
+            "Intake of Women and Men in Various All India Central Group B & C Services"
+          ],
+          [
+            "5.17",
+            "State wise Women IMEs and employment data for the women IMEs"
+          ],
+          [
+            "5.18",
+            "Distribution of Proprietary MSME by Gender of Owners Under Udyam and Udyam Assist Portal till 31/12/2025"
+          ],
+          [
+            "5.19",
+            "Women Participation in Household Decision-Making$"
+          ]
+        ]
+      },
+      {
+        "n": "Violence against women and other challenges",
+        "t": [
+          [
+            "6.1",
+            "Year-wise Status of Major Crimes Committed Against Women"
+          ],
+          [
+            "6.2",
+            "State-wise Rate (per Lakh Women) of Incidence of Various Crimes Committed against Women"
+          ],
+          [
+            "6.3",
+            "State-wise and Age-wise Distribution of Rape Victims (by age-group)"
+          ],
+          [
+            "6.4",
+            "Percentage of women age 18-49 years who have ever experienced spousal violence"
+          ],
+          [
+            "6.5",
+            "Disposal of Crimes Committed Against Women Cases by Police"
+          ],
+          [
+            "6.6",
+            "Disposal of Crimes Committed Against Women Cases by Courts"
+          ],
+          [
+            "6.7",
+            "Percentage of women aged 20-24 years married before age 18 years"
+          ],
+          [
+            "6.8",
+            "Percentage of Men aged 25-29 years who were married before age 21 years"
+          ],
+          [
+            "6.9",
+            "Year-wise Sex-wise Incidence of Suicides"
+          ],
+          [
+            "6.10",
+            "Sex-wise Profile of Suicide Victims by various Parameters"
+          ],
+          [
+            "6.11",
+            "Cyber Crimes against Women"
+          ],
+          [
+            "6.12",
+            "State-wise Cyber Crimes against Women"
+          ],
+          [
+            "6.13",
+            "Percentage of persons able to complain about cybercrime/ report cyber fraud in the cybercrime reporting portal for each State/UT"
+          ],
+          [
+            "6.14",
+            "Cases Filed by Women"
+          ],
+          [
+            "6.15",
+            "Data regarding Women Help Desks set up in Police Stations in States/UTs"
+          ]
+        ]
+      },
+      {
+        "n": "Women and Men in India 2025 · Population",
+        "t": [
+          [
+            "1.3",
+            "State-wise Sex Ratio in Post Independent India"
+          ]
+        ]
+      },
+      {
+        "n": "Women and Men in India 2025 · Education",
+        "t": [
+          [
+            "3.3",
+            "State-wise Gender Gap in Literacy Rate among persons of age 7 years and above"
+          ]
+        ]
+      },
+      {
+        "n": "Women and Men in India 2025 · Participation in Economy",
+        "t": [
+          [
+            "4.3",
+            "State-wise Labour Force Participation Rate for persons aged 15 years & above"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-sws-children-2025",
+    "d": "sws",
+    "n": "Children in India 2025",
+    "c": [
+      {
+        "n": "Population and vital statistics",
+        "t": [
+          [
+            "2.1(a)",
+            "State-wise Child Population"
+          ],
+          [
+            "2.1(b)",
+            "State-wise Child Population"
+          ],
+          [
+            "2.2(a)",
+            "State-wise Percent Share of Child Population in Total Population"
+          ],
+          [
+            "2.2(b)",
+            "State-wise Percent Share of Child Population in Total Population"
+          ],
+          [
+            "2.3",
+            "Distribution of Projected Population By Age and Sex: 2011-2036"
+          ],
+          [
+            "2.4(a)",
+            "State-wise Sex Ratio of Child Population"
+          ],
+          [
+            "2.4(b)",
+            "State-wise Sex Ratio of Child Population"
+          ],
+          [
+            "2.5",
+            "Sex Ratio in Age-Group 0-6 Years by Residence"
+          ],
+          [
+            "2.6",
+            "Sex Ratio based on Registered Births"
+          ],
+          [
+            "2.7",
+            "Neo-Natal Mortality Rate and Early Neo-Natal Mortality Rate by Residence in Bigger States"
+          ],
+          [
+            "2.8",
+            "Infant Mortality Rate by Sex and Residence in Bigger States"
+          ],
+          [
+            "2.9",
+            "Under-Five Mortality Rate (U5MR) by Sex and Residence in Bigger State/UT"
+          ],
+          [
+            "2.10",
+            "Birth Rate by Residence"
+          ],
+          [
+            "2.11(a)",
+            "Age specific Death Rate by Sex and Residence"
+          ],
+          [
+            "2.11(b)",
+            "Age specific Death Rate by Sex and Residence"
+          ],
+          [
+            "Statement 2.1",
+            "Year-wise TFR, CDR, IMR in India"
+          ]
+        ]
+      },
+      {
+        "n": "Health and nutrition",
+        "t": [
+          [
+            "2.10",
+            "State-wise percentage of households with iodized salt"
+          ],
+          [
+            "3.1",
+            "Nutritional status of children under age 5 years classified as malnourished according to three anthropometric indices of nutritional status: height-for-age, weight-for-height"
+          ],
+          [
+            "3.2",
+            "Nutritional status of children under age 5 years classified as malnourished according to three anthropometric indices of nutritional status: weight-for-age, weight-for-height"
+          ],
+          [
+            "3.3",
+            "Percentage of Children aged 6-59 months having anaemia"
+          ],
+          [
+            "3.4",
+            "State-wise prevalence of Anaemia in Children"
+          ],
+          [
+            "3.5",
+            "Anaemia Status by Haemoglobin level"
+          ],
+          [
+            "3.6",
+            "Percentage of children aged 5–9 years classified as having Iron deficiency by state, India"
+          ],
+          [
+            "3.7",
+            "Percentage of adolescents aged 10–19 years classified as having Iron deficiency by state, India"
+          ],
+          [
+            "3.8",
+            "Percentage of children aged 1–4 years classified as having vitamin A, vitamin D and zinc deficiency by selected background characteristics, India"
+          ],
+          [
+            "3.9",
+            "Percentage of children aged 5–9 years classified as having Vitamin A, Vitamin D and Zinc deficiency by selected background characteristics, India"
+          ],
+          [
+            "3.11",
+            "Percentage of children age 1–4 years classified as having Vitamin A, Vitamin D and Zinc deficiency by state, India"
+          ],
+          [
+            "3.12",
+            "Percentage of children age 5–9 years classified as having Vitamin A, Vitamin D and Zinc deficiency by state, India"
+          ],
+          [
+            "3.13",
+            "Percentage of adolescents aged 10–19 years classified as having Vitamin A, Vitamin D and Zinc deficiency by state, India"
+          ],
+          [
+            "3.14",
+            "Percentage of children aged 5–9 years with pre-diabetic and diabetic status by state, India"
+          ],
+          [
+            "3.15",
+            "Percentage of adolescents aged 10–19 years with pre-diabetic and diabetic status by state, India"
+          ],
+          [
+            "3.16",
+            "State-wise Initial breastfeeding among children born in past two years"
+          ],
+          [
+            "3.17",
+            "Median duration (months) of breastfeeding among last-born children born in the past 3 years"
+          ],
+          [
+            "3.18",
+            "Foods and liquids consumed by children in the day or night preceding the interview by breastfeeding status and age"
+          ],
+          [
+            "3.19",
+            "Minimum Acceptable Diet"
+          ],
+          [
+            "3.20",
+            "State-wise micronutrient intake among children"
+          ],
+          [
+            "3.21",
+            "Average no. of meals received from school, balwadi, etc. per male and female of selected age groups in 30 days during 2022-23 & 2023-24: India"
+          ],
+          [
+            "3.22",
+            "Percentage of children age 12-23 months who have received vaccination"
+          ],
+          [
+            "3.23",
+            "State wise percentage of children age 12-23 months who have received different types of vaccinations"
+          ],
+          [
+            "3.25",
+            "State-wise Antenatal care"
+          ],
+          [
+            "3.26",
+            "State-wise Antenatal care indicators"
+          ],
+          [
+            "3.27",
+            "Trends in maternal care indicators"
+          ],
+          [
+            "3.28",
+            "State-wise Delivery and postnatal care"
+          ],
+          [
+            "3.29",
+            "Percentage of children under age 5 years who had diarrhoea in the 2 weeks preceding the survey"
+          ],
+          [
+            "3.30",
+            "States-wise Children (0-14 years) Living with HIV"
+          ],
+          [
+            "3.31",
+            "Percentage of children aged 5–9 years with high total cholesterol, high LDL, low HDL and high triglycerides by state, India"
+          ],
+          [
+            "3.32",
+            "Percentage of adolescents aged 10–19 years with high total cholesterol, high LDL, low HDL and high triglycerides by state, India"
+          ],
+          [
+            "3.33",
+            "Percentage of adolescents aged 10–19 years classified as hypertensive by state, India"
+          ],
+          [
+            "3.34(a)",
+            "Top 10 Causes of Death for age group below 29 days in India"
+          ],
+          [
+            "3.34(b)",
+            "Top 10 Causes of Death for age group below 29 days in India"
+          ],
+          [
+            "3.35(a)",
+            "Top 10 Causes of Death for age group below 1 year in India"
+          ],
+          [
+            "3.35(b)",
+            "Top 10 Causes of Death for age group below 1 year in India"
+          ],
+          [
+            "3.36(a)",
+            "Top 10 Causes of Death for age group between 1-4 year of age in India"
+          ],
+          [
+            "3.36(b)",
+            "Top 10 Causes of Death for age group between 1-4 year of age in India"
+          ],
+          [
+            "3.37(a)",
+            "Top 10 Causes of Death for age group between 5-14 year of age in India"
+          ],
+          [
+            "3.37(b)",
+            "Top 10 Causes of Death for age group between 5-14 year of age in India"
+          ],
+          [
+            "(breastfeeding)(status)(by)(age)",
+            "Breastfeeding Status by Age of Children"
+          ]
+        ]
+      },
+      {
+        "n": "Education and development",
+        "t": [
+          [
+            "4.2",
+            "Level-wise Enrolment in School Education"
+          ],
+          [
+            "4.3(a)",
+            "State-wise Enrolment of Students by Gender, School Management and Level of Education"
+          ],
+          [
+            "4.3(b)",
+            "State-wise Enrolment of Students by Gender, School Management and Level of Education"
+          ],
+          [
+            "4.3(c)",
+            "State-wise Enrolment of Students by Gender, School Management and Level of Education"
+          ],
+          [
+            "4.4(a)",
+            "Gross Enrolment Ratio in Different Stages of Education (in percentage)"
+          ],
+          [
+            "4.4(b)",
+            "Gross Enrolment Ratio in Different Stages of Education (in percentage)"
+          ],
+          [
+            "4.4(c)",
+            "Gross Enrolment Ratio in Different Stages of Education (in percentage)"
+          ],
+          [
+            "4.5",
+            "Enrolment Ratio of Children with Disabilities"
+          ],
+          [
+            "4.6",
+            "Proportion of students enrolled in Grade 1 who reaches last grade or primary/upper primary/secondary levels"
+          ],
+          [
+            "4.7",
+            "Gross Early Childhood Education Enrollment Ratio"
+          ],
+          [
+            "4.8",
+            "Participation rate in organized learning one year before official primary entry"
+          ],
+          [
+            "4.9(a)",
+            "Adjusted Net Enrolment Rate by Level of Education (in percentage)"
+          ],
+          [
+            "4.9(b)",
+            "Adjusted Net Enrolment Rate by Level of Education (in percentage)"
+          ],
+          [
+            "4.9(c)",
+            "Adjusted Net Enrolment Rate by Level of Education (in percentage)"
+          ],
+          [
+            "4.10(a)",
+            "State-wise Gender Parity Index by Level of Education"
+          ],
+          [
+            "4.10(b)",
+            "State-wise Gender Parity Index by Level of Education"
+          ],
+          [
+            "4.10(c)",
+            "State-wise Gender Parity Index by Level of Education"
+          ],
+          [
+            "4.11",
+            "State-wise Gross Attendance Ratio by Level of Education"
+          ],
+          [
+            "4.12",
+            "State-wise Net Attendance Ratio by Level of education"
+          ],
+          [
+            "4.13(a)",
+            "Dropout Rate by Level of Education"
+          ],
+          [
+            "4.13(b)",
+            "Dropout Rate by Level of Education"
+          ],
+          [
+            "4.13(c)",
+            "Dropout Rate by Level of Education"
+          ],
+          [
+            "4.14(a)",
+            "Pupil Teacher Ratio (PTR) by Level of School Education, 2022-23"
+          ],
+          [
+            "4.14(b)",
+            "Pupil Teacher Ratio (PTR) by Level of School Education, 2023-24"
+          ],
+          [
+            "4.14(c)",
+            "Pupil Teacher Ratio (PTR) by Level of School Education, 2024-25"
+          ],
+          [
+            "4.15",
+            "Performance Analysis of School Students: - Grade 3"
+          ],
+          [
+            "4.16",
+            "Performance Analysis of School Students: - Grade 6"
+          ],
+          [
+            "4.17",
+            "Performance Analysis of School Students: - Grade 9"
+          ],
+          [
+            "4.18",
+            "Overall Performance Comparison – Grades 3, 6, and 9"
+          ],
+          [
+            "4.19",
+            "Completion rate for grade 5, grade 8 and grade 12"
+          ],
+          [
+            "4.20",
+            "Number of Recognised Educational Institutions"
+          ],
+          [
+            "4.21(a)",
+            "State/UTs-wise Number of Schools by Level of Education"
+          ],
+          [
+            "4.21(b)",
+            "State/UTs-wise Number of Schools by Level of Education"
+          ],
+          [
+            "4.21(c)",
+            "State/UTs-wise Number of Schools by Level of Education"
+          ],
+          [
+            "4.22(a)",
+            "State wise Number of School having Different Facility"
+          ],
+          [
+            "4.22(b)",
+            "State wise Number of School having Different Facility"
+          ],
+          [
+            "4.22(c)",
+            "State wise Number of School having Different Facility"
+          ],
+          [
+            "4.23(a)",
+            "State-wise Number of School having Different Facility"
+          ],
+          [
+            "4.23(b)",
+            "State-wise Number of School having Different Facility"
+          ],
+          [
+            "4.23(c)",
+            "State-wise Number of School having Different Facility"
+          ],
+          [
+            "4.24",
+            "Percentage of Secondary and Higher Secondary schools with internet facilities"
+          ],
+          [
+            "4.25",
+            "Number of Schools by Availability of Infrastructure and Facilities, School Management and School Category"
+          ],
+          [
+            "4.26",
+            "Percentage of Students Reported a Single Source of Funding for their Educational Expenses and Distribution of the First Major Source of Funding for Education Expenditure for Each State/UT"
+          ],
+          [
+            "4.27",
+            "Average Expenditure (₹) per Student on School Education by Type of School for Each State/UT"
+          ],
+          [
+            "4.28",
+            "Average Expenditure (₹) per Student on School Education by Items of Expenditure for Each State/UT"
+          ],
+          [
+            "4.29(a)",
+            "Indicators on Children's Usage on Mobile and other Devices"
+          ],
+          [
+            "4.29(b)",
+            "Indicators on Children's Usage on Mobile and other Devices for Purposes of Studying/Learning"
+          ],
+          [
+            "7(literacy)(plus)",
+            "State wise literacy Rate among persons of age 7 years & above"
+          ],
+          [
+            "15.24(youth)(literacy)",
+            "Literacy Rate of Youth in the Age Group of 15-24 Years"
+          ]
+        ]
+      },
+      {
+        "n": "Crimes involving children and child protection",
+        "t": [
+          [
+            "5.1(a)",
+            "Number of Child Workers (5-14) by Worker Type, India - Census 2011"
+          ],
+          [
+            "5.1(b)",
+            "Proportion of Child Workers by Age Group, India - Census 2011"
+          ],
+          [
+            "5.2(a)",
+            "Crime Against Children (IPC + SLL)"
+          ],
+          [
+            "5.2(b)",
+            "Proportion of Crime Committed against Children during the year (2015-2022) (Per 1,00,000 children)"
+          ],
+          [
+            "5.2(c)",
+            "Incidence of Crime against Children under various Crime Heads- 2022"
+          ],
+          [
+            "5.3(a)",
+            "Protection of Children from Sexual Offences Act (POCSO) r/w Sec.376,354, 509 IPC)"
+          ],
+          [
+            "5.3(b)",
+            "State-wise age profile of Child Victims of POCSO Act - 2022"
+          ],
+          [
+            "5.4",
+            "SLL Crimes against Children (Child Labour (Prohibition & Regulation) Act)"
+          ],
+          [
+            "5.5",
+            "SLL Crimes against Children (Cyber Crimes/Information Technology Act) - 2022"
+          ],
+          [
+            "5.6",
+            "Proportion of cases reported under the Prohibition of Child Marriage Act (early marriage of children below 18 years of age) to total crime against children (2019-2022)"
+          ],
+          [
+            "5.7",
+            "Percentage of women aged 20-24 years married before age 18 years"
+          ],
+          [
+            "5.9",
+            "Percentage of women aged 15-19 years who were already mothers or pregnant at the time of survey"
+          ],
+          [
+            "5.10",
+            "State/UT-wise Human Trafficking against Children: 2022"
+          ],
+          [
+            "5.11",
+            "Gender–wise Distribution of Suicides during 2022"
+          ],
+          [
+            "5.12(a)",
+            ": Age and Gender-wise Distribution of Deaths due to Other Causes during 2022"
+          ],
+          [
+            "5.12(b)",
+            "Age and Gender-wise Distribution of Deaths due to Other Causes during 2022"
+          ],
+          [
+            "5.13",
+            "Cases Registered against Juveniles (IPC+SLL)"
+          ],
+          [
+            "5.14",
+            "Juveniles Apprehended under various crime head"
+          ],
+          [
+            "5.15",
+            "Year-wise Adoption Data in India"
+          ],
+          [
+            "5.16",
+            "Year-wise, State-wise Total Adoption Data 2017-18 to 2024-25"
+          ],
+          [
+            "5.17",
+            "Adoption Data 2024-25 (Gender-wise)"
+          ],
+          [
+            "5.18",
+            "Disabled Children (0-6 years) - Census, 2011"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-sws-youth-2022",
+    "d": "sws",
+    "n": "Youth in India 2022",
+    "c": [
+      {
+        "n": "Statistical annex",
+        "t": [
+          [
+            "1",
+            "Total Population and Youth Population aged 15-29 years in India"
+          ],
+          [
+            "2",
+            "Percentage Distribution of Projected Population by Age and Sex"
+          ],
+          [
+            "11",
+            "Percent Distribution of Youth Population (15-29 years) by sex, marital status"
+          ],
+          [
+            "13",
+            "Age Specific Fertility Rates"
+          ],
+          [
+            "16",
+            "Percentage of currently married women who want no more children by number of living children"
+          ],
+          [
+            "22",
+            "Age-Specific Mortality Rate by sex and residence"
+          ],
+          [
+            "24",
+            "Percentage distribution of live births by type of Medical Attention received by mother at delivery"
+          ],
+          [
+            "26",
+            "Percentage of deaths due to \"Complication of Pregnancy, Childbirth and the Puerperium\""
+          ],
+          [
+            "31",
+            "Number of Education Institutions in India"
+          ],
+          [
+            "32",
+            "Number of school education Institution in India at higher secondary level (XI-XII)"
+          ],
+          [
+            "34",
+            "Number of Colleges per Lakh Population (18-23 Years), Average Enrolment per College"
+          ],
+          [
+            "34",
+            "Number of Colleges per Lakh Population (18-23 Years), Average Enrolment per College"
+          ],
+          [
+            "35",
+            "Enrolment of students in higher secondary level of school education (XI-XII)"
+          ],
+          [
+            "36",
+            "Number of Students Enrolled at various levels in Higher Education"
+          ],
+          [
+            "37(c)",
+            "State-wise Estimated Enrolment at various levels: 2019-20"
+          ],
+          [
+            "40",
+            "Gender Parity Index (GPI) of GER in Higher Secondary Level of School Education (XI-XII)"
+          ],
+          [
+            "45(c)",
+            "State-wise Number of Hostels, Intake and Student Residing: 2019-20"
+          ],
+          [
+            "48(a)",
+            "Statement 48 (a): Average number of years spent in formal education by workers in usual status (ps+ss) of age 15-29 years who are literate through formal schooling by industry of work"
+          ],
+          [
+            "48(b)",
+            "Statement 48 (b): Average number of years spent in formal education by workers in usual status (ps+ss) of age 15-29 years who are literate through formal schooling by industry of work"
+          ],
+          [
+            "51",
+            "Average time (in minutes) spent in a day per person (age 15-29 years) in self-care and maintenance activities"
+          ],
+          [
+            "55",
+            "Average time (in minutes) spent in a day per participant and per person of age 15- 29 years in SNA production, non-SNA production and residual other activities in a day"
+          ],
+          [
+            "59",
+            "Victims of Murder (Age Group‐wise)"
+          ],
+          [
+            "61",
+            "Women & Girls Victims of Rape (Age Group‐wise)"
+          ],
+          [
+            "Statement 3",
+            "State-wise Population aged 15-29 years by residence and sex"
+          ],
+          [
+            "Statement 5",
+            "State-wise Percentage Distribution of Population by age-group"
+          ],
+          [
+            "Statement 6",
+            "State-wise Percentage Distribution of Projected Population by age-group"
+          ],
+          [
+            "Statement 7",
+            "Percentage of population as per exact age at first marriage"
+          ],
+          [
+            "Statement 9",
+            "State-wise Percentage of women age 18-29 who were first married by exact age 18 and percentage of men age 21-29 who were first married by exact age 21, by residence"
+          ],
+          [
+            "Statement 10(a)",
+            "Mean age at effective marriage of Female by residence, India and bigger States"
+          ],
+          [
+            "Statement 10(b)",
+            "Mean age at effective marriage of Female by residence, India and bigger States"
+          ],
+          [
+            "Statement 10(c)",
+            "Mean age at effective marriage of Female by residence, India and bigger States"
+          ],
+          [
+            "Statement 12(a)",
+            "State-wise Percent Distribution of Youth Population (15-29 years) by sex and marital status"
+          ],
+          [
+            "Statement 12(b)",
+            "State-wise Percent Distribution of Youth Population (15-29 years) by sex and marital status"
+          ],
+          [
+            "Statement 12(c)",
+            "State-wise Percent Distribution of Youth Population (15-29 years) by sex and marital status"
+          ],
+          [
+            "Statement 15",
+            "State-wise Percentage of women age 15-19 who have had a live birth or who are pregnant with their first child, and percentage who have begun childbearing"
+          ],
+          [
+            "Statement 17",
+            "State-wise percentage of currently married women age 15-49 who want no more children by number of living children"
+          ],
+          [
+            "Statement 18",
+            "Percentage of Currently Married Women in India in 15-29 Age Group by Currently Used Contraceptive Methods"
+          ],
+          [
+            "Statement 19",
+            "Need and demand for family planning among currently married women"
+          ],
+          [
+            "Statement 20",
+            "Percent distribution of women age 15-24 who have ever menstruated by type of protection used during their menstrual period, according to background characteristics"
+          ],
+          [
+            "Statement 21",
+            "Age Specific Mortality Rates"
+          ],
+          [
+            "Statement 23",
+            "State-wise Age specific mortality rates"
+          ],
+          [
+            "Statement 25",
+            "State-wise Percent of live births where the mothers received medical attention at delivery either at Government hospitals or at Private hospitals"
+          ],
+          [
+            "Statement 27",
+            "Percentage of women and men age 15-29 with specific BMI levels"
+          ],
+          [
+            "Statement 28",
+            "Percentage of women and men age 15-29 with anaemia"
+          ],
+          [
+            "Statement 30(b)",
+            "State-wise Percentage distribution of persons aged 15-29 years by general education level: 2017-18"
+          ],
+          [
+            "Statement 37(a)",
+            "State-wise Estimated Enrolment at various levels: 2011-12"
+          ],
+          [
+            "Statement 38",
+            "Gross Enrolment Ratio (GER) by Gender in Higher Secondary Level of School Education (XI-XII)"
+          ],
+          [
+            "Statement 39",
+            "Gross Enrolment Ratio (GER) in Higher Education (18-23 Years)"
+          ],
+          [
+            "Statement 45(a)",
+            "State-wise Number of Hostels, Intake and Student Residing: 2011-12"
+          ],
+          [
+            "Statement 45(b)",
+            "State-wise Number of Hostels, Intake and Student Residing: 2015-16"
+          ],
+          [
+            "Statement 46(a)",
+            "Statement 46 (a): State-wise Labour Force Participation Rate (%) in Usual Status (ps+ss) for age group 15-29 years"
+          ],
+          [
+            "Statement 46(b)",
+            "Statement 46 (b): State-wise Labour Force Participation Rate (%) in Usual Status (ps+ss) for age group 15-29 years"
+          ],
+          [
+            "Statement 47(a)",
+            "Statement 47 (a): State-wise Unemployment Rate (%) in Usual Status (ps+ss) for age group 15-29 years"
+          ],
+          [
+            "Statement 47(b)",
+            "Statement 47 (b): State-wise Unemployment Rate (%) in Usual Status (ps+ss) for age group 15-29 years"
+          ],
+          [
+            "Statement 50",
+            "Percentage of persons (age 15-29 years) participating in a day in unpaid domestic service activities for household members and Average time spent in a day in unpaid domestic service activities"
+          ],
+          [
+            "Statement 52",
+            "Percentage of persons of age group 15-29 years participating in a day in unpaid activities, paid activities and residual other activities & Average time (in minutes) spent in a day per participant of different age groups in unpaid activities, paid activities and residual other activities"
+          ],
+          [
+            "Statement 53",
+            "Average time spent in a day per person of age 15-29 years in travelling"
+          ],
+          [
+            "Statement 54",
+            "Percentage of persons and minutes in a day spent on an average per participant of age 15-29 years in SNA activities, Non-SNA activities and residual other activities where the activity was a major activity for each broad principal activity status"
+          ],
+          [
+            "Statement 56(a)",
+            "Juveniles Apprehended: 2011 - 2020"
+          ],
+          [
+            "Statement 56(b)",
+            "Juveniles Apprehended - IPC + SLL Crimes (2020)"
+          ],
+          [
+            "Statement 57",
+            "Crime Committed by Juveniles (IPC + SLL)"
+          ],
+          [
+            "Statement 58(a)",
+            "Education and Family Background of Juveniles Apprehended: 2018"
+          ],
+          [
+            "Statement 60",
+            "Victims of Kidnapping & Abduction (Age Group‐wise)"
+          ],
+          [
+            "Statement 62(a)",
+            "Incidences of Suicides in various age groups: 2015"
+          ],
+          [
+            "Statement 62(b)",
+            "Incidences of Suicides in various age groups: 2018"
+          ],
+          [
+            "Statement 62(c)",
+            "Incidences of Suicides in various age groups: 2020"
+          ],
+          [
+            "Statement 63",
+            "Percentage of women age 15-49 who have ever experienced physical violence since age 15 and percentage who have experienced physical violence during the 12 months preceding the survey"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-sws-disability-2021",
+    "d": "sws",
+    "n": "Persons with Disabilities in India: A Statistical Profile 2021",
+    "c": []
+  },
+  {
+    "id": "pub-sws-elderly-2021",
+    "d": "sws",
+    "n": "Elderly in India 2021",
+    "c": [
+      {
+        "n": "Population and vital statistics",
+        "t": [
+          [
+            "3.1",
+            "Elderly Population (aged 60 years and above) in India"
+          ],
+          [
+            "3.2",
+            "Decadal growth in elderly population vis-à-vis that of general population"
+          ],
+          [
+            "3.3",
+            "Percentage share of elderly population in total population"
+          ],
+          [
+            "3.4",
+            "Percentage Distribution of Population by Broad Age Groups, India"
+          ],
+          [
+            "3.5",
+            "Age-wise distribution of population"
+          ],
+          [
+            "3.7",
+            "Percentage distribution by the number of aged members"
+          ],
+          [
+            "3.8",
+            "Trend in Sex Ratio (Number of Females per 1000 males) for the general and elderly population"
+          ],
+          [
+            "3.9",
+            "Life Expectancy at selected ages by sex and residence over time"
+          ],
+          [
+            "3.10",
+            "Expectation of life at birth and at age 60 of major state by sex, 1996-00, 2009-13 & 2014-18"
+          ],
+          [
+            "3.11",
+            "Age-specific death rate (per 1000) of Elderly population by sex and residence in India, 2008, 2013 and 2018"
+          ],
+          [
+            "3.12",
+            "Age-specific death rates (per 1000) for broad age-groups of elderly population in major states in 2008, 2013 and 2018"
+          ]
+        ]
+      },
+      {
+        "n": "Economic status",
+        "t": [
+          [
+            "4.1",
+            "Old age dependency ratio by sex and residence, India, 1961-2031"
+          ],
+          [
+            "4.2",
+            "Old age dependency ratio by sex and residence in major states"
+          ],
+          [
+            "4.3",
+            "Percentage distribution of elderly population by state of economic independence"
+          ],
+          [
+            "4.4(a)",
+            "Percentage distribution of persons aged 60 years & above by state of economic independence, 2004"
+          ],
+          [
+            "4.4(b)",
+            "Percentage distribution of persons aged 60 years & above by state of economic independence, 2017-18"
+          ],
+          [
+            "4.5",
+            "Percentage distribution of economically dependent aged persons by category of persons supporting the aged"
+          ],
+          [
+            "4.6(a)",
+            "Percentage distribution of economically dependent aged persons by category of persons financially supporting the aged person for each State/UT, 2004, Rural"
+          ],
+          [
+            "4.6(b)",
+            "Percentage distribution of economically dependent aged persons by category of persons financially supporting the aged person for each State/UT, 2004, Urban"
+          ],
+          [
+            "4.6(c)",
+            "Percentage distribution of economically dependent aged persons by category of persons financially supporting the aged person for each State/UT, 2017-18, Rural"
+          ],
+          [
+            "4.6(d)",
+            "Percentage distribution of economically dependent aged persons by category of persons financially supporting the aged persons for each State/UT, 2017-18, Urban"
+          ],
+          [
+            "4.7",
+            "Percentage distribution of economically independent aged persons by number of dependants"
+          ],
+          [
+            "4.8(a)",
+            "Percentage distribution of economically independent aged persons by number of dependants for each State/UT, 2004, Rural"
+          ],
+          [
+            "4.8(b)",
+            "Percentage distribution of economically independent aged persons by number of dependants for each State/UT, 2004, Urban"
+          ],
+          [
+            "4.8(c)",
+            "Percentage distribution of economically independent aged persons by number of dependants for each State/UT, 2017-18, Rural"
+          ],
+          [
+            "4.8(d)",
+            "Percentage distribution of economically independent aged persons by number of dependants for each State/UT, 2017-18, Urban"
+          ],
+          [
+            "4.9",
+            "Percentage distribution of elderly persons by usual status (ps+ss)"
+          ]
+        ]
+      },
+      {
+        "n": "Health and social status",
+        "t": [
+          [
+            "5.1",
+            "Percentage of literates among elderly persons over years"
+          ],
+          [
+            "5.2",
+            "Percentage distribution of persons of aged 60 years and above by levels of education"
+          ],
+          [
+            "5.3",
+            "State/UT-wise Average number of years in formal education – aged 60 years and above"
+          ],
+          [
+            "5.4",
+            "Percentage distribution of aged persons by own perception about current state of health – All India"
+          ],
+          [
+            "5.5(a)",
+            "Percentage distribution of aged men with illness or otherwise by their perception about current state of health in States/UTs, 2017-18"
+          ],
+          [
+            "5.5(b)",
+            "Percentage distribution of aged women with illness or otherwise by their perception about current state of health in States/UTs, 2017-18"
+          ],
+          [
+            "5.5(c)",
+            "Percentage distribution of aged persons with illness or otherwise by their perception about current state of health in States/UTs, 2017-18"
+          ],
+          [
+            "5.6",
+            "Percentage distribution of aged persons by state of physical mobility for each age-group – All India"
+          ],
+          [
+            "5.7(a)",
+            "Percentage distribution of aged persons by state of physical mobility for each State/UT, 2017-18, Rural"
+          ],
+          [
+            "5.7(b)",
+            "Percentage distribution of aged persons by state of physical mobility for each State/UT, 2017-18, Urban"
+          ],
+          [
+            "5.7(c)",
+            "Percentage distribution of aged persons by state of physical mobility for each State/UT, 2017-18, All India"
+          ],
+          [
+            "5.8(a)",
+            "Percentage distribution of aged persons by place of stay and type of living arrangement for each State/UT, 2017-18"
+          ],
+          [
+            "5.8(b)",
+            "Percentage distribution of aged persons by type of living arrangement for each State/UT, 2004"
+          ],
+          [
+            "5.9(a)",
+            "Percentage distribution of aged persons by place of stay and type of living arrangement for each State/UT, 2017-18, All India-Male"
+          ],
+          [
+            "5.9(b)",
+            "Percentage distribution of aged persons by place of stay and type of living arrangement for each State/UT, 2017-18, All India-Female"
+          ],
+          [
+            "5.9(c)",
+            "Percentage distribution of aged persons by place of stay and type of living arrangement for each State/UT, 2017-18, All India-Person"
+          ],
+          [
+            "5.10",
+            "Proportion of Persons (&) that Responded as Ailing (PPRA) by age-group of 60 years and above in each State/UT"
+          ],
+          [
+            "5.11",
+            "Percentage of persons (60 years and above) treated as in patient during last 365 days in each State/UT"
+          ],
+          [
+            "5.12",
+            "Number of ailments of each ailment category reported per 100000 persons during the last 15 days by Elderly age-group- India"
+          ],
+          [
+            "5.13",
+            "Percentage of persons of age group 60 years and above participating in different activities in a day and Average time spent per day per participant in different activities"
+          ],
+          [
+            "5.14",
+            "Percentage of persons (age 60 years and above) participating in a day in unpaid domestic service activities for household members and Average time spent in a day in unpaid domestic service activities"
+          ],
+          [
+            "5.15",
+            "Average time (in minutes) spent in a day per person (age 60 years and above) in self-care and maintenance activities"
+          ],
+          [
+            "5.16",
+            "Percentage of persons of age group 60 years and above participating in a day in unpaid activities, paid activities and residual other activities & Average time (in minutes) spent in a day per participant of different age groups in unpaid activities, paid activities and residual other activities"
+          ],
+          [
+            "5.17",
+            "Average time spent in a day per person of age 60 years and above in travelling"
+          ],
+          [
+            "5.18",
+            "Average time (in minutes) spent in a day per participant and per person of age 60 years and above in SNA production, non-SNA production and residual other activities in a day"
+          ],
+          [
+            "5.19",
+            "Percentage of persons and minutes in a day spent on an average per participant of age 60 years and above in SNA activities, Non-SNA activities and residual other activities where the activity was a major activity (considering only the major activity of the time lots) for each broad principal activity status"
+          ],
+          [
+            "5.20",
+            "Percentage of aged persons (60 years and above) by broad type of disability considering only one broad type of disability- India"
+          ],
+          [
+            "5.21",
+            "Percentage of aged persons (60 years and above) by broad type of disability- India"
+          ],
+          [
+            "5.22",
+            "Percentage of aged persons (60 years and above) with disability by status of treatment taken for different broad type of disability – India"
+          ],
+          [
+            "5.23",
+            "Crime Rate Per 1,00,000 Population against Senior Citizen (IPC Crime Head-wise & State/UT-wise)- 2019"
+          ],
+          [
+            "5.24",
+            "Disposal of Persons Arrested for Crime Against Senior Citizen (Crime Head-wise) – 2019"
+          ],
+          [
+            "5.25",
+            "State/UT-wise Disposal of Persons Arrested for Crime Against Senior Citizen – 2019"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-env-strategy-2026",
+    "d": "env",
+    "n": "Strategy for Environmental-Economic Accounts in India 2026-2030",
+    "c": []
+  },
+  {
+    "id": "pub-env-pollination",
+    "d": "env",
+    "n": "Explainer Series: Pollination Services",
+    "c": []
+  },
+  {
+    "id": "pub-env-envistats-2025",
+    "d": "env",
+    "n": "EnviStats India 2025: Environment Statistics",
+    "c": [
+      {
+        "n": "Environment statistics · Forests",
+        "t": [
+          [
+            "F.1",
+            "Forest cover by State"
+          ],
+          [
+            "F.2",
+            "Tree cover outside forests"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Water",
+        "t": [
+          [
+            "W.1",
+            "Dynamic groundwater resources by State"
+          ],
+          [
+            "W.2",
+            "Water quality of major rivers"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Air",
+        "t": [
+          [
+            "A.1",
+            "Ambient air quality in major cities"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Biodiversity",
+        "t": [
+          [
+            "B.1",
+            "Protected areas by State"
+          ],
+          [
+            "B.2",
+            "Faunal species diversity"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Energy and minerals",
+        "t": [
+          [
+            "M.1",
+            "Production of major minerals"
+          ],
+          [
+            "M.2",
+            "Energy consumption by source"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-env-envistats-2024",
+    "d": "env",
+    "n": "EnviStats India 2024: Environment Accounts",
+    "c": [
+      {
+        "n": "Environment accounts · Asset accounts",
+        "t": [
+          [
+            "AA.1",
+            "Forest asset account"
+          ],
+          [
+            "AA.2",
+            "Mineral and energy asset account"
+          ],
+          [
+            "AA.3",
+            "Water asset account"
+          ]
+        ]
+      },
+      {
+        "n": "Environment accounts · Ecosystem accounts",
+        "t": [
+          [
+            "EA.1",
+            "Ecosystem extent account"
+          ],
+          [
+            "EA.2",
+            "Pollination services account"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-brics-jsp-2026",
+    "d": "brics",
+    "n": "BRICS Joint Statistical Publication 2026 (Draft)",
+    "c": [
+      {
+        "n": "Population",
+        "t": [
+          [
+            "P.1",
+            "Total population"
+          ],
+          [
+            "P.2",
+            "Population by age group"
+          ]
+        ]
+      },
+      {
+        "n": "Economy",
+        "t": [
+          [
+            "EC.1",
+            "GDP growth rate"
+          ],
+          [
+            "EC.2",
+            "GDP per capita"
+          ],
+          [
+            "EC.3",
+            "Consumer price inflation"
+          ]
+        ]
+      },
+      {
+        "n": "Energy",
+        "t": [
+          [
+            "EN.1",
+            "Electricity generation"
+          ],
+          [
+            "EN.2",
+            "Primary energy consumption"
+          ]
+        ]
+      },
+      {
+        "n": "Agriculture",
+        "t": [
+          [
+            "AG.1",
+            "Production of cereals"
+          ]
+        ]
+      },
+      {
+        "n": "Trade",
+        "t": [
+          [
+            "TR.1",
+            "Exports and imports of goods"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pub-brics-snapshot-2026",
+    "d": "brics",
+    "n": "Snapshot BRICS JSP 2026",
+    "c": []
+  },
+  {
+    "id": "pub-brics-statement-2025",
+    "d": "brics",
+    "n": "Joint Statement of the Heads of BRICS NSOs",
+    "c": []
+  },
+  {
+    "id": "pub-brics-jsp-2021",
+    "d": "brics",
+    "n": "BRICS Joint Statistical Publication 2021",
+    "c": []
+  }
+]

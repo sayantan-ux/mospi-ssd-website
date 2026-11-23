@@ -1,0 +1,49 @@
+[
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "About",
+    "menu": [
+      "About SSD",
+      "SDG Monitoring",
+      "Social and Welfare Statistics",
+      "EnviStats India",
+      "BRICS Statistics"
+    ]
+  },
+  {
+    "label": "Dashboards",
+    "href": "/dashboards"
+  },
+  {
+    "label": "Documents",
+    "menu": [
+      "Publications",
+      "Press releases"
+    ]
+  },
+  {
+    "label": "News and events",
+    "menu": [
+      "Latest news",
+      "Events and meetings"
+    ]
+  },
+  {
+    "label": "Media",
+    "menu": [
+      "Photo gallery",
+      "Video gallery"
+    ]
+  },
+  {
+    "label": "Key links",
+    "menu": "Ministry portals grid (key-links.json)"
+  },
+  {
+    "label": "Contact us",
+    "href": "/contact"
+  }
+]

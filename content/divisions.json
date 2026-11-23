@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sdg",
+    "name": "SDG Monitoring",
+    "slug": "sdg",
+    "color": "#1B4F9C",
+    "tint": "#EAF0F9",
+    "intro": "The Unit is entrusted with the development of indicator framework for Sustainable Development Goals (SDGs) to facilitate monitoring of SDGs at national level. It has developed a National Indicator Framework (NIF) for SDGs in alignment with the Global Indicator Framework (GIF), with identified data sources and periodicity. The framework is dynamic in nature and is reviewed and refined every year.",
+    "sections": [
+      {
+        "title": "What the unit does",
+        "points": [
+          "Releases the SDG National Indicator Framework Progress Report, with time series data, on 29 June every year on the occasion of Statistics Day.",
+          "Brings out two handbooks with the Progress Report: the Data Snapshot on SDGs and the SDG National Indicator Framework.",
+          "Provides technical assistance to States/UTs in developing, reviewing and refining SDG monitoring frameworks at sub-national level.",
+          "Monitors and coordinates work for 28 global indices pertaining to different Ministries/Departments for which MoSPI is the line Ministry.",
+          "Works on disability statistics and certain global indices."
+        ]
+      },
+      {
+        "title": "Key initiatives",
+        "points": [
+          "Guidelines for developing the monitoring framework for tracking the progress of SDGs at sub-national level.",
+          "Exploring adoption or adaptation of SDG global indicators in the NIF through consultations with Ministries/Departments and UN agencies.",
+          "Engaging with ministries to assess sector-specific data needs and strengthen administrative data sources for unaddressed targets.",
+          "The India SDG Dashboard, giving goal- and target-wise data visualisations for each indicator in the NIF."
+        ]
+      }
+    ],
+    "tagline": "Tracking India’s progress on all 17 Goals",
+    "summary": "Develops the National Indicator Framework and releases its Progress Report every year on Statistics Day.",
+    "keyFigure": {
+      "value": "277",
+      "label": "national indicators across the 17 Goals"
+    },
+    "flagship": "pub-sdg-nif-report-2026",
+    "image": "img/sdg_water.jpg",
+    "dashboard": "https://www.sdgindia2030.mospi.gov.in/dashboard/"
+  },
+  {
+    "id": "sws",
+    "name": "Social and Welfare Statistics",
+    "slug": "sws",
+    "color": "#9E560C",
+    "tint": "#FBF0E2",
+    "intro": "An aggregator of information of multi-domain statistics, including gender statistics, to pursue the SDGs’ underlying objective of ‘Leaving No One Behind’.",
+    "sections": [
+      {
+        "title": "What the unit does",
+        "points": [
+          "Brings out Women and Men in India on an annual basis since 1995, with gender-disaggregated data on health, education, participation in economy, decision making and impediments in empowerment.",
+          "Brings out ad hoc publications: Children in India, Youth in India and Elderly in India.",
+          "Social statistics covering population, health, labour and employment, migration, social protection, culture and tourism, education and housing.",
+          "Work related to disasters related statistics, the geospatial statistical framework, the National Data Bank and SAARC activities."
+        ]
+      }
+    ],
+    "tagline": "Statistics that count every citizen",
+    "summary": "Brings out Women and Men in India every year since 1995, with Children, Youth and Elderly in India.",
+    "keyFigure": {
+      "value": "1995",
+      "label": "Women and Men in India, published every year since"
+    },
+    "flagship": "pub-sws-wmi-2025",
+    "image": "img/sws_family.jpg"
+  },
+  {
+    "id": "env",
+    "name": "EnviStats India",
+    "slug": "environment",
+    "color": "#1D704A",
+    "tint": "#E4F2EA",
+    "intro": "Environmental Economic Accounting helps in understanding the linkages between environment and the economy using the internationally accepted System of Environmental Economic Accounting (SEEA). NSO, India initiated compiling SEEA-compliant accounts in 2018, which has now become a regular feature (EnviStats India: Environment Accounts), covering land, water, soil, minerals, energy, forests, ocean and more.",
+    "sections": [
+      {
+        "title": "Environment statistics",
+        "points": [
+          "EnviStats India: Environment Statistics, published since 2018 following the UNSD Framework for Development of Environment Statistics (FDES 2013).",
+          "Covers six components: environment conditions and quality; environment resources and their uses; residuals; extreme events and disasters; human settlements and environment health; environment protection, management and regulations."
+        ]
+      },
+      {
+        "title": "Key initiatives",
+        "points": [
+          "Strategy for Environmental Economic Accounting: a road map for compiling environment accounts in India.",
+          "Ocean accounting: India joined the Global Ocean Accounts Partnership in 2020, and released Ocean Accounts in India: A Framework in January 2025.",
+          "Urban accounting: identified as a priority area to support green urban development. A concept note has been prepared.",
+          "Exploring collaboration with the National Remote Sensing Centre (NRSC) on geospatial data for ecosystem accounting."
+        ]
+      }
+    ],
+    "tagline": "Measuring nature’s value to the economy",
+    "summary": "Compiles environment statistics and SEEA-compliant environment accounts for India.",
+    "keyFigure": {
+      "value": "SEEA",
+      "label": "the UN framework behind India’s environment accounts"
+    },
+    "flagship": "pub-env-envistats-2025",
+    "image": "img/env_bee.jpg"
+  },
+  {
+    "id": "brics",
+    "name": "BRICS Statistics",
+    "slug": "brics",
+    "color": "#A8432E",
+    "tint": "#F8E8E3",
+    "intro": "The division collates and compiles tables for the BRICS Joint Statistical Publication (JSP), in coordination with around 37 line Ministries. The data and tables are provided to the host country, which finalises the publication and releases it during the Heads of NSO meeting.",
+    "sections": [
+      {
+        "title": "About the Joint Statistical Publication",
+        "points": [
+          "The publication has 15 chapters. The first chapter summarises the remaining 14, presenting comparable statistics of the five countries.",
+          "The other 14 chapters reflect different aspects of the past development and current status of the individual countries."
+        ]
+      },
+      {
+        "title": "What the unit does",
+        "points": [
+          "Provides inputs for the technical meeting of BRICS NSOs held in March/April, and the Heads of NSOs meeting held in October/November every year.",
+          "Arranges bilateral meetings, in communication with the Ministry of External Affairs, Indian missions and representatives of the host country.",
+          "Makes all arrangements when the BRICS chairship comes to India: meetings, release of publications and coordination with other countries."
+        ]
+      }
+    ],
+    "tagline": "Comparable statistics with BRICS partners",
+    "summary": "Compiles India’s tables for the BRICS Joint Statistical Publication with around 37 line Ministries.",
+    "keyFigure": {
+      "value": "2026",
+      "label": "the year India chairs BRICS statistical cooperation"
+    },
+    "flagship": "pub-brics-jsp-2026",
+    "image": "img/brics_hero.jpg"
+  }
+]

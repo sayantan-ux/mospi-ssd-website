@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.poster{background:#3A140B;color:#fff}
+.photo{position:absolute;z-index:0;right:-80px;top:-150px;width:1300px;height:auto;filter:sepia(.72) saturate(1.5) hue-rotate(-12deg) brightness(.98) contrast(1.08)}
+.glow{position:absolute;inset:0;z-index:1;background:radial-gradient(40% 70% at 70% 20%,rgba(255,176,84,.35),transparent 70%),linear-gradient(0deg,rgba(120,40,15,.55),transparent 45%)}
+.fade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#3A140B 0%,#3A140B 30%,rgba(58,20,11,.88) 42%,rgba(58,20,11,.35) 58%,rgba(58,20,11,0) 70%)}
+.rays{position:absolute;inset:0;z-index:2}
+.copy{left:120px;top:166px;width:720px}
+.kick{color:#F2B25C}
+.h{margin-top:20px;font-size:62px;line-height:1.05}
+.sup{margin-top:24px;font-size:24px;line-height:1.45;color:rgba(255,255,255,.88)}
+.sup b{font-weight:700;color:#fff}
+.hin{margin-top:20px;font-size:21px;color:rgba(255,226,190,.78)}
+.lock,.sig{color:#fff}
+.sig{color:rgba(255,255,255,.72)}
+body.m .photo{right:-330px;top:150px;width:1560px}
+body.m .fade{background:linear-gradient(180deg,#3A140B 0%,#3A140B 44%,rgba(58,20,11,.6) 56%,rgba(58,20,11,0) 68%)}
+body.m .copy{left:64px;top:150px;width:1060px}
+body.m .h{font-size:66px}
+body.m .sig{display:none}
+</style></head><body><script>if(location.search.indexOf("m")>-1)document.body.classList.add("m")</script><div class="poster">
+<img class="photo" src="brics_hero.jpg" alt="">
+<div class="glow"></div><div class="fade"></div>
+<svg class="rays" id="rays"></svg>
+<div class="lock"><img src="emblem_white.png" alt=""><span class="rule"></span><span class="t"><span class="hi">सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय</span><span class="en">Ministry of Statistics and Programme Implementation</span><span class="sub">National Statistics Office</span></span></div>
+<div class="copy"><p class="kick">India’s BRICS Chairship 2026</p>
+<h1 class="h">India hosts the Heads of BRICS National Statistical Offices</h1>
+<p class="sup">Lucknow · <b>3 and 4 August 2026</b></p>
+<p class="hin">ब्रिक्स सांख्यिकी सहयोग, भारत की अध्यक्षता में</p></div>
+<div class="sig"><i></i>Social Statistics Division · National Statistics Office · Government of India</div>
+</div>
+<script>
+var m=document.body.classList.contains('m'),W=m?1200:1800,H=m?900:600,svg=document.getElementById('rays');
+svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('width',W);svg.setAttribute('height',H);
+var img=document.querySelector('.photo');
+function draw(){
+  var r=img.getBoundingClientRect(), P=svg.getBoundingClientRect(), k=W/P.width;
+  var tx=(r.left-P.left+r.width*0.535)*k, ty=(r.top-P.top+r.height*0.50)*k;   // the archway opening
+  var C=['#F2B25C','#E0533F','#4F86C6','#4FA36B','#F7D08A'];
+  var xs=m?[120,380,700,980,1200]:[960,1110,1470,1640,1800];
+  var s='';
+  xs.forEach(function(x,i){var y=H+4, mx=(x+tx)/2+(x<tx?-70:70), my=(y+ty)/2+50;
+    s+='<path d="M'+x+' '+y+' Q'+mx+' '+my+' '+tx+' '+ty+'" fill="none" stroke="'+C[i]+'" stroke-width="3" stroke-linecap="round" opacity=".85"/>';});
+  s+='<circle cx="'+tx+'" cy="'+ty+'" r="26" fill="rgba(255,214,150,.22)"/><circle cx="'+tx+'" cy="'+ty+'" r="8" fill="#FFE2B0"/>';
+  svg.innerHTML=s;
+}
+if(img.complete) draw(); else img.onload=draw;
+</script></body></html>

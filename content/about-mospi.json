@@ -1,0 +1,110 @@
+{
+  "note": "Commented out on the prototype About page. Kept for reference.",
+  "about": "Ministry of Statistics and Programme Implementation (MoSPI) came into existence as an independent Ministry on 15th October 1999 after the merger of the Department of Statistics and the Department of Programme Implementation. The Ministry is the nodal agency for planned and organized development of the statistical system in the country and coordination of statistical activities among different stakeholders in Government of India, State Governments, Union Territories as well as meeting requirements of the International Agencies.",
+  "vision": "To create a sound and dynamic statistical system for informed citizenry, data-driven policies and decision making and playing a pivotal role in addressing societal challenges and promoting inclusive growth for driving sustainable development.",
+  "mission": [
+    "Foster innovation in official statistics for policy insights.",
+    "Maintain confidentiality and ensure impartiality in statistics.",
+    "Streamline the National Statistical System for efficiency.",
+    "Enhance human resource capacity in the statistical domain.",
+    "Contribute to international statistical initiatives.",
+    "Monitor implementation of socio-economic programs.",
+    "Oversee large projects for high performance.",
+    "Provide timely and reliable data for informed decision-making.",
+    "Develop and enhance statistical standards and methodologies.",
+    "Address emerging data needs while reducing redundancy."
+  ],
+  "responsibilities": [
+    {
+      "title": "Preparation of National Accounts",
+      "description": "Prepares national accounts as well as publishes annual estimates of national product, government and private consumption expenditure, capital formation, savings, estimates of capital stock and consumption of fixed capital, as also the state level gross capital formation of supra-regional sectors and prepares comparable estimates of State Domestic Product (SDP) at current prices"
+    },
+    {
+      "title": "Coordination and Advisory Ministry on statistical matters",
+      "description": "Coordinates the statistical work in respect of the Ministries/Departments of the Government of India and State Statistical Bureaus (SSBs), advises the Ministries/Departments of the Government of India on statistical methodology and on statistical analysis of data"
+    },
+    {
+      "title": "Nodal Agency for planned development of statistical system",
+      "description": "Acts as the nodal agency for planned development of the statistical system in the country, lays down and maintains norms and standards in the field of statistics, involving concepts and definitions, methodology of data collection, processing of data and dissemination of results;"
+    },
+    {
+      "title": "Liaison with International Organization",
+      "description": "Maintains liaison with international statistical organizations, such as, United Nations Statistical Division (UNSD), Economic and Social Commission for Asia and the Pacific (ESCAP), Statistical Institute for Asia and the Pacific (SIAP), International Monetary Fund (IMF), Asian Development Bank (ADB), Food and Agriculture Organization (FAO), International Labour Organization (ILO), etc."
+    },
+    {
+      "title": "Compilation and release of IIP/CPI",
+      "description": "Compiles and releases the Index of Industrial Production (IIP) every month in the form of ‘quick estimates’; conducts Annual Survey of Industries (ASI); and provides statistical information to assess and evaluate the changes in the growth, composition and structure of the organized manufacturing sector and compiles and releases the Consumer Price Index(CPI)."
+    },
+    {
+      "title": "All India Economic Census",
+      "description": "Organizes and conducts periodic all-India Economic Censuses and follow-up enterprise surveys, provides an in-house facility to process the data collected through various socio economic surveys and follow-up enterprise surveys of Economic Censuses;"
+    },
+    {
+      "title": "Conducts Large Scale all India sample Survey",
+      "description": "Conducts large scale all-India sample surveys for creating the database needed for studying the impact of specific problems for the benefit of different population groups in diverse socio economic areas, such as employment, consumer expenditure, housing conditions and environment, literacy levels, health, nutrition, family welfare, etc;"
+    },
+    {
+      "title": "Examination of Survey Reports",
+      "description": "Examines the survey reports from the technical angle and evaluates the sampling design including survey feasibility studies in respect of surveys conducted by the National agencies; and disseminates data, on request, to the United Nations agencies like the UNSD, the ESCAP, the ILO and other international agencies"
+    },
+    {
+      "title": "Dissemination of Statistical Report",
+      "description": "Dissemination of statistical information on various aspects through a number of publications distributed to Government, semi-Government, or private data users"
+    },
+    {
+      "title": "Release grant in Aid",
+      "description": "Releases grants-in-aid to registered Non-Governmental Organizations and research institutions of repute for undertaking special studies or surveys, printing of statistical reports, and financing seminars, workshops and conferences relating to different subject areas of official statistics"
+    }
+  ],
+  "wings": [
+    [
+      "Central Statistics",
+      [
+        "Economics Statistics Division (ESD)",
+        "Social Statistics Division (SSD)",
+        "National Accounts Division (NAD)",
+        "Price Statistics Division (PSD)"
+      ]
+    ],
+    [
+      "National Sample Survey",
+      [
+        "Household Survey Division (HSD)",
+        "Enterprise Survey Division (EnSD)",
+        "Field Operations Division (FOD)",
+        "Coordination and Quality Control Division (C&QCD)"
+      ]
+    ],
+    [
+      "Data Governance",
+      [
+        "Capacity Development Division",
+        "Coordination and International Cooperation Division (CICD)",
+        "Administrative Statistics & Policy Division (ASPD)",
+        "Data Informatics & Innovation Division (DIID)",
+        "State Unit"
+      ]
+    ],
+    [
+      "Programme Implementation (PI)",
+      [
+        "Infrastructure and Project Monitoring Division (IPMD)",
+        "Member of Parliament Local Area Development Scheme (MPLADS)"
+      ]
+    ],
+    [
+      "Administration and Others",
+      [
+        "Subordinate Statistical Service (SSS)",
+        "Research & Analysis Division (RAD)",
+        "Media & Publicity Unit (MPU)",
+        "Budget and Finance Division",
+        "Administration Division",
+        "National Statistical Commission Secretariat (NSCS)",
+        "Indian Statistical Service Division",
+        "Vigilance Division",
+        "Indian Statistical Institute (ISI)"
+      ]
+    ]
+  ]
+}

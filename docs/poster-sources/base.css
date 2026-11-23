@@ -1,0 +1,25 @@
+@import url(fonts.css);
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{font-family:'Noto Sans',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+.poster{position:relative;width:1800px;height:600px;overflow:hidden;isolation:isolate}
+body.m .poster{width:1200px;height:900px}
+/* lockup */
+.lock{position:absolute;left:120px;top:44px;display:flex;align-items:center;gap:16px;z-index:5}
+.lock img{height:62px;width:auto}
+.lock .rule{width:1px;height:46px;background:currentColor;opacity:.35}
+.lock .t{display:flex;flex-direction:column;line-height:1.2}
+.lock .hi{font-size:13px;font-weight:500;opacity:.85}
+.lock .en{font-size:17px;font-weight:700;letter-spacing:-.005em}
+.lock .sub{font-size:13px;font-weight:500;opacity:.8}
+/* signature */
+.sig{position:absolute;left:120px;bottom:34px;z-index:5;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.02em}
+.sig i{display:inline-block;width:28px;height:2px;background:currentColor;opacity:.6}
+/* copy */
+.copy{position:absolute;z-index:4}
+.kick{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.h{font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.sup{font-weight:500}
+.hin{font-weight:600}
+body.m .lock{left:64px;top:44px}
+body.m .sig{left:64px;bottom:34px}

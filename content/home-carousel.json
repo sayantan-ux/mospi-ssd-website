@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sdg",
+    "image": "img/hero/ssd-sdg.jpg",
+    "image2x": "img/hero/ssd-sdg@2x.jpg",
+    "imageMobile": "img/hero/ssd-sdg-m.jpg",
+    "link": "/publications/pub-sdg-nif-report-2026",
+    "alt": "SDG-NIF Progress Report 2026. Seventeen Goals. One nation’s progress. Released on Statistics Day, 29 June 2026."
+  },
+  {
+    "id": "sws",
+    "image": "img/hero/ssd-sws.jpg",
+    "image2x": "img/hero/ssd-sws@2x.jpg",
+    "imageMobile": "img/hero/ssd-sws-m.jpg",
+    "link": "/publications/pub-sws-wmi-2025",
+    "alt": "Women and Men in India 2025. Every citizen counts. Equally. Published every year since 1995, released 29 April 2026."
+  },
+  {
+    "id": "brics",
+    "image": "img/hero/ssd-brics.jpg",
+    "image2x": "img/hero/ssd-brics@2x.jpg",
+    "imageMobile": "img/hero/ssd-brics-m.jpg",
+    "link": "/news/news-brics-heads-2026",
+    "alt": "India hosts the Heads of BRICS National Statistical Offices. Lucknow, 3 and 4 August 2026."
+  }
+]

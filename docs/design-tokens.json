@@ -1,0 +1,47 @@
+{
+  "colors": {
+    "--navy": "#0B1F3A",
+    "--primary": "#1B4F9C",
+    "--primary-dark": "#123A75",
+    "--primary-tint": "#EAF0F9",
+    "--ink": "#111827",
+    "--muted": "#4A5262",
+    "--subtle": "#646C7A",
+    "--line": "#E5E7EB",
+    "--line-strong": "#D0D5DD",
+    "--alt": "#F6F7F9",
+    "--paper": "#FFFFFF",
+    "--r-sm": "6px",
+    "--r": "12px",
+    "--r-lg": "18px",
+    "--r-xl": "24px"
+  },
+  "accents": {
+    "sdg": {
+      "acc": "#1B4F9C",
+      "tint": "#EAF0F9"
+    },
+    "sws": {
+      "acc": "#9E560C",
+      "tint": "#FBF0E2"
+    },
+    "env": {
+      "acc": "#1D704A",
+      "tint": "#E4F2EA"
+    },
+    "brics": {
+      "acc": "#A8432E",
+      "tint": "#F8E8E3"
+    }
+  },
+  "type": {
+    "h2": "38px/46px 600",
+    "h3": "24px/32px 600",
+    "body-l": "18px/30px 400",
+    "body": "16px/26px 400"
+  },
+  "wrap": {
+    "maxWidth": "1296px",
+    "padding": "48px"
+  }
+}

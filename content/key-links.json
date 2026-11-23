@@ -1,0 +1,38 @@
+[
+  {
+    "name": "e-Sankhyiki Portal",
+    "url": "https://esankhyiki.mospi.gov.in/"
+  },
+  {
+    "name": "Microdata Portal",
+    "url": "https://microdata.gov.in"
+  },
+  {
+    "name": "NSSTA Portal",
+    "url": "https://nssta.gov.in/"
+  },
+  {
+    "name": "NSC Portal",
+    "url": "https://nsc.mospi.gov.in/"
+  },
+  {
+    "name": "NMDS Portal",
+    "url": "https://nmds.mospi.gov.in"
+  },
+  {
+    "name": "QPR Portal",
+    "url": "https://qpr.mospi.gov.in/"
+  },
+  {
+    "name": "SDG Portal",
+    "url": "https://sdgindia2030.mospi.gov.in"
+  },
+  {
+    "name": "PAIMANA Portal",
+    "url": "https://paimana.mospi.gov.in"
+  },
+  {
+    "name": "MPLADS Portal",
+    "url": "https://mplads.mospi.gov.in"
+  }
+]

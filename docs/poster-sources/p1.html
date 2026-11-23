@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.poster{background:radial-gradient(70% 120% at 78% 110%,#163E73 0%,#0B2346 45%,#071630 100%);color:#fff}
+.grain{position:absolute;inset:0;z-index:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(90deg,transparent 35%,#000 75%)}
+.ribbon{position:absolute;z-index:1;left:0;top:0;width:100%;height:100%}
+.num{position:absolute;z-index:2;right:110px;bottom:-118px;font-size:760px;font-weight:900;letter-spacing:-.07em;line-height:1;display:flex;filter:drop-shadow(0 30px 60px rgba(0,0,0,.35))}
+.num span{-webkit-background-clip:text;background-clip:text;color:transparent;background-repeat:no-repeat}
+.d1{background-image:url(sdg_school.jpg);background-size:auto 92%;background-position:62% 70%}
+.d7{background-image:url(sdg_wind.jpg);background-size:auto 100%;background-position:40% 60%}
+.num-edge{position:absolute;z-index:3;right:110px;bottom:-118px;font-size:760px;font-weight:900;letter-spacing:-.07em;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.55)}
+.copy{left:120px;top:168px;width:860px}
+.kick{color:#FCC30B}
+.h{margin-top:20px;font-size:68px}
+.h span{display:block}
+.sup{margin-top:26px;font-size:24px;line-height:1.45;color:rgba(255,255,255,.86)}
+.sup b{font-weight:700;color:#fff}
+.hin{margin-top:22px;font-size:20px;color:rgba(255,255,255,.7)}
+.sig{color:rgba(255,255,255,.75)}
+/* mobile */
+body.m .num,body.m .num-edge{right:70px;bottom:-112px;font-size:500px}
+body.m .copy{left:64px;top:150px;width:1080px}
+body.m .h{font-size:72px}
+body.m .sup{font-size:27px;margin-top:22px}
+body.m .sig{display:none}
+</style></head><body><script>if(location.search.indexOf("m")>-1)document.body.classList.add("m")</script><div class="poster">
+<div class="grain"></div>
+<svg class="ribbon" id="rb" viewBox="0 0 1800 600" preserveAspectRatio="none"></svg>
+<div class="lock"><img src="emblem_white.png" alt=""><span class="rule"></span><span class="t"><span class="hi">सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय</span><span class="en">Ministry of Statistics and Programme Implementation</span><span class="sub">National Statistics Office</span></span></div>
+<div class="num"><span class="d1">1</span><span class="d7">7</span></div><div class="num-edge">17</div>
+<div class="copy"><p class="kick">SDG-NIF Progress Report 2026</p>
+<h1 class="h"><span>Seventeen Goals.</span><span>One nation’s progress.</span></h1>
+<p class="sup">Released on Statistics Day, <b>29 June 2026</b></p>
+<p class="hin">सतत विकास की ओर भारत की प्रगति</p></div>
+<div class="sig"><i></i>Social Statistics Division · National Statistics Office · Government of India</div>
+</div>
+<script>
+var C=['#E5243B','#DDA63A','#4C9F38','#C5192D','#FF3A21','#26BDE2','#FCC30B','#A21942','#FD6925','#DD1367','#FD9D24','#BF8B2E','#3F7E44','#0A97D9','#56C02B','#00689D','#19486A'];
+var m=document.body.classList.contains('m'), svg=document.getElementById('rb');
+var W=m?1200:1800,H=m?900:600; svg.setAttribute('viewBox','0 0 '+W+' '+H);
+var cx=m?880:1400, cy=m?1120:760, r0=m?400:520, w=9, s='';
+C.forEach(function(c,i){var r=r0+i*w; s+='<path d="M '+(cx-r)+' '+cy+' A '+r+' '+r+' 0 0 1 '+(cx+r)+' '+cy+'" fill="none" stroke="'+c+'" stroke-width="'+(w-1)+'" opacity=".9"/>';});
+svg.innerHTML=s;
+</script></body></html>
