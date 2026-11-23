@@ -1,0 +1,2 @@
+import { PublicationLibrary } from "@/components/publication-library"; import { PageHero } from "@/components/ui"; import { publications } from "@/lib/content";
+export const metadata={title:"Publications"}; export default function Page(){return <><PageHero title="Publications" lead="Reports, frameworks, accounts and joint publications from the four divisions."/><section className="section"><div className="wrap"><PublicationLibrary items={publications}/></div></section></>}

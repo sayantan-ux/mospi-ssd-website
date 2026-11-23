@@ -1,0 +1,2 @@
+import { Suspense } from "react"; import { SearchResults } from "@/components/search-results"; import { PageHero } from "@/components/ui";
+export const metadata={title:"Search"};export default function Page(){return <><PageHero title="Search" lead="Find publications, indicators, dashboards, news and pages."/><section className="section"><div className="wrap"><Suspense><SearchResults/></Suspense></div></section></>}

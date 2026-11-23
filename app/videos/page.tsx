@@ -1,0 +1,2 @@
+import { PageHero } from "@/components/ui"; import { formatDate, videos } from "@/lib/content";
+export const metadata={title:"Video gallery"}; export default function Page(){return <><PageHero title="Video gallery" lead="Watch releases, explainers and events from MoSPI."/><section className="section"><div className="wrap card-grid">{videos.map(v=><a className="simple-card" href={v.url||v.src} key={v.id}><p className="eyebrow">Video · {formatDate(v.date)}</p><h2>{v.title}</h2><p>{v.count}</p><span className="text-link">Watch video</span></a>)}</div></section></>}

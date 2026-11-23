@@ -1,0 +1,2 @@
+import { PageHero } from "@/components/ui"; import { keyLinks } from "@/lib/content";
+export const metadata={title:"Key links"}; export default function Page(){return <><PageHero title="Key links" lead="Government data portals and statistical resources."/><section className="section"><div className="wrap portal-grid">{keyLinks.map((l,i)=><a href={l.url} className="portal-card" key={l.url}><span>{String(i+1).padStart(2,"0")}</span><h2>{l.name}</h2><p>Open official portal</p></a>)}</div></section></>}
