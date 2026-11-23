@@ -2974,6 +2974,80 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
   .cf-progress-meta{display:none}
 }
 </style>
+<style>/* Contact us: compact single-screen form */
+#view:has(.cf-sec) .page-hero.ih{padding-top:32px;padding-bottom:40px}
+#view:has(.cf-sec) .page-hero.ih .ph2-title{font-size:42px;line-height:50px}
+.cf-sec{padding:56px 0 104px;background:#fff}
+.cf-grid{display:block;max-width:1200px}
+.cf-main{max-width:none}
+.cf-aside{display:none!important}
+.cf{display:block}
+.cf-summary{margin:0 0 28px;padding:18px 20px;border-radius:12px}
+.cf .cf-step,.cf .cf-step.cf-active{display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.cf .cf-step::before,.cf .cf-sh{display:none!important}
+.cf .cf-step>.cf-sb,.cf .cf-active>.cf-sb{display:block;padding:0;border:0}
+.cf .cf-step:first-of-type{margin-bottom:44px}
+.cf-topic-title{display:block;width:100%;margin:0 0 18px;padding:0;color:var(--ink);font-size:22px;line-height:30px;font-weight:600}
+.cf-tiles{display:flex;flex-wrap:wrap;gap:14px 16px;margin:0;padding:0;border:0}
+.cf-tile{display:flex;width:auto;min-height:58px;padding:12px 30px;border:1.5px solid var(--line-strong);border-radius:999px;background:#fff;box-shadow:none;color:var(--ink);cursor:pointer}
+.cf-tile:has(input[value="pub"]){flex-basis:320px}.cf-tile:has(input[value="web"]){flex-basis:360px}.cf-tile:has(input[value="media"]){flex-basis:160px}.cf-tile:has(input[value="other"]){flex-basis:240px}
+.cf-tile:hover{border-color:var(--primary);background:#F7FAFF}
+.cf-tile:has(input:focus-visible){outline:3px solid color-mix(in srgb,var(--primary) 22%,transparent);outline-offset:2px}
+.cf-tile.on{border-color:var(--primary);background:var(--primary);color:#fff;box-shadow:none}
+.cf-tile input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cf-ti,.cf-tc,.cf-td{display:none!important}
+.cf-tt{display:block;min-width:0;text-align:center;width:100%}
+.cf-tn{display:block;color:inherit;font-size:18px;line-height:30px;font-weight:500;white-space:nowrap}
+.cf-tile.on .cf-tn{color:#fff;font-weight:600}
+#cf-cat-err{margin-top:10px}
+.cf .cf-s2{margin:0 0 46px}
+.cf .cf-s2[hidden]{display:none!important}
+.cf .cf-more[data-cat="pub"]{padding:30px 32px 32px;border-radius:18px;background:#F4F6F8}
+.cf .cf-more[data-cat]:not([data-cat="pub"]){display:none!important}
+.cf .cf-more[data-cat="pub"]>.field{margin:0}
+.cf .cf-more[data-cat="pub"]>.cf-row2:has(#cf-ch){display:block;margin-top:26px}
+.cf .cf-more[data-cat="pub"] .field:has(#cf-ch),.cf .cf-more[data-cat="pub"]>.cf-row2:has(#cf-pg),.cf .cf-more[data-cat="pub"]>.cf-free,.cf .cf-more[data-cat="pub"]>.cf-path{display:none!important}
+.cf .cf-more[data-cat="pub"] .field:has(#cf-tb){width:100%;margin:0}
+.cf-table-hint{display:block;margin:7px 0 12px;color:var(--muted);font-size:15px;line-height:22px;font-weight:400}
+.cf .field>label,.cf .cf-chips>legend{margin-bottom:9px;color:var(--ink);font-size:17px;line-height:24px;font-weight:600}
+.cf .cf-opt{margin-left:6px;color:var(--muted);font-size:15px;font-weight:400}
+.cf .input input,.cf .input select,.cf .input textarea{border-color:var(--line-strong);border-radius:12px;background:#fff;font-size:17px}
+.cf .input input,.cf .input select{height:58px;padding-left:18px;padding-right:48px}
+.cf .input textarea{min-height:202px;padding:18px 20px;line-height:27px;resize:vertical}
+.cf .input:focus-within{border-radius:12px;box-shadow:0 0 0 4px color-mix(in srgb,var(--primary) 15%,transparent)}
+.cf .input:focus-within input,.cf .input:focus-within select,.cf .input:focus-within textarea{border-color:var(--primary)}
+.cf .cf-step:has(#cf-msg){margin-bottom:36px}
+.cf .cf-step:has(#cf-msg) .hint,.cf-file,.cf-count{display:none!important}
+.cf .cf-step:has(#cf-msg) .cf-mf{min-height:0;margin-top:7px}
+.cf .cf-step:has(#cf-org)>.cf-sb>.cf-row2:first-child{gap:32px}
+.cf .cf-step:has(#cf-org)>.cf-sb>.cf-row2:has(#cf-org){display:none!important}
+.cf-submit{display:flex;align-items:center;gap:30px;margin-top:42px;padding:0;border:0}
+.cf-submit .cf-prev,.cf-submit .cf-priv{display:none!important}
+.cf-submit .cf-go{min-width:176px;min-height:58px;justify-content:center;border-radius:12px;font-size:18px}
+.cf-response{margin:0;color:var(--muted);font-size:17px;line-height:26px}
+.cf-done{padding:38px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 16px 40px -34px rgba(11,31,58,.45)}
+@media (max-width:760px){
+  #view:has(.cf-sec) .page-hero.ih{padding-top:24px;padding-bottom:34px}
+  #view:has(.cf-sec) .page-hero.ih .ph2-title{font-size:32px;line-height:39px}
+  .cf-sec{padding:36px 0 72px}
+  .cf-topic-title{font-size:20px;line-height:28px}
+  .cf-tiles{gap:10px}
+  .cf-tile,.cf-tile:has(input[value]){flex:1 1 calc(50% - 5px);min-height:50px;padding:9px 16px}
+  .cf-tn{font-size:15px;line-height:24px;white-space:normal}
+  .cf .cf-step:first-of-type{margin-bottom:34px}
+  .cf .cf-s2{margin-bottom:36px}
+  .cf .cf-more[data-cat="pub"]{padding:22px 18px 24px;border-radius:14px}
+  .cf .input input,.cf .input select{height:54px;font-size:16px}
+  .cf .input textarea{min-height:176px;font-size:16px}
+  .cf .cf-step:has(#cf-org)>.cf-sb>.cf-row2:first-child{grid-template-columns:1fr;gap:20px}
+  .cf-submit{align-items:stretch;flex-direction:column;gap:14px;margin-top:32px}
+  .cf-submit .cf-go{width:100%;min-height:54px}
+  .cf-response{text-align:center;font-size:15px;line-height:22px}
+}
+@media (max-width:430px){
+  .cf-tile,.cf-tile:has(input[value]){flex-basis:100%}
+}
+</style>
 </head>
 <body>
 <div class="site" id="site">
@@ -6424,6 +6498,161 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       pub.value = id; onPub();
       setTimeout(function () { var s2 = $('.cf-s2'); s2.scrollIntoView({ behavior: 'smooth', block: 'start' }); (ch.disabled ? $('#cf-ch-t') : ch).focus({ preventScroll: true }); }, 350);
     }
+  };
+})();
+</script>
+<script>/* Contact us: compact single-screen interaction */
+(function () {
+  'use strict';
+  var PUBS = window.CONTACT_PUBS || [];
+  var CATN = { pub: 'Publication or data', web: 'Website or dashboard', media: 'Media', other: 'Something else' };
+  var TEAM = { sdg: 'SDG Monitoring', sws: 'Social and Welfare Statistics', env: 'EnviStats India', brics: 'BRICS Statistics' };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>\"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  window.initContact = function (root) {
+    if (!root || root.dataset.compactContact === '1') return;
+    root.dataset.compactContact = '1';
+    var $ = function (s) { return root.querySelector(s); };
+    var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
+    var form = $('#cf'); if (!form) return;
+    var pub = $('#cf-pub'), tb = $('#cf-tb'), msg = $('#cf-msg'), summary = $('#cf-summary');
+    var done = $('#cf-done'), tableMap = [];
+
+    function category() { var r = $('input[name="cf-cat"]:checked'); return r ? r.value : ''; }
+    function currentPublication() { return PUBS.filter(function (p) { return p.id === pub.value; })[0]; }
+    function option(value, text) { var o = document.createElement('option'); o.value = value; o.textContent = text; return o; }
+    function fillSelect(el, first, items) {
+      el.innerHTML = ''; el.appendChild(option('', first));
+      items.forEach(function (item) { el.appendChild(option(item[0], item[1])); });
+    }
+    function setError(id, text) {
+      var error = $('#' + id + '-err'); if (error) { error.textContent = text; error.style.display = 'block'; }
+      var field = root.querySelector('[data-for="' + id + '"]'); if (field) field.classList.add('invalid');
+      var el = $('#' + id); if (el) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id + '-err'); }
+      if (id === 'cf-cat') $('#cf-cat').classList.add('invalid');
+    }
+    function clearError(id) {
+      var error = $('#' + id + '-err'); if (error) { error.textContent = ''; error.style.display = ''; }
+      var field = root.querySelector('[data-for="' + id + '"]'); if (field) field.classList.remove('invalid');
+      var el = $('#' + id); if (el) { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+      if (id === 'cf-cat') $('#cf-cat').classList.remove('invalid');
+    }
+    function focusField(id) {
+      var el = id === 'cf-cat' ? $('input[name="cf-cat"]') : $('#' + id);
+      if (!el) return;
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(function () { el.focus({ preventScroll: true }); }, 250);
+    }
+
+    var labels = { pub: 'Publication or data', web: 'Website or dashboard', media: 'Media', other: 'Something else' };
+    $$('input[name="cf-cat"]').forEach(function (radio) {
+      var tile = radio.closest('.cf-tile');
+      if (radio.value === 'data' || radio.value === 'events') { tile.remove(); return; }
+      var name = tile.querySelector('.cf-tn'); if (name) name.textContent = labels[radio.value];
+      radio.addEventListener('change', function () { setCategory(radio.value); });
+    });
+    var legend = $('#cf-cat legend');
+    if (legend) { legend.className = 'cf-topic-title'; legend.textContent = 'What is your question about?'; }
+    $$('.cf-step').forEach(function (step) { step.hidden = false; step.classList.remove('cf-active', 'cf-complete'); });
+    $$('.cf-more').forEach(function (panel) { panel.hidden = panel.dataset.cat !== 'pub'; });
+    var step2 = $('.cf-s2');
+
+    var tableLabel = root.querySelector('label[for="cf-tb"]');
+    if (tableLabel) tableLabel.innerHTML = 'Table <span class="cf-opt">Optional</span><span class="cf-table-hint">Pick the table your question is about, if there is one.</span>';
+    var msgLabel = root.querySelector('label[for="cf-msg"]'); if (msgLabel) msgLabel.textContent = 'Your question';
+    var nameLabel = root.querySelector('label[for="cf-name"]'); if (nameLabel) nameLabel.textContent = 'Name';
+    var emailLabel = root.querySelector('label[for="cf-email"]'); if (emailLabel) emailLabel.textContent = 'Email';
+    msg.placeholder = 'Tell us what you are looking for';
+    var send = form.querySelector('.cf-go');
+    if (send && send.firstChild) send.firstChild.nodeValue = 'Send ';
+    var submit = form.querySelector('.cf-submit');
+    var response = document.createElement('p'); response.className = 'cf-response'; response.textContent = 'We reply within five working days.'; submit.appendChild(response);
+
+    function setCategory(value) {
+      var chosen = $('input[name="cf-cat"][value="' + value + '"]'); if (chosen) chosen.checked = true;
+      $$('.cf-tile').forEach(function (tile) { tile.classList.toggle('on', tile.querySelector('input').value === value); });
+      step2.hidden = value !== 'pub';
+      clearError('cf-cat');
+    }
+    function onPublication() {
+      clearError('cf-pub'); tableMap = [];
+      var p = currentPublication();
+      if (!p) { fillSelect(tb, 'Choose a publication first', []); tb.disabled = true; return; }
+      (p.c || []).forEach(function (chapter) {
+        (chapter.t || []).forEach(function (table) {
+          tableMap.push({ chapter: chapter.n, code: table[0], name: table[1] });
+        });
+      });
+      if (!tableMap.length) { fillSelect(tb, 'No tables listed for this publication', []); tb.disabled = true; return; }
+      fillSelect(tb, 'Choose a table', tableMap.map(function (table, i) {
+        return [String(i), (table.code ? table.code + '  ' : '') + table.name];
+      }));
+      tb.disabled = false;
+    }
+    function selection() {
+      var p = currentPublication(), table = tb.value === '' ? null : tableMap[Number(tb.value)];
+      return { publication: p ? p.n : '', division: p ? p.d : '', chapter: table ? table.chapter : '', table: table ? (table.code ? table.code + ' ' : '') + table.name : '' };
+    }
+
+    pub.addEventListener('change', onPublication);
+    msg.addEventListener('input', function () {
+      var count = $('#cf-count'); if (count) count.textContent = msg.value.length + ' / 2000';
+      if (msg.value.trim().length >= 20) clearError('cf-msg');
+    });
+    ['cf-name', 'cf-email'].forEach(function (id) { $('#' + id).addEventListener('input', function () { clearError(id); }); });
+
+    function validate() {
+      var errors = [], c = category(), email = $('#cf-email').value.trim();
+      ['cf-cat', 'cf-pub', 'cf-msg', 'cf-name', 'cf-email'].forEach(clearError);
+      if (!c) errors.push(['cf-cat', 'Choose what your question is about']);
+      if (c === 'pub' && !pub.value) errors.push(['cf-pub', 'Choose the publication your question is about']);
+      if (msg.value.trim().length < 20) errors.push(['cf-msg', msg.value.trim() ? 'Your question is too short. Add a little more detail.' : 'Write your question']);
+      if (!$('#cf-name').value.trim()) errors.push(['cf-name', 'Enter your name']);
+      if (!email) errors.push(['cf-email', 'Enter your email address']);
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.push(['cf-email', 'Enter an email address in the correct format, like name@example.com']);
+      errors.forEach(function (error) { setError(error[0], error[1]); });
+      if (errors.length) {
+        summary.querySelector('ul').innerHTML = errors.map(function (error) { return '<li><a href="#contact" data-goto="' + error[0] + '">' + esc(error[1]) + '</a></li>'; }).join('');
+        summary.hidden = false; summary.focus(); summary.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else summary.hidden = true;
+      return !errors.length;
+    }
+    summary.addEventListener('click', function (event) {
+      var link = event.target.closest('[data-goto]'); if (!link) return;
+      event.preventDefault(); focusField(link.dataset.goto);
+    });
+    function addDays(number) {
+      var date = new Date(), added = 0;
+      while (added < number) { date.setDate(date.getDate() + 1); if (date.getDay() % 6) added++; }
+      return date;
+    }
+    form.addEventListener('submit', function (event) {
+      event.preventDefault(); if (!validate()) return;
+      var c = category(), selected = selection(), team = 'Social Statistics Division', rows = [['Enquiry', CATN[c]]];
+      if (c === 'pub') {
+        team = TEAM[selected.division] || team;
+        rows.push(['Publication', selected.publication]); if (selected.table) rows.push(['Table', selected.table]);
+      } else if (c === 'web') team = 'Website and dashboard support';
+      else if (c === 'media') team = 'Media and publicity cell';
+      var message = msg.value.trim(); rows.push(['Message', message.length > 160 ? message.slice(0, 157) + '…' : message]);
+      $('#cf-ref').textContent = 'SSD-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+      $('#cf-by').textContent = addDays(5).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+      $('#cf-done-to').innerHTML = 'It has gone to the <b>' + esc(team) + '</b> team. A copy has been sent to ' + esc($('#cf-email').value.trim()) + '.';
+      $('#cf-recap').innerHTML = '<dl>' + rows.map(function (row) { return '<dt>' + esc(row[0]) + '</dt><dd>' + esc(row[1]) + '</dd>'; }).join('') + '</dl>';
+      form.hidden = true; done.hidden = false;
+      window.scrollTo({ top: Math.max(0, done.getBoundingClientRect().top + window.pageYOffset - 110), behavior: 'smooth' });
+      done.focus({ preventScroll: true });
+    });
+    $('#cf-again').addEventListener('click', function () {
+      form.reset(); summary.hidden = true; done.hidden = true; form.hidden = false;
+      var pubRadio = $('input[name="cf-cat"][value="pub"]'); pubRadio.checked = true; setCategory('pub'); onPublication();
+      var count = $('#cf-count'); if (count) count.textContent = '0 / 2000';
+      window.scrollTo({ top: Math.max(0, form.getBoundingClientRect().top + window.pageYOffset - 110), behavior: 'smooth' });
+    });
+
+    var publicationId = window.__cpub || ''; window.__cpub = null;
+    var pubRadio = $('input[name="cf-cat"][value="pub"]'); pubRadio.checked = true; setCategory('pub');
+    if (publicationId) pub.value = publicationId;
+    onPublication();
   };
 })();
 </script>
