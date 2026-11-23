@@ -244,7 +244,7 @@
 /* footer */
 .ftr{background:var(--navy);color:#fff;padding:72px 0 32px}
 .ftr-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1.3fr;gap:40px}
-.ftr h5{margin:0 0 14px;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.ftr h5,.ftr .ftr-heading{margin:0 0 14px;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .ftr ul{margin:0;padding:0;list-style:none}
 .ftr li{font-size:14px;line-height:22px;padding:5px 0;color:rgba(255,255,255,.9)}
 .ftr li a:hover{color:#fff;text-decoration:underline}
@@ -2892,11 +2892,93 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 .cf-ti{flex:none}
 .cf-tt{min-width:0}
 </style>
+<style>/* Contact us: guided accordion refinement */
+#view:has(.cf-sec) .page-hero.ih{padding-top:32px;padding-bottom:48px}
+#view:has(.cf-sec) .page-hero.ih .ph2-title{font-size:44px;line-height:52px}
+.cf-sec{padding:52px 0 96px;background:linear-gradient(180deg,#F7F9FC 0,#fff 280px)}
+.cf-grid{grid-template-columns:minmax(0,1fr) 300px;gap:40px;max-width:1180px}
+.cf{display:grid;gap:12px}
+.cf-step{display:block;padding:0;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(11,31,58,.03);transition:border-color .2s,box-shadow .2s}
+.cf-step::before{display:none}
+.cf-step.cf-active{border-color:color-mix(in srgb,var(--primary) 62%,var(--line));box-shadow:0 10px 30px -22px rgba(11,31,58,.45)}
+.cf-sh{display:grid;grid-template-columns:38px minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;min-height:76px;padding:16px 20px;cursor:pointer;outline:none}
+.cf-sh:hover{background:#FAFBFD}
+.cf-sh:focus-visible{box-shadow:inset 0 0 0 3px var(--primary-tint)}
+.cf-n{grid-column:1;grid-row:1 / 3;width:34px;height:34px;background:#fff;border:1.5px solid var(--line-strong);color:var(--muted);transition:all .2s}
+.cf-active .cf-n{background:var(--primary);border-color:var(--primary);color:#fff}
+.cf-complete .cf-n{font-size:0;background:#E4F2EA;border-color:#B8DDC8;color:#1D704A}
+.cf-complete .cf-n::after{content:"✓";font-size:16px;font-weight:700}
+.cf-h{grid-column:2;grid-row:1;align-self:end;font-size:18px;line-height:25px}
+.cf-step-desc{grid-column:2;grid-row:2;align-self:start;margin-top:2px;font-size:13px;line-height:19px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf-step-toggle{grid-column:3;grid-row:1 / 3;display:flex;align-items:center;gap:10px;color:var(--primary);font-size:13px;font-weight:600}
+.cf-step-toggle::after{content:"⌄";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--alt);color:var(--muted);font-size:16px;transition:transform .2s}
+.cf-active .cf-step-toggle::after{transform:rotate(180deg);background:var(--primary-tint);color:var(--primary)}
+.cf-sb{display:none;grid-column:auto;padding:4px 20px 24px 72px;border-top:1px solid var(--line)}
+.cf-active>.cf-sb{display:block}
+.cf-step:first-of-type .cf-sb{padding-top:20px}
+.cf-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cf-tile{min-height:82px;display:grid;grid-template-columns:38px minmax(0,1fr) 22px;grid-template-rows:auto;align-items:center;gap:12px;padding:14px;border-radius:12px}
+.cf-ti{grid-column:1;width:38px;height:38px}
+.cf-tt{grid-column:2}
+.cf-tc{position:static;grid-column:3;grid-row:1}
+.cf-tn{font-size:14.5px;line-height:20px}
+.cf-td{font-size:12.5px;line-height:18px}
+.cf-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cf-nav .btn{min-width:104px;justify-content:center}
+.cf-submit{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px}
+.cf-submit .cf-prev{grid-column:1;grid-row:1}
+.cf-submit .cf-priv{grid-column:2;grid-row:1;margin:0}
+.cf-submit .cf-go{grid-column:3;grid-row:1}
+.cf-summary{margin:0 0 8px;padding:18px 20px}
+.cf-aside{top:84px}
+.cf-progress-card{margin-bottom:16px;padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 12px 30px -26px rgba(11,31,58,.5)}
+.cf-progress-card h2{margin:0 0 4px;font-size:17px;line-height:24px;font-weight:600;color:var(--ink)}
+.cf-progress-card>p{margin:0 0 18px;font-size:12.5px;line-height:18px;color:var(--muted)}
+.cf-progress-list{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.cf-progress-list button{position:relative;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:center;width:100%;min-height:46px;padding:7px 0;border:0;background:none;text-align:left;color:var(--muted);font:inherit;cursor:pointer}
+.cf-progress-list button::before{content:"";position:absolute;left:12px;top:34px;bottom:-12px;width:1px;background:var(--line)}
+.cf-progress-list li:last-child button::before{display:none}
+.cf-pn{position:relative;z-index:1;display:grid;place-items:center;width:26px;height:26px;border:1px solid var(--line-strong);border-radius:50%;background:#fff;font-size:12px;font-weight:600}
+.cf-progress-list b{display:block;font-size:13px;line-height:18px;font-weight:600;color:var(--muted)}
+.cf-progress-list small{display:block;margin-top:1px;font-size:11.5px;line-height:16px;color:var(--subtle);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf-progress-list .on .cf-pn{border-color:var(--primary);background:var(--primary);color:#fff}
+.cf-progress-list .on b{color:var(--ink)}
+.cf-progress-list .done .cf-pn{font-size:0;border-color:#B8DDC8;background:#E4F2EA;color:#1D704A}
+.cf-progress-list .done .cf-pn::after{content:"✓";font-size:12px}
+.cf-progress-meta{display:grid;gap:10px;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.cf-progress-meta div{display:grid;grid-template-columns:66px minmax(0,1fr);gap:8px;font-size:12.5px;line-height:18px}
+.cf-progress-meta dt{color:var(--subtle)}.cf-progress-meta dd{margin:0;color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf-card{border:1px solid var(--line);border-radius:16px;background:#fff}
+.cf-ci{padding:14px 0}.cf-ci .ico-tile{background:var(--primary-tint)}
+.cf-links{margin-top:12px}.cf-links a{padding:12px 4px;font-size:14px}
+@media (max-width:960px){
+  .cf-grid{grid-template-columns:1fr;gap:24px}
+  .cf-aside{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cf-progress-card{margin:0}.cf-links,.cf-rti{grid-column:1 / -1}.cf-card{height:100%}
+}
+@media (max-width:600px){
+  #view:has(.cf-sec) .page-hero.ih{padding-top:24px;padding-bottom:36px}
+  #view:has(.cf-sec) .page-hero.ih .ph2-title{font-size:32px;line-height:39px}
+  .cf-sec{padding:28px 0 64px}
+  .cf{gap:10px}
+  .cf-sh{grid-template-columns:32px minmax(0,1fr) auto;min-height:70px;padding:14px}
+  .cf-n{width:30px;height:30px}.cf-h{font-size:16.5px;line-height:23px}.cf-step-desc{font-size:12px;line-height:17px}
+  .cf-step-toggle{font-size:0}.cf-step-toggle::after{width:24px;height:24px}
+  .cf-sb{padding:4px 14px 20px;border-top:1px solid var(--line)}
+  .cf-tiles{grid-template-columns:1fr}.cf-tile{min-height:70px}
+  .cf-nav{flex-direction:column-reverse;align-items:stretch}.cf-nav .btn{width:100%;min-height:46px}
+  .cf-submit{display:flex;align-items:stretch;flex-direction:column-reverse}.cf-submit .cf-go,.cf-submit .cf-prev{width:100%;justify-content:center;min-height:46px}
+  .cf-aside{display:block}.cf-progress-card{margin-bottom:14px}.cf-card{height:auto}
+  .cf-progress-list{grid-template-columns:repeat(4,1fr);gap:4px}.cf-progress-list button{display:flex;flex-direction:column;justify-content:flex-start;gap:5px;text-align:center;min-height:62px;padding:4px}
+  .cf-progress-list button::before{left:50%;right:-58%;top:17px;bottom:auto;width:auto;height:1px}.cf-progress-list b{font-size:10.5px;line-height:14px}.cf-progress-list small{display:none}
+  .cf-progress-meta{display:none}
+}
+</style>
 </head>
 <body>
 <div class="site" id="site">
   <div class="progress" id="progress"></div>
-  <header class="site-header" id="site-header"><a class="skip" data-action="skip" href="#home">Skip to main content</a>
+  <header class="site-header" id="site-header"><a class="skip" data-action="skip" href="#view">Skip to main content</a>
 <div class="topbar">
 <div class="wrap">
 <div class="grp"><span class="deva" lang="hi">भारत सरकार</span><span class="sep"></span><span>Government of India</span></div>
@@ -2931,7 +3013,7 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
   <div class="mnav" id="mnav" hidden><div class="mnav-in"><a class="mn-home" href="#home">Home</a><details class="mn-sec"><summary>About<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="#about">About SSD</a></li><li><a href="#sdg">SDG Monitoring</a></li><li><a href="#sws">Social and Welfare Statistics</a></li><li><a href="#environment">EnviStats India</a></li><li><a href="#brics">BRICS Statistics</a></li><li><a href="#whos-who">Who’s who</a></li><li><a href="#contact">Contact us</a></li></ul></details><a class="mn-home" href="#dashboards">Dashboards</a><details class="mn-sec"><summary>Documents<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="#publications">Publications library</a></li><li><a href="#press-releases">Press releases</a></li><li><a href="#resources">Methods and resources</a></li></ul></details><details class="mn-sec"><summary>News and events<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="#news">All news and events</a></li><li><a href="#news">Events and meetings</a></li></ul></details><details class="mn-sec"><summary>Media<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="#photos">Photo gallery</a></li><li><a href="#videos">Video gallery</a></li></ul></details><details class="mn-sec"><summary>Key links<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="#links">All key links</a></li><li><a href="https://esankhyiki.mospi.gov.in/" data-action="external" data-url="https://esankhyiki.mospi.gov.in/" data-site="e-Sankhyiki Portal">e-Sankhyiki Portal<svg aria-hidden="true" class="icon icon-14" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M12 7H6v11h11v-6"/></svg></a></li><li><a href="https://microdata.gov.in" data-action="external" data-url="https://microdata.gov.in" data-site="Microdata Portal">Microdata Portal<svg aria-hidden="true" class="icon icon-14" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M12 7H6v11h11v-6"/></svg></a></li><li><a href="https://nssta.gov.in/" data-action="external" data-url="https://nssta.gov.in/" data-site="NSSTA Portal">NSSTA Portal<svg aria-hidden="true" class="icon icon-14" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M12 7H6v11h11v-6"/></svg></a></li><li><a href="https://nsc.mospi.gov.in/" data-action="external" data-url="https://nsc.mospi.gov.in/" data-site="NSC Portal">NSC Portal<svg aria-hidden="true" class="icon icon-14" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M12 7H6v11h11v-6"/></svg></a></li></ul></details><a class="mn-home" href="#contact">Contact us</a><div class="mn-acts"><a class="btn btn-secondary" href="#login">Log in</a><a class="btn btn-primary" href="#signup">Sign up</a></div></div></div>
   <div class="sov" id="sov" hidden><div class="sov-dim" data-sov-close></div><div class="sov-card" role="dialog" aria-modal="true" aria-label="Search"><form class="sov-f" id="sov-f" role="search"><label class="sov-box"><svg aria-hidden="true" class="icon icon-20" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input type="search" id="sov-q" placeholder="Ask a question or search" aria-label="Search" autocomplete="off"></label><button type="button" class="sov-x" data-sov-close aria-label="Close search">Esc</button></form><p class="sr-int" id="sov-int" hidden></p><div class="sov-res" id="sov-res" role="listbox"></div><div class="sov-foot"><span><svg aria-hidden="true" class="icon icon-14" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Understands everyday words: ‘jobs’ finds labour force, ‘kids’ finds children.</span><span><kbd>↑</kbd><kbd>↓</kbd> to move <kbd>↵</kbd> to open</span></div></div></div>
   <div class="mega-dim" id="mega-dim"></div>
-  <div id="view" class="view" tabindex="-1"></div>
+  <main id="view" class="view" tabindex="-1"></main>
   <div class="site-footer" id="site-footer"><footer class="ftr">
 <div class="wrap">
 <div class="ftr-alert">
@@ -2944,9 +3026,9 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 <p class="row body-s" style="align-items: flex-start; color: rgba(255,255,255,.82); max-width: 320px"><svg aria-hidden="true" class="icon icon-18" viewbox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg>Khurshid Lal Bhawan, Janpath, New Delhi 110001</p>
 <p class="row body-s" style="color: rgba(255,255,255,.82)"><svg aria-hidden="true" class="icon icon-18" viewbox="0 0 24 24"><rect height="13" rx="2" width="17" x="3.5" y="5.5"></rect><path d="m4 7 8 6 8-6"></path></svg>cso.ssd-mospi@gov.in</p>
 </div>
-<div><h5>Divisions</h5><ul><li><a href="#sdg">SDG Monitoring</a></li><li><a href="#sws">Social and Welfare Statistics</a></li><li><a href="#environment">EnviStats India</a></li><li><a href="#brics">BRICS Statistics</a></li></ul></div>
-<div><h5>Explore</h5><ul><li><a href="#publications">Publications</a></li><li><a href="#data">Data and tools</a></li><li><a href="#news">News and events</a></li><li><a href="#resources">Resources</a></li><li><a href="#about">About the division</a></li></ul></div>
-<div><h5>Help and policies</h5><ul><li><a href="#accessibility">Accessibility statement</a></li><li><a href="#copyright">Copyright and hyperlinking</a></li><li><a href="#privacy">Privacy and terms</a></li><li><a href="#rti">RTI</a></li><li><a href="#sitemap">Sitemap</a></li></ul></div>
+<div><p class="ftr-heading">Divisions</p><ul><li><a href="#sdg">SDG Monitoring</a></li><li><a href="#sws">Social and Welfare Statistics</a></li><li><a href="#environment">EnviStats India</a></li><li><a href="#brics">BRICS Statistics</a></li></ul></div>
+<div><p class="ftr-heading">Explore</p><ul><li><a href="#publications">Publications</a></li><li><a href="#data">Data and tools</a></li><li><a href="#news">News and events</a></li><li><a href="#resources">Resources</a></li><li><a href="#about">About the division</a></li></ul></div>
+<div><p class="ftr-heading">Help and policies</p><ul><li><a href="#accessibility">Accessibility statement</a></li><li><a href="#copyright">Copyright and hyperlinking</a></li><li><a href="#privacy">Privacy and terms</a></li><li><a href="#rti">RTI</a></li><li><a href="#sitemap">Sitemap</a></li></ul></div>
 </div>
 <div class="ftr-bot">
 <span>© 2026 Ministry of Statistics and Programme Implementation, Government of India</span>
@@ -2959,7 +3041,7 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 <div class="modal" id="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-t"><span class="ico-tile"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span><h2 class="h3 mt-20" id="modal-t">You are leaving this website</h2><p class="body muted mt-12" id="modal-p"></p><div class="row mt-32" style="gap: 12px; justify-content: flex-end"><a href="#home" class="btn btn-secondary" data-action="modal-close">Stay here</a><a href="https://www.mospi.gov.in/" target="_blank" rel="noopener" class="btn btn-primary" id="modal-go">Continue<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a></div></div></div>
 <div class="drawer-dim" id="drawer-dim"></div>
-<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="dr-title"><div class="dr-head"><div><p class="dr-code" id="dr-code"></p><h2 class="dr-title" id="dr-title"></h2></div><button class="dr-close" id="dr-close" aria-label="Close"><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="dr-body" id="dr-body"></div><div class="dr-foot" id="dr-foot"></div></aside>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="dr-title" inert><div class="dr-head"><div><p class="dr-code" id="dr-code"></p><h2 class="dr-title" id="dr-title"></h2></div><button class="dr-close" id="dr-close" aria-label="Close"><svg class="icon icon-18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="dr-body" id="dr-body"></div><div class="dr-foot" id="dr-foot"></div></aside>
 <div class="sortmenu" id="sortmenu" hidden><a href="#publications" data-sort="new">Newest first</a><a href="#publications" data-sort="old">Oldest first</a><a href="#publications" data-sort="az">Title A to Z</a></div>
 <template id="t-home" data-layout="site" data-nav="" data-title="Home">
 <section class="hc" aria-roledescription="carousel" aria-label="Highlights from the National Statistics Office"><div class="hc-stage" tabindex="-1"><div class="hc-track" aria-live="off"><div class="hc-slide hc-poster hc-sdg" role="group" aria-roledescription="slide" aria-label="1 of 3" data-i="0"><a class="hc-link" href="#pub-sdg-nif-report-2026"><picture><source media="(max-width: 860px)"/><img class="hc-img hc-cover" data-isrc="img/hero/ssd-sdg.jpg" alt="SDG-NIF Progress Report 2026. Seventeen Goals. One nation’s progress. Released on Statistics Day, 29 June 2026. सतत विकास की ओर भारत की प्रगति. Social Statistics Division, National Statistics Office, Government of India." width="1800" height="600" draggable="false"/></picture></a></div><div class="hc-slide hc-poster hc-sws" role="group" aria-roledescription="slide" aria-label="2 of 3" data-i="1"><a class="hc-link" href="#pub-sws-wmi-2025"><picture><source media="(max-width: 860px)"/><img class="hc-img hc-cover" data-isrc="img/hero/ssd-sws.jpg" alt="Women and Men in India 2025. Every citizen counts. Equally. Published every year since 1995, released 29 April 2026. हर नागरिक की गिनती, बराबरी से. Social Statistics Division, National Statistics Office, Government of India." width="1800" height="600" draggable="false"/></picture></a></div><div class="hc-slide hc-poster hc-brics" role="group" aria-roledescription="slide" aria-label="3 of 3" data-i="2"><a class="hc-link" href="#news-brics-heads-2026"><picture><source media="(max-width: 860px)"/><img class="hc-img hc-cover" data-isrc="img/hero/ssd-brics.jpg" alt="India’s BRICS Chairship 2026. India hosts the Heads of BRICS National Statistical Offices. Lucknow, 3 and 4 August 2026. ब्रिक्स सांख्यिकी सहयोग, भारत की अध्यक्षता में. Social Statistics Division, National Statistics Office, Government of India." width="1800" height="600" draggable="false"/></picture></a></div><div class="hc-slide hc-poster hc-sdg is-clone" aria-hidden="true" inert data-i="0"><a class="hc-link" href="#pub-sdg-nif-report-2026"><picture><source media="(max-width: 860px)"/><img class="hc-img hc-cover" data-isrc="img/hero/ssd-sdg.jpg" alt="SDG-NIF Progress Report 2026. Seventeen Goals. One nation’s progress. Released on Statistics Day, 29 June 2026. सतत विकास की ओर भारत की प्रगति. Social Statistics Division, National Statistics Office, Government of India." width="1800" height="600" draggable="false"/></picture></a></div></div><button type="button" class="hc-arrow hc-prev" aria-label="Previous slide"><svg aria-hidden="true" class="icon icon-20" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="hc-arrow hc-next" aria-label="Next slide"><svg aria-hidden="true" class="icon icon-20" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><div class="hc-segs" role="group" aria-label="Choose slide"><button type="button" class="hc-seg on" data-i="0" aria-label="Slide 1 of 3" aria-current=true><i></i></button><button type="button" class="hc-seg" data-i="1" aria-label="Slide 2 of 3"><i></i></button><button type="button" class="hc-seg" data-i="2" aria-label="Slide 3 of 3"><i></i></button></div></div></section>
@@ -6097,18 +6179,115 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
     var pub = $('#cf-pub'), ch = $('#cf-ch'), tb = $('#cf-tb'), free = $('.cf-free'), path = $('#cf-path');
     var msg = $('#cf-msg'), count = $('#cf-count'), summary = $('#cf-summary');
-    var revealed = false;
+    var revealed = false, activeStep = 1, progressCard = null;
 
     function cat() { var r = $('input[name="cf-cat"]:checked'); return r ? r.value : ''; }
+    function stepForField(id) {
+      if (id === 'cf-cat') return 1;
+      if (id === 'cf-pub' || id === 'cf-outlet') return 2;
+      if (id === 'cf-msg') return 3;
+      return 4;
+    }
+    function stepDescription(n) {
+      var c = cat();
+      if (n === 1) return c ? CATN[c] : 'Choose the closest option';
+      if (n === 2) {
+        if (!c) return 'Fields adapt to your enquiry';
+        return { pub: 'Publication, chapter and table', data: 'Division, period, level and format', web: 'Issue type and page address', media: 'Organisation and deadline', events: 'Division and event context', other: 'Division and supporting context' }[c];
+      }
+      if (n === 3) return msg.value.trim() ? msg.value.trim().length + ' characters added' : 'Describe what you need';
+      var em = $('#cf-email').value.trim(); return em || 'Where we should send the reply';
+    }
+    function updateAccordion() {
+      $$('.cf-step').forEach(function (step, i) {
+        var n = i + 1, desc = step.querySelector('.cf-step-desc');
+        if (desc) desc.textContent = stepDescription(n);
+        step.classList.toggle('cf-active', n === activeStep);
+        step.classList.toggle('cf-complete', n < activeStep && (n !== 1 || !!cat()));
+        step.hidden = n > 1 && !revealed;
+        var sh = step.querySelector('.cf-sh'); if (sh) sh.setAttribute('aria-expanded', n === activeStep ? 'true' : 'false');
+        var toggle = step.querySelector('.cf-step-toggle');
+        if (toggle) toggle.textContent = n === activeStep ? 'Current' : n < activeStep ? 'Edit' : 'Open';
+      });
+      if (!progressCard) return;
+      var c = cat(), labels = ['Enquiry type', 'More detail', 'Message', 'Your details'];
+      progressCard.querySelectorAll('[data-cf-rail]').forEach(function (b, i) {
+        var n = i + 1;
+        b.disabled = n > 1 && !revealed;
+        b.classList.toggle('on', n === activeStep);
+        b.classList.toggle('done', n < activeStep && (n !== 1 || !!c));
+        var small = b.querySelector('small'); if (small) small.textContent = stepDescription(n);
+        var bold = b.querySelector('b'); if (bold) bold.textContent = labels[i];
+      });
+      var type = progressCard.querySelector('[data-cf-type]'); if (type) type.textContent = c ? CATN[c] : 'Not chosen';
+      var item = progressCard.querySelector('[data-cf-item]');
+      if (item) {
+        var s = c === 'pub' ? sel() : null;
+        item.textContent = s && s.pub ? s.pub : c ? stepDescription(2) : 'Not added';
+      }
+    }
+    function openStep(n, focusStep) {
+      if (n > 1 && !cat()) n = 1;
+      if (n > 1) revealed = true;
+      activeStep = Number(n);
+      updateAccordion();
+      if (focusStep) {
+        var step = $$('.cf-step')[activeStep - 1], sh = step && step.querySelector('.cf-sh');
+        if (sh) setTimeout(function () { sh.scrollIntoView({ behavior: 'smooth', block: 'start' }); sh.focus({ preventScroll: true }); }, 60);
+      }
+    }
+    function goFromStep(n) {
+      var c = cat(), bad = null;
+      if (n === 2) {
+        clearErr('cf-pub'); clearErr('cf-outlet');
+        if (c === 'pub' && !pub.value) { setErr('cf-pub', 'Choose the publication your question is about'); bad = pub; }
+        if (c === 'media' && !$('#cf-outlet').value.trim()) { setErr('cf-outlet', 'Enter your media organisation'); bad = $('#cf-outlet'); }
+      }
+      if (n === 3) {
+        clearErr('cf-msg');
+        if (msg.value.trim().length < 20) { setErr('cf-msg', msg.value.trim() ? 'Your message is too short. Add a little more detail.' : 'Write your message'); bad = msg; }
+      }
+      if (bad) { bad.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(function () { bad.focus(); }, 250); return; }
+      openStep(n + 1, true);
+    }
+    function setupAccordion() {
+      $$('.cf-step').forEach(function (step, i) {
+        var n = i + 1, sh = step.querySelector('.cf-sh'), sb = step.querySelector('.cf-sb');
+        if (!sh || !sb) return;
+        sb.id = 'cf-step-panel-' + n; sh.setAttribute('role', 'button'); sh.setAttribute('tabindex', '0'); sh.setAttribute('aria-controls', sb.id);
+        var desc = document.createElement('span'); desc.className = 'cf-step-desc'; sh.appendChild(desc);
+        var toggle = document.createElement('span'); toggle.className = 'cf-step-toggle'; toggle.textContent = n < activeStep ? 'Edit' : 'Open'; sh.appendChild(toggle);
+        sh.addEventListener('click', function () { openStep(n, false); });
+        sh.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openStep(n, false); } });
+      });
+      function nav(prev, next, label) {
+        var d = document.createElement('div'); d.className = 'cf-nav';
+        d.innerHTML = '<button type="button" class="btn btn-secondary" data-cf-open="' + prev + '">Back</button><button type="button" class="btn btn-primary" data-cf-next="' + (next - 1) + '">' + label + '<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>';
+        return d;
+      }
+      $$('.cf-step')[1].querySelector('.cf-sb').appendChild(nav(1, 3, 'Continue to message'));
+      $$('.cf-step')[2].querySelector('.cf-sb').appendChild(nav(2, 4, 'Continue to your details'));
+      var submit = $('.cf-submit'), back = document.createElement('button'); back.type = 'button'; back.className = 'btn btn-secondary cf-prev'; back.textContent = 'Back'; back.dataset.cfOpen = '3'; submit.insertBefore(back, submit.firstChild);
+      form.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-cf-open],[data-cf-next]'); if (!b) return;
+        if (b.dataset.cfNext) goFromStep(Number(b.dataset.cfNext)); else openStep(Number(b.dataset.cfOpen), true);
+      });
+      var aside = $('.cf-aside');
+      progressCard = document.createElement('section'); progressCard.className = 'cf-progress-card'; progressCard.setAttribute('aria-label', 'Enquiry progress');
+      progressCard.innerHTML = '<h2>Your enquiry</h2><p>Complete one section at a time. You can edit earlier answers.</p><ol class="cf-progress-list">' + ['Enquiry type','More detail','Message','Your details'].map(function (label, i) { return '<li><button type="button" data-cf-rail="' + (i + 1) + '"><span class="cf-pn">' + (i + 1) + '</span><span><b>' + label + '</b><small></small></span></button></li>'; }).join('') + '</ol><dl class="cf-progress-meta"><div><dt>Type</dt><dd data-cf-type>Not chosen</dd></div><div><dt>Context</dt><dd data-cf-item>Not added</dd></div><div><dt>Response</dt><dd>Within five working days</dd></div></dl>';
+      aside.insertBefore(progressCard, aside.firstChild);
+      progressCard.addEventListener('click', function (e) { var b = e.target.closest('[data-cf-rail]'); if (b && !b.disabled) openStep(Number(b.dataset.cfRail), true); });
+      openStep(1, false);
+    }
     function setCat(v, focusNext) {
       $$('.cf-more').forEach(function (b) { b.hidden = b.dataset.cat !== v; });
       $$('.cf-tile').forEach(function (t) { t.classList.toggle('on', t.querySelector('input').value === v); });
-      $$('.cf-later').forEach(function (s) { s.hidden = false; });
       if (!revealed) { revealed = true; $$('.cf-later').forEach(function (s) { s.classList.add('cf-in'); }); }
       clearErr('cf-cat');
-      if (focusNext) { var s2 = $('.cf-s2'); setTimeout(function () { s2.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); }
+      openStep(2, focusNext);
     }
     $$('input[name="cf-cat"]').forEach(function (r) { r.addEventListener('change', function () { setCat(r.value, true); }); });
+    setupAccordion();
 
     // publication > chapter > table
     function opt(v, t) { var o = document.createElement('option'); o.value = v; o.textContent = t; return o; }
@@ -6152,10 +6331,11 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     }
     function drawPath() {
       var s = sel();
-      if (!s.pub) { path.hidden = true; return; }
+      if (!s.pub) { path.hidden = true; updateAccordion(); return; }
       var bits = [s.pub, s.ch, s.tb].filter(Boolean);
       path.innerHTML = '<span>Your question is about</span> ' + bits.map(function (b, i) { return '<b>' + esc(b) + '</b>'; }).join('<i aria-hidden="true">›</i>');
       path.hidden = false;
+      updateAccordion();
     }
     pub.addEventListener('change', onPub);
     ch.addEventListener('change', onCh);
@@ -6163,7 +6343,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     ['#cf-ch-t', '#cf-tb-t', '#cf-pg'].forEach(function (s) { $(s).addEventListener('input', drawPath); });
 
     // message counter, file name
-    msg.addEventListener('input', function () { count.textContent = msg.value.length + ' / 2000'; if (msg.value.trim().length >= 20) clearErr('cf-msg'); });
+    msg.addEventListener('input', function () { count.textContent = msg.value.length + ' / 2000'; if (msg.value.trim().length >= 20) clearErr('cf-msg'); updateAccordion(); });
     var file = $('#cf-file');
     file.addEventListener('change', function () {
       var f = file.files && file.files[0], fn = $('#cf-fn');
@@ -6185,7 +6365,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       var el = $('#' + id); if (el) el.removeAttribute('aria-invalid');
       if (id === 'cf-cat') $('#cf-cat').classList.remove('invalid');
     }
-    ['cf-name', 'cf-email', 'cf-outlet'].forEach(function (id) { $('#' + id).addEventListener('input', function () { clearErr(id); }); });
+    ['cf-name', 'cf-email', 'cf-outlet'].forEach(function (id) { $('#' + id).addEventListener('input', function () { clearErr(id); updateAccordion(); }); });
     function validate() {
       var errs = [], c = cat();
       ['cf-cat', 'cf-pub', 'cf-outlet', 'cf-msg', 'cf-name', 'cf-email'].forEach(clearErr);
@@ -6199,6 +6379,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       else if (c && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) errs.push(['cf-email', 'Enter an email address in the correct format, like name@example.com']);
       errs.forEach(function (x) { setErr(x[0], x[1]); });
       if (errs.length) {
+        openStep(stepForField(errs[0][0]), false);
         summary.querySelector('ul').innerHTML = errs.map(function (x) { return '<li><a href="#contact" data-goto="' + x[0] + '">' + esc(x[1]) + '</a></li>'; }).join('');
         summary.hidden = false; summary.focus(); summary.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } else summary.hidden = true;
@@ -6208,7 +6389,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       var a = e.target.closest('[data-goto]'); if (!a) return;
       e.preventDefault(); e.stopPropagation();
       var id = a.dataset.goto, el = id === 'cf-cat' ? $('input[name="cf-cat"]') : $('#' + id);
-      if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(function () { el.focus(); }, 250); }
+      if (el) { openStep(stepForField(id), false); el.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(function () { el.focus(); }, 250); }
     }, true);
 
     function addDays(n) { var d = new Date(), k = 0; while (k < n) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) k++; } return d; }
@@ -6231,7 +6412,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     });
     $('#cf-again').addEventListener('click', function () {
       form.reset(); $$('.cf-tile').forEach(function (t) { t.classList.remove('on'); });
-      $$('.cf-later').forEach(function (s) { s.hidden = true; }); revealed = false; onPub(); count.textContent = '0 / 2000';
+      $$('.cf-later').forEach(function (s) { s.hidden = true; }); revealed = false; activeStep = 1; onPub(); count.textContent = '0 / 2000'; openStep(1, false);
       $('#cf-done').hidden = true; form.hidden = false; summary.hidden = true;
       window.scrollTo({ top: Math.max(0, form.getBoundingClientRect().top + window.pageYOffset - 110), behavior: 'smooth' });
     });
@@ -7406,10 +7587,10 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       '</dd><dt>Coverage</dt><dd>' + esc(it.geo) + '</dd><dt>Frequency</dt><dd>' + esc(it.freq) + '</dd><dt>Source</dt><dd>' + esc(it.src) + '</dd><dt>Publication</dt><dd><a class="tlink" href="#' + it.pubid + '">' + esc(it.pub) +
       '</a></dd><dt>Dashboard</dt><dd>' + (it.dash ? 'Available' : 'Under construction') + '</dd></dl>';
     $('#dr-foot').innerHTML = '<a href="#' + id + '" class="btn btn-primary">' + (it.dash ? 'Open dashboard' : 'Open page') + '</a><a href="#' + current() + '" class="btn btn-secondary" data-action="download" data-name="' + esc(it.code + ' ' + it.name + ' (CSV)') + '">Download CSV</a>';
-    drawer.classList.add('open'); ddim.classList.add('open'); drawer.setAttribute('aria-hidden', 'false');
+    drawer.classList.add('open'); ddim.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); drawer.removeAttribute('inert');
     setTimeout(function () { $('#dr-close').focus(); }, 60);
   }
-  function closeDrawer() { if (!drawer) return; drawer.classList.remove('open'); ddim.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); }
+  function closeDrawer() { if (!drawer) return; drawer.classList.remove('open'); ddim.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); drawer.setAttribute('inert', ''); }
   if (ddim) ddim.addEventListener('click', closeDrawer);
   if ($('#dr-close')) $('#dr-close').addEventListener('click', closeDrawer);
   document.addEventListener('click', function (e) {
