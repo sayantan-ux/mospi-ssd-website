@@ -2980,7 +2980,7 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 .cf-sec{padding:56px 0 104px;background:#fff}
 .cf-grid{display:block;max-width:1200px}
 .cf-main{max-width:none}
-.cf-aside{display:none!important}
+.cf-aside{display:block}
 .cf{display:block}
 .cf-summary{margin:0 0 28px;padding:18px 20px;border-radius:12px}
 .cf .cf-step,.cf .cf-step.cf-active{display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
@@ -3047,6 +3047,12 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 @media (max-width:430px){
   .cf-tile,.cf-tile:has(input[value]){flex-basis:100%}
 }
+/* Division poster heroes — each division has its own visual world. */
+.dx{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(145deg,var(--dx-a),var(--dx-b));min-height:620px}
+.dx.acc-sdg{--dx-a:#0B1F3A;--dx-b:#0A1A33;--dx-accent:#8DBBF7}.dx.acc-env{--dx-a:#0B2B20;--dx-b:#08211A;--dx-accent:#7EE0A6}.dx.acc-brics{--dx-a:#341109;--dx-b:#2A0E08;--dx-accent:#F2C14E}.dx.acc-sws{--dx-a:#FBF1E4;--dx-b:#F7E6CF;--dx-accent:#A85A06;color:#2A1A0C}
+.dx:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 50% 70% at 82% 48%,color-mix(in srgb,var(--dx-accent) 32%,transparent),transparent 70%),radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:auto,24px 24px}.dx.acc-sws:before{background:radial-gradient(ellipse 50% 70% at 82% 48%,rgba(242,166,90,.42),transparent 70%),radial-gradient(rgba(106,58,10,.1) 1px,transparent 1px);background-size:auto,24px 24px}
+.dx-grid{display:grid;grid-template-columns:minmax(0,580px) minmax(0,620px);justify-content:space-between;gap:40px;align-items:center;min-height:620px}.dx-copy{padding:76px 0}.dx-kick{margin:16px 0 0;color:var(--dx-accent);font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.dx-title{margin:16px 0 0;font-size:56px;line-height:1.1;letter-spacing:-.035em}.dx-lead{margin:22px 0 0;max-width:540px;font-size:18px;line-height:28px;color:rgba(255,255,255,.8)}.dx.acc-sws .dx-lead{color:#5B4330}.dx-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}.dx-ghost{color:inherit;background:transparent;border:1px solid currentColor}.dx-art{position:relative;min-height:430px;display:grid;place-items:center}.dx-poster{position:relative;width:min(100%,535px);aspect-ratio:1/1;display:grid;place-items:center}.dx-orbit{position:absolute;border:1px solid rgba(255,255,255,.28);border-radius:50%;inset:9%}.dx-orbit:after{content:"";position:absolute;inset:12%;border:1px dashed rgba(255,255,255,.2);border-radius:50%}.dx.acc-sws .dx-orbit,.dx.acc-sws .dx-orbit:after{border-color:rgba(91,67,48,.27)}.dx-centre{z-index:2;width:42%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--dx-accent);color:var(--dx-a);font-weight:800;font-size:36px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.22)}.dx-cards{position:absolute;inset:0}.dx-card{position:absolute;width:160px;padding:14px;border-radius:14px;background:#fff;color:#172033;box-shadow:0 18px 36px rgba(0,0,0,.25);font-size:13px;line-height:18px}.dx-card b{display:block;font-size:16px;color:var(--dx-a);margin-bottom:3px}.dx-card img{display:block;width:100%;height:74px;object-fit:cover;border-radius:8px;margin-bottom:10px}.dx-card.one{top:4%;right:3%}.dx-card.two{bottom:3%;right:7%}.dx-card.three{bottom:16%;left:1%}.dx-wheel{position:absolute;inset:4%;border-radius:50%;background:conic-gradient(#E5243B 0 21deg,#DDA63A 21deg 42deg,#4C9F38 42deg 63deg,#C5192D 63deg 84deg,#FF3A21 84deg 105deg,#26BDE2 105deg 126deg,#FCC30B 126deg 147deg,#A21942 147deg 168deg,#FD6925 168deg 189deg,#DD1367 189deg 210deg,#FD9D24 210deg 231deg,#BF8B2E 231deg 252deg,#3F7E44 252deg 273deg,#0A97D9 273deg 294deg,#56C02B 294deg 315deg,#00689D 315deg 336deg,#19486A 336deg 360deg);mask:radial-gradient(transparent 0 33%,#000 34% 100%);opacity:.92}.dx-wheel:after{content:"17 GOALS";position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;background:#fff;color:#0B1F3A;font-weight:800;font-size:18px;text-align:center;box-shadow:0 0 0 10px rgba(255,255,255,.12)}
+@media (max-width:860px){.dx{min-height:0}.dx-grid{grid-template-columns:1fr;gap:0;min-height:0}.dx-copy{padding:36px 0 4px}.dx-title{font-size:36px;line-height:44px}.dx-lead{font-size:16px;line-height:25px}.dx-art{min-height:390px;padding:20px 0 40px}.dx-poster{max-width:440px}.dx-card{width:132px;font-size:11px;line-height:15px}.dx-card b{font-size:14px}.dx-card img{height:58px}}
 </style>
 </head>
 <body>
@@ -4809,7 +4815,7 @@ html.mnav-lock,html.sov-lock{overflow:hidden}
 <template id="t-contact" data-layout="site" data-nav="contact" data-title="Contact us"><section class="page-hero ph2-hero ih">
 <div class="wrap"><nav class="ih-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><i aria-hidden="true">/</i><span aria-current="page">Contact us</span></nav>
 <div class="ph2">
-<div class="ph2-main"><h1 class="display ph2-title">Contact us</h1><p class="body-l muted ph2-lead">Tell us what your question is about and we will send it to the right team. We reply within five working days.</p></div>
+<div class="ph2-main"><h1 class="display ph2-title">Contact us</h1><p class="body-l muted ph2-lead">Ask us about our publications, data or website.</p></div>
 </div>
 </div>
 </section>
@@ -6582,10 +6588,18 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
           tableMap.push({ chapter: chapter.n, code: table[0], name: table[1] });
         });
       });
-      if (!tableMap.length) { fillSelect(tb, 'No tables listed for this publication', []); tb.disabled = true; return; }
-      fillSelect(tb, 'Choose a table', tableMap.map(function (table, i) {
-        return [String(i), (table.code ? table.code + '  ' : '') + table.name];
-      }));
+      var tableField = root.querySelector('[data-for="cf-tb"]');
+      if (!tableMap.length) { if (tableField) tableField.hidden = true; fillSelect(tb, 'No tables listed for this publication', []); tb.disabled = true; return; }
+      if (tableField) tableField.hidden = false;
+      tb.innerHTML = '<option value="">Not about a specific table</option>';
+      (p.c || []).forEach(function (chapter) {
+        var group = document.createElement('optgroup'); group.label = chapter.n;
+        (chapter.t || []).forEach(function (table) {
+          var index = tableMap.findIndex(function (entry) { return entry.chapter === chapter.n && entry.code === table[0] && entry.name === table[1]; });
+          group.appendChild(option(String(index), (table[0] ? table[0] + '  ' : '') + table[1]));
+        });
+        tb.appendChild(group);
+      });
       tb.disabled = false;
     }
     function selection() {
@@ -6596,7 +6610,7 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     pub.addEventListener('change', onPublication);
     msg.addEventListener('input', function () {
       var count = $('#cf-count'); if (count) count.textContent = msg.value.length + ' / 2000';
-      if (msg.value.trim().length >= 20) clearError('cf-msg');
+      if (msg.value.trim().length >= 10) clearError('cf-msg');
     });
     ['cf-name', 'cf-email'].forEach(function (id) { $('#' + id).addEventListener('input', function () { clearError(id); }); });
 
@@ -6605,15 +6619,13 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
       ['cf-cat', 'cf-pub', 'cf-msg', 'cf-name', 'cf-email'].forEach(clearError);
       if (!c) errors.push(['cf-cat', 'Choose what your question is about']);
       if (c === 'pub' && !pub.value) errors.push(['cf-pub', 'Choose the publication your question is about']);
-      if (msg.value.trim().length < 20) errors.push(['cf-msg', msg.value.trim() ? 'Your question is too short. Add a little more detail.' : 'Write your question']);
+      if (msg.value.trim().length < 10) errors.push(['cf-msg', 'Write your question']);
       if (!$('#cf-name').value.trim()) errors.push(['cf-name', 'Enter your name']);
-      if (!email) errors.push(['cf-email', 'Enter your email address']);
-      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.push(['cf-email', 'Enter an email address in the correct format, like name@example.com']);
+      if (!email) errors.push(['cf-email', 'Enter your email']);
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.push(['cf-email', 'Enter a valid email, like name@example.com']);
       errors.forEach(function (error) { setError(error[0], error[1]); });
-      if (errors.length) {
-        summary.querySelector('ul').innerHTML = errors.map(function (error) { return '<li><a href="#contact" data-goto="' + error[0] + '">' + esc(error[1]) + '</a></li>'; }).join('');
-        summary.hidden = false; summary.focus(); summary.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      } else summary.hidden = true;
+      summary.hidden = true;
+      if (errors.length) focusField(errors[0][0]);
       return !errors.length;
     }
     summary.addEventListener('click', function (event) {
@@ -6654,6 +6666,27 @@ new MutationObserver(function(ms){ ms.forEach(function(m){ if(m.type==='attribut
     if (publicationId) pub.value = publicationId;
     onPublication();
   };
+})();
+</script>
+<script>/* Division page poster heroes */
+(function () {
+  'use strict';
+  var DIVISIONS = {
+    sdg: { cls: 'acc-sdg', kicker: 'SDG Monitoring', title: 'Tracking India’s progress on all 17 Goals', lead: 'The National Indicator Framework measures India’s path to the 2030 Agenda through 277 national indicators, updated every year on National Statistics Day.', dash: '#catalogue-sdg', pub: 'SDG Monitoring', centre: '17<br>Goals', wheel: true },
+    sws: { cls: 'acc-sws', kicker: 'Social and Welfare Statistics', title: 'Statistics that count every citizen', lead: 'Gender, children, youth, elderly and disability statistics from across Government, compiled into one trusted reference for policy that reaches everyone.', dash: '#sws-catalogue', pub: 'Social and Welfare Statistics', centre: 'People', cards: [['Women and Men in India', 'img/sws_family.jpg', 'Gender statistics for policy'], ['Children, youth and elderly', 'img/sws_youth.jpg', 'Data that leaves no one behind'], ['Since 1995', 'img/sws_stem.jpg', 'A trusted annual reference']] },
+    environment: { cls: 'acc-env', kicker: 'EnviStats India', title: 'Measuring nature’s value to the economy', lead: 'India’s environment statistics and accounts bring nature, ecosystems and the economy into one evidence base for better decisions.', dash: '#catalogue-env', pub: 'EnviStats India', centre: 'Nature', cards: [['Ecosystems', 'img/env_mangrove.jpg', 'Accounts for land and water'], ['Environment accounts', 'img/env_bee.jpg', 'Evidence for a resilient economy'], ['India’s environment', 'img/env_pond.jpg', 'Statistics that make nature visible']] },
+    brics: { cls: 'acc-brics', kicker: 'BRICS Statistics', title: 'Comparable statistics with BRICS partners', lead: 'India’s contribution to the BRICS Joint Statistical Publication connects official statistics across partner countries.', dash: '#catalogue-brics', pub: 'BRICS Statistics', centre: 'BRICS', cards: [['Five countries, one evidence base', 'img/brics_conf_b.jpg', 'Comparable official statistics'], ['Joint Statistical Publication', 'img/brics_hero.jpg', 'India’s contribution to BRICS'], ['Lucknow 2026', 'img/brics_conf.jpg', 'Heads of NSOs meeting']] }
+  };
+  function svg() { return '<svg aria-hidden="true" class="icon icon-16" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'; }
+  function decorate() {
+    var key = (location.hash || '#home').slice(1), info = DIVISIONS[key], hero = document.querySelector('#view .dhero2');
+    if (!info || !hero || hero.dataset.poster === '1') return;
+    hero.dataset.poster = '1'; hero.className = 'dx ' + info.cls; hero.removeAttribute('style');
+    var art = info.wheel ? '<div class="dx-poster"><div class="dx-wheel" role="img" aria-label="A wheel representing all 17 Sustainable Development Goals"></div><div class="dx-centre">' + info.centre + '</div></div>' : '<div class="dx-poster"><div class="dx-orbit"></div><div class="dx-centre">' + info.centre + '</div><div class="dx-cards">' + info.cards.map(function (card, i) { return '<article class="dx-card ' + ['one','two','three'][i] + '"><img data-isrc="' + card[1] + '" alt=""><b>' + card[0] + '</b><span>' + card[2] + '</span></article>'; }).join('') + '</div></div>';
+    hero.innerHTML = '<div class="wrap dx-grid"><div class="dx-copy"><nav class="ih-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><i aria-hidden="true">/</i><a href="#about">About</a><i aria-hidden="true">/</i><span aria-current="page">' + info.kicker + '</span></nav><p class="dx-kick">' + info.kicker + '</p><h1 class="dx-title">' + info.title + '</h1><p class="dx-lead">' + info.lead + '</p><div class="dx-cta"><a class="btn btn-light" href="' + info.dash + '">View dashboard' + svg() + '</a><a class="btn dx-ghost" href="#publications" data-then="#lib-facets input[value=&quot;' + info.pub + '&quot;]">View publications' + svg() + '</a></div></div><div class="dx-art">' + art + '</div></div>';
+  }
+  window.addEventListener('hashchange', function () { setTimeout(decorate, 230); });
+  window.addEventListener('load', function () { setTimeout(decorate, 260); });
 })();
 </script>
 <script>/* Semantic site search: overlay and ranking (shared with the results page) */
