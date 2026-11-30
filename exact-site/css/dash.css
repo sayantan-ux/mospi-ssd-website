@@ -1,0 +1,51 @@
+/* =====================================================================
+   Dashboards (data catalogue): division tabs in the hero, one filter rail
+   on the left whose groups change with the division.
+   ===================================================================== */
+.dfx-hero .ph2{grid-template-columns:minmax(0,1fr)}
+.dfx-lead[hidden]{display:none}
+.dfx-lead{display:flex;flex-direction:column;align-items:flex-start}
+.dfx-cta{margin-top:24px;padding:10px 16px 10px 18px}
+.dfx-hero .cat-tabs{margin-top:36px}
+
+/* rail: same anatomy for every division */
+.dfx-rail,.sc-rail{position:sticky;top:88px;max-height:calc(100vh - 112px);overflow:auto;padding:0 6px 8px 0;scrollbar-width:thin}
+.dfx-rh{display:flex;align-items:center;justify-content:space-between;height:48px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.dfx-rh h2{margin:0;font-size:16px;line-height:24px;font-weight:600;color:var(--ink)}
+.dfx-rh .sc-link{font-size:13.5px;font-weight:600;color:var(--primary)}
+.dfx-rail .cat-tree{position:static;max-height:none;overflow:visible;padding:16px 0 20px;border-bottom:1px solid var(--line)}
+.dfx-rail .cat-tree-h,.dfx-g .cat-tree-h{padding:0 0 10px;font-size:13px;line-height:18px;font-weight:600;color:var(--muted)}
+.dfx-rail .ct-item{margin:0 -10px;padding:7px 10px}
+/* type and coverage: radio rows */
+.cf-group.dfx-g{display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:18px 0;border-radius:0;background:none;border-bottom:1px solid var(--line)}
+.cf-group.dfx-g:last-child{border-bottom:0}
+.cf-group.dfx-g a{display:flex;align-items:center;gap:12px;padding:6px 0;border-radius:0;font-size:14px;line-height:20px;color:var(--ink);font-weight:400;background:none;box-shadow:none}
+.cf-group.dfx-g a:hover{color:var(--primary)}
+.cf-group.dfx-g a.on{background:none;box-shadow:none;color:var(--ink);font-weight:600}
+.dfx-r{flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line-strong);background:#fff;transition:border-color .15s,box-shadow .15s}
+.cf-group.dfx-g a.on .dfx-r{border-color:var(--primary);box-shadow:inset 0 0 0 4px #fff;background:var(--primary)}
+.cf-group.dfx-g a[hidden]{display:none}
+/* search above the list, as on the SWS tab */
+.dfx-search{margin-bottom:20px}
+.dfx-search .cat-search{height:48px}
+.cat-grid{grid-template-columns:280px minmax(0,1fr);gap:56px}
+.cat-body{padding-top:48px}
+.sc-body{padding-top:48px}
+
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:1fr;gap:24px}
+  .dfx-rail{position:static;max-height:none;overflow:visible;padding:0}
+  .dfx-rail .cat-tree{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:12px 0}
+  .dfx-rail .cat-tree-h{display:none}
+  .dfx-rail .ct-item{margin:0;flex:none;border:1px solid var(--line);border-radius:999px}
+  .cf-group.dfx-g{flex-direction:row;flex-wrap:wrap;gap:6px 16px;padding:12px 0}
+  .cf-group.dfx-g .cat-tree-h{width:100%;padding-bottom:2px}
+}
+.cat-grid>*{min-width:0}
+@media (max-width:960px){
+  .dfx-rh{height:auto;padding-bottom:10px}
+  .cr{grid-template-columns:52px minmax(0,1fr) auto}
+}
+/* footer columns collapse on small screens (a later base rule was overriding the responsive one) */
+@media (max-width:1100px){.ftr-top{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.ftr-top{grid-template-columns:1fr}}

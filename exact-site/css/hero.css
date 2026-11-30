@@ -1,0 +1,141 @@
+/* =====================================================================
+   Home hero carousel: full width, MoSPI's 3:1 banners shown whole,
+   arrows at the sides, pagination centred at the bottom.
+   ===================================================================== */
+.hc{position:relative;background:#E4EDF7}
+.hc-stage{position:relative;aspect-ratio:3/1;max-height:640px;overflow:hidden;touch-action:pan-y;outline:none}
+.hc-track{display:flex;height:100%;transition:transform .9s cubic-bezier(.65,0,.25,1);will-change:transform}
+.hc-slide{position:relative;flex:0 0 100%;height:100%;overflow:hidden}
+.hc-img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.hc-img.hc-cover{object-fit:cover}
+.hc-poster{background:#E4EDF7}
+.hc-dark{background:#0E3A6B;color:#fff}
+
+/* live text on the NSO slide, laid over MoSPI's background as on mospi.gov.in */
+.hc-nso{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 10% 64px}
+.hc-k{margin:0 0 10px;font-size:13px;line-height:18px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.hc-h{margin:0;font-family:var(--display);font-size:44px;line-height:52px;font-weight:600;letter-spacing:-.015em;color:#fff}
+.hc-s{margin:10px 0 0;font-size:18px;line-height:27px;color:rgba(255,255,255,.82)}
+.hc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%;max-width:920px;margin-top:36px}
+.hc-stat{display:flex;flex-direction:column;align-items:center;gap:2px;padding:16px 10px 14px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(255,255,255,.06);color:#fff;transition:background .2s,border-color .2s}
+.hc-stat:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35)}
+.hc-stat b{font-family:var(--display);font-size:30px;line-height:36px;font-weight:600;font-variant-numeric:tabular-nums}
+.hc-stat span{font-size:13.5px;line-height:19px;color:rgba(255,255,255,.88)}
+.hc-stat em{font-style:normal;font-size:12px;line-height:16px;color:rgba(255,255,255,.6)}
+
+/* arrows */
+.hc-arrow{position:absolute;top:50%;z-index:2;display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-top:-22px;border:0;border-radius:50%;
+  background:rgba(255,255,255,.9);color:var(--ink);box-shadow:0 0 0 1px rgba(11,31,58,.1);cursor:pointer;transition:background .2s,transform .2s}
+.hc-prev{left:24px}
+.hc-next{right:24px}
+.hc-arrow:hover{background:#fff;transform:scale(1.06)}
+.hc-arrow:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* pagination, centred */
+.hc-segs{position:absolute;left:50%;bottom:14px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 10px;transform:translateX(-50%);border-radius:999px;background:rgba(11,31,58,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hc-seg{position:relative;width:8px;height:8px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .35s cubic-bezier(.65,0,.25,1),background .2s}
+.hc-seg:hover{background:rgba(255,255,255,.85)}
+.hc-seg.on{width:24px;background:#fff}
+.hc-seg i{position:absolute;inset:0;border-radius:inherit;opacity:0}
+.hc-seg.on i{animation:hcTick var(--hc-dur,7000ms) linear forwards}
+.hc.is-paused .hc-seg.on i{animation-play-state:paused}
+.hc.is-stopped .hc-seg.on i{animation:none}
+.hc-seg:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@keyframes hcTick{from{opacity:0}to{opacity:0}}
+
+.hc+.section.bg-alt{padding-top:80px}
+
+@media (max-width:1100px){
+  .hc-h{font-size:32px;line-height:38px}
+  .hc-s{font-size:16px;line-height:24px}
+  .hc-stats{margin-top:22px}
+  .hc-stat{padding:10px 8px}
+  .hc-stat b{font-size:22px;line-height:28px}
+}
+@media (max-width:860px){
+  .hc-stage{aspect-ratio:auto;height:300px}
+  .hc-nso{padding:24px 64px 52px}
+  .hc-k{display:none}
+  .hc-h{font-size:24px;line-height:30px}
+  .hc-s{font-size:14px;line-height:20px}
+  .hc-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+  .hc-stat{padding:8px 6px;border-radius:10px}
+  .hc-stat b{font-size:18px;line-height:22px}
+  .hc-stat span{font-size:12px;line-height:16px}
+  .hc-stat em{display:none}
+  .hc-arrow{width:36px;height:36px;margin-top:-18px}
+  .hc-prev{left:12px}.hc-next{right:12px}
+}
+@media (max-width:600px){
+  .hc-stage{height:260px}
+  .hc-nso{padding:18px 56px 46px}
+  .hc-s{display:none}
+  .hc-h{font-size:20px;line-height:26px}
+  .hc-poster .hc-img{cursor:zoom-in}
+  .hc-segs{bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){.hc-track{transition:none}}
+.hc-pm{background:#EEF2DC}
+@media (max-width:600px){
+  .hc-stage{height:216px}
+  .hc-arrow{display:none}
+  .hc-nso{padding:14px 16px 36px}
+  .hc-stats{margin-top:10px}
+  .hc-stat{padding:6px}
+  .hc-segs{bottom:8px;padding:5px 8px}
+}
+
+/* =====================================================================
+   Home search bar (below the hero)
+   ===================================================================== */
+.hs-sec{padding:40px 0 44px;background:#fff;border-bottom:1px solid var(--line)}
+.hs{position:relative;max-width:860px;margin:0 auto}
+.hs-form{display:flex;align-items:center;gap:8px;height:60px;padding:6px 6px 6px 22px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.hs-form:focus-within{border-color:var(--primary);box-shadow:0 0 0 4px color-mix(in srgb,var(--primary) 14%,transparent)}
+.hs-box{flex:1;display:flex;align-items:center;gap:12px;min-width:0;color:var(--subtle)}
+.hs-q{flex:1;min-width:0;height:46px;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:var(--ink)}
+.hs-q::placeholder{color:var(--subtle)}
+.hs-q::-webkit-search-cancel-button{display:none}
+.hs-go{height:46px;padding:0 26px;border-radius:999px;flex:none}
+.hs-sug{position:absolute;left:0;right:0;top:68px;z-index:30;padding:6px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 24px 48px -24px rgba(11,31,58,.35)}
+.hs-i{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 12px;border-radius:10px;cursor:pointer}
+.hs-i.act{background:var(--alt)}
+.hs-ic{display:flex;align-items:center;justify-content:center;color:var(--subtle)}
+.hs-ic .icon{width:18px;height:18px}
+.hs-i.act .hs-ic{color:var(--primary)}
+.hs-t{font-size:14.5px;line-height:20px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hs-t mark{background:none;color:var(--primary);font-weight:600}
+.hs-k{font-size:12.5px;color:var(--subtle);white-space:nowrap}
+.hs-all{margin-top:4px;border-top:1px solid var(--line);border-radius:0 0 10px 10px}
+.hs-all .hs-t{font-weight:600;color:var(--primary)}
+.hs-pop{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:16px}
+.hs-pl{margin-right:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.hs-chip{height:32px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.hs-chip:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-tint)}
+.hs-chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.hs-sec+.section.bg-alt{padding-top:88px}
+@media (max-width:600px){
+  .hs-sec{padding:24px 0 28px}
+  .hs-form{height:52px;padding-left:16px}
+  .hs-q{font-size:15px;height:40px}
+  .hs-go{height:40px;padding:0 16px}
+  .hs-sug{top:60px}
+  .hs-k{display:none}
+  .hs-pop{justify-content:flex-start}
+}
+@media (max-width:600px){
+  .hs-pop{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-20px;margin-right:-20px;padding:0 20px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  .hs-pop::-webkit-scrollbar{display:none}
+  .hs-chip{flex:none}
+}
+
+/* SSD poster slides */
+.hc-link{display:block;width:100%;height:100%}
+.hc-link picture{display:block;width:100%;height:100%}
+.hc-link:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.hc-sdg{background:#0B2346}.hc-sws{background:#F8E6CF}.hc-brics{background:#3A140B}
+@media (max-width:860px){
+  .hc-stage{height:auto!important;aspect-ratio:4/3}
+  .hc-arrow{display:none}
+  .hc-segs{bottom:10px}
+}
