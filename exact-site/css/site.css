@@ -740,18 +740,17 @@ a:hover .frame img,.frame:hover img{transform:scale(1.03)}
 .nx-panels { display: grid; gap: 20px; min-width: 0; }
 .nx-panels .nx-side-h { gap: 12px; padding: 16px 22px; }
 .nx-panel-title { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; }
-.nx-rotate {
-  margin-left: auto;
-  padding: 5px 8px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
+.nx-feat { position: relative; }
+.nx-outgoing {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   background: var(--paper);
-  color: var(--muted);
-  font: inherit;
-  font-size: .8125rem;
-  cursor: pointer;
+  pointer-events: none;
 }
-.nx-side-h:has(.nx-rotate) { flex-wrap: wrap; }
 .nx-list .nx-row[aria-current="true"] .nx-t { color: var(--primary); }
 .nx-list .nx-row[aria-current="true"] .nx-thumb { outline: 2px solid var(--primary); }
 .nx-panel-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--primary-tint); color: var(--primary); }

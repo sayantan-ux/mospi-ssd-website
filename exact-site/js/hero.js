@@ -30,17 +30,21 @@
     const controls = new AbortController();
     const options = { signal: controls.signal };
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'nx-rotate';
-    panel.querySelector('.nx-panel-title').after(toggle);
-    let paused = motion.matches;
     let index = -1;
     let visible = false;
     let timer;
 
     function select(next, automatic) {
       if (next === index) return;
+      // Keep the previous image and copy visible while the new story comes in.
+      const layers = Array.from(card.querySelectorAll(':scope > .nx-outgoing'));
+      const previous = document.createElement('div');
+      if (!motion.matches) {
+        previous.className = 'nx-outgoing';
+        previous.inert = true;
+        previous.setAttribute('aria-hidden', 'true');
+        previous.append(card.querySelector('.nx-img').cloneNode(true), card.querySelector('.nx-bd').cloneNode(true));
+      }
       rows[index]?.removeAttribute('aria-current');
       index = next;
       const row = rows[index];
@@ -48,33 +52,38 @@
         card.className = original.className;
         card.href = original.href;
         card.replaceChildren(...original.cloneNode(true).childNodes);
-        if (automatic) list.scrollTop = 0;
-        return;
-      }
-      row.setAttribute('aria-current', 'true');
-      const article = document.getElementById('t-' + row.hash.slice(1))?.content;
-      const image = card.querySelector('.nx-img img');
-      image.src = row.querySelector('img').src;
-      image.alt = article?.querySelector('.art-img img')?.alt || '';
-      card.href = row.href;
-      card.className = row.className.replace('nx-row', 'nx-feat');
-      card.querySelector('.nx-title').textContent = row.querySelector('.nx-t').textContent;
-      card.querySelector('.nx-meta').textContent = row.querySelector('.nx-date').textContent;
-      card.querySelector('.nx-bd .body-l').textContent = article?.querySelector('.art-body .lede')?.textContent || '';
-      if (automatic) {
-        const bounds = list.getBoundingClientRect();
-        const item = row.getBoundingClientRect();
-        if (item.top < bounds.top || item.bottom > bounds.bottom - 30) {
-          list.scrollTop += item.top - bounds.top;
+        if (automatic) list.scrollTo({ top: 0, behavior: motion.matches ? 'instant' : 'smooth' });
+      } else {
+        row.setAttribute('aria-current', 'true');
+        const article = document.getElementById('t-' + row.hash.slice(1))?.content;
+        const image = card.querySelector('.nx-img img');
+        image.src = row.querySelector('img').src;
+        image.alt = article?.querySelector('.art-img img')?.alt || '';
+        card.href = row.href;
+        card.className = row.className.replace('nx-row', 'nx-feat');
+        card.querySelector('.nx-title').textContent = row.querySelector('.nx-t').textContent;
+        card.querySelector('.nx-meta').textContent = row.querySelector('.nx-date').textContent;
+        card.querySelector('.nx-bd .body-l').textContent = article?.querySelector('.art-body .lede')?.textContent || '';
+        if (automatic) {
+          const bounds = list.getBoundingClientRect();
+          const item = row.getBoundingClientRect();
+          if (item.top < bounds.top || item.bottom > bounds.bottom - 30) {
+            list.scrollBy({ top: item.top - bounds.top, behavior: motion.matches ? 'instant' : 'smooth' });
+          }
         }
+      }
+      if (!motion.matches) {
+        card.append(previous, ...layers);
+        const fade = previous.animate([{ opacity: 1 }, { opacity: 0 }], {
+          duration: 420, easing: 'ease-in-out'
+        });
+        fade.onfinish = () => previous.remove();
       }
     }
 
     function schedule() {
       clearTimeout(timer);
-      toggle.textContent = paused ? 'Play' : 'Pause';
-      toggle.setAttribute('aria-label', (paused ? 'Play' : 'Pause') + ' story rotation');
-      if (paused || !visible || document.hidden ||
+      if (motion.matches || !visible || document.hidden ||
           [panel, card].some(el => el.matches(':hover, :focus-within'))) return;
       timer = setTimeout(() => {
         select(index + 1 === rows.length ? -1 : index + 1, true);
@@ -90,8 +99,7 @@
         el.addEventListener(event, () => queueMicrotask(schedule), options);
       }
     });
-    toggle.addEventListener('click', () => { paused = !paused; schedule(); }, options);
-    motion.addEventListener('change', () => { paused = motion.matches; schedule(); }, options);
+    motion.addEventListener('change', schedule, options);
     document.addEventListener('visibilitychange', schedule, options);
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
