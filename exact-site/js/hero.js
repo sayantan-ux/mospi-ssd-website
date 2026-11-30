@@ -4,8 +4,12 @@
   var DUR = 7000;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var active = null;
+  let stopNews = null;
 
   window.initHero = function (root) {
+    if (stopNews) { stopNews(); stopNews = null; }
+    const news = root.querySelector('.newsx');
+    if (news) stopNews = initFeaturedNews(news);
     if (active) { active.destroy(); active = null; }
     if (window.initContact) window.initContact(root);
     var wt = root && root.querySelector('.abx-tabs');
@@ -16,6 +20,87 @@
     if (!el) return;
     active = make(el);
   };
+
+  function initFeaturedNews(news) {
+    const card = news.querySelector('.nx-feat');
+    const panel = news.querySelector('[aria-labelledby="home-stories-title"]');
+    const list = panel.querySelector('.nx-list');
+    const rows = Array.from(list.querySelectorAll('.nx-row'));
+    const original = card.cloneNode(true);
+    const controls = new AbortController();
+    const options = { signal: controls.signal };
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'nx-rotate';
+    panel.querySelector('.nx-panel-title').after(toggle);
+    let paused = motion.matches;
+    let index = -1;
+    let visible = false;
+    let timer;
+
+    function select(next, automatic) {
+      if (next === index) return;
+      rows[index]?.removeAttribute('aria-current');
+      index = next;
+      const row = rows[index];
+      if (!row) {
+        card.className = original.className;
+        card.href = original.href;
+        card.replaceChildren(...original.cloneNode(true).childNodes);
+        if (automatic) list.scrollTop = 0;
+        return;
+      }
+      row.setAttribute('aria-current', 'true');
+      const article = document.getElementById('t-' + row.hash.slice(1))?.content;
+      const image = card.querySelector('.nx-img img');
+      image.src = row.querySelector('img').src;
+      image.alt = article?.querySelector('.art-img img')?.alt || '';
+      card.href = row.href;
+      card.className = row.className.replace('nx-row', 'nx-feat');
+      card.querySelector('.nx-title').textContent = row.querySelector('.nx-t').textContent;
+      card.querySelector('.nx-meta').textContent = row.querySelector('.nx-date').textContent;
+      card.querySelector('.nx-bd .body-l').textContent = article?.querySelector('.art-body .lede')?.textContent || '';
+      if (automatic) {
+        const bounds = list.getBoundingClientRect();
+        const item = row.getBoundingClientRect();
+        if (item.top < bounds.top || item.bottom > bounds.bottom - 30) {
+          list.scrollTop += item.top - bounds.top;
+        }
+      }
+    }
+
+    function schedule() {
+      clearTimeout(timer);
+      toggle.textContent = paused ? 'Play' : 'Pause';
+      toggle.setAttribute('aria-label', (paused ? 'Play' : 'Pause') + ' story rotation');
+      if (paused || !visible || document.hidden ||
+          [panel, card].some(el => el.matches(':hover, :focus-within'))) return;
+      timer = setTimeout(() => {
+        select(index + 1 === rows.length ? -1 : index + 1, true);
+        schedule();
+      }, 5000);
+    }
+    rows.forEach((row, i) => {
+      row.addEventListener('mouseenter', () => select(i, false), options);
+      row.addEventListener('focus', () => select(i, false), options);
+    });
+    [card, panel].forEach(el => {
+      for (const event of ['mouseenter', 'mouseleave', 'focusin', 'focusout']) {
+        el.addEventListener(event, () => queueMicrotask(schedule), options);
+      }
+    });
+    toggle.addEventListener('click', () => { paused = !paused; schedule(); }, options);
+    motion.addEventListener('change', () => { paused = motion.matches; schedule(); }, options);
+    document.addEventListener('visibilitychange', schedule, options);
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      schedule();
+    });
+    observer.observe(news);
+    schedule();
+    return () => { controls.abort(); observer.disconnect(); clearTimeout(timer); };
+  }
 
   /* About: wings as tabs (arrow keys move between them) */
   function abxTabs(list) {
