@@ -55,7 +55,10 @@
     site.classList.toggle('is-portal', layout === 'portal');
   }
   var CATRX = /^catalogue(?:-(sdg|sws|env|brics))?$/;
+  const explorerRoute = /^catalogue-(sws|env|brics)\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/;
   function tplFor(route) {
+    const selection = explorerRoute.exec(route);
+    if (selection) return ROUTES[selection[1] === 'sws' ? 'sws-catalogue' : 'catalogue'];
     if (route === 'divisions') return ROUTES['about'];
     if (route === 'dashboards' && ROUTES['catalogue']) { if (S.cat.div === 'all') S.cat.div = 'sdg'; return ROUTES['catalogue']; }
     if (ROUTES[route]) return ROUTES[route];
@@ -63,7 +66,7 @@
     var m = CATRX.exec(route); if (m && ROUTES['catalogue']) { var d = m[1] || (S.cat.div !== 'all' ? S.cat.div : 'sdg'); if (S.cat.div !== d) { S.cat.div = d; S.cat.tree = 'all'; } return ROUTES['catalogue']; }
     return null;
   }
-  function isRoute(r) { return !!ROUTES[r] || CATRX.test(r) || r === 'dashboards' || r === 'divisions'; }
+  function isRoute(r) { return !!ROUTES[r] || CATRX.test(r) || explorerRoute.test(r) || r === 'dashboards' || r === 'divisions'; }
   function render(route, first) {
     var tpl = tplFor(route) || ROUTES['not-found'];
     closeMega(true); closeMnav(); closeSort(); closeDrawer();
@@ -976,6 +979,16 @@
   });
   /* ------------------------------------------------------------ per page */
   function initPage(route) {
+    const selection = explorerRoute.exec(route);
+    if (selection) {
+      const [, div, group, chapter] = selection;
+      if (div === 'sws') {
+        Object.assign(S.swscat, { pub: group, ch: chapter ? [chapter] : [], geo: [], q: '', dash: false, open: null, restore: false });
+      } else {
+        Object.assign(S.cat, { div, tree: group, type: 'all', geo: 'all', dash: false, q: '', open: null, restore: false });
+      }
+    }
+    if (['sws', 'environment', 'brics'].includes(route)) window.initDivisionExplorer(view, route);
     $$('.da-item', view).forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) $$('.da-item', view).forEach(function (o) { if (o !== d) o.open = false; }); }); });
     setupReveal(view);
     if (route === 'publications') initLibrary();

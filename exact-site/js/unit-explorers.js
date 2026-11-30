@@ -1,0 +1,106 @@
+/* Division landing pages share the catalogue's published groups and table labels. */
+(() => {
+  const escape = value => String(value).replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+  const label = (el, selector) => el.querySelector(selector).textContent.trim();
+  function controls(items, active, key) {
+    return items.map((title, i) => `<button type="button" data-${key}="${i}" aria-pressed="${i === active}">${escape(title)}</button>`).join('');
+  }
+  function browse(url, title) {
+    return `<a class="ux-link" href="#${url}">${escape(title)} <span aria-hidden="true">→</span></a>`;
+  }
+
+  function people(section) {
+    const catalogue = document.getElementById('t-sws-catalogue').content;
+    const families = [
+      ['chi', 'Children', 'sdg_school.jpg'], ['you', 'Youth', 'sws_youth.jpg'],
+      ['eld', 'Older people', 'sws_elderly.jpg'], ['wmi', 'Women and men', 'sws_stem.jpg']
+    ];
+    const groups = families.map(([key]) => [...catalogue.querySelectorAll('.sc-g[data-pub="' + key + '"]')]);
+    const titles = groups.map(group => label(group[0], '.sc-gp'));
+    section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">Social and welfare statistics</p>
+      <h2 class="h2">Whose lives would you like to explore?</h2>
+      <div class="ux-people"><figure><img src="img/${families[0][2]}" alt=""><figcaption>${escape(titles[0])}</figcaption></figure>
+      <div class="ux-families">${families.map(([key,name], i) => `<details ${i === 0 ? 'open' : ''}><summary>${name}</summary>
+        <div class="ux-family-body"><p>${escape(titles[i])}</p><div class="ux-topics">${groups[i].map(group => {
+          const topic = group.querySelector('.sc-gt').firstChild.textContent.trim();
+          return `<a href="#catalogue-sws/${key}/${group.querySelector('.sc-row').dataset.ch}">${escape(topic)}</a>`;
+        }).join('')}</div>${browse('catalogue-sws/' + key, 'Browse all ' + name.toLowerCase() + ' tables')}</div></details>`).join('')}</div></div></div>`;
+    const details = [...section.querySelectorAll('details')];
+    details.forEach((item, i) => item.addEventListener('toggle', () => {
+      if (!item.open) return;
+      details.forEach(other => { if (other !== item) other.open = false; });
+      section.querySelector('img').src = 'img/' + families[i][2];
+      section.querySelector('figcaption').textContent = titles[i];
+    }));
+  }
+
+  function catalogueGroups(div) {
+    const template = document.getElementById('t-catalogue').content;
+    return [...template.querySelectorAll('.cg[data-div="' + div + '"]')].map(group => ({
+      key: group.dataset.g, collection: label(group, '.cg-t').split(' · ')[0],
+      name: label(group, '.cg-t').split(' · ').pop(),
+      rows: [...group.querySelectorAll('.cr')].map(row => ({
+        title: label(row, '.cr-name'), meta: label(row, '.cr-meta').split(/\s*·\s*/)
+      }))
+    }));
+  }
+
+  function environment(section) {
+    const groups = catalogueGroups('env');
+    const pictures = { Forests: 'env_mangrove.jpg', Water: 'env_pond.jpg', Air: 'env_hero.jpg', Biodiversity: 'env_bee.jpg', 'Energy and minerals': 'sdg_wind.jpg' };
+    let mode = 0, selected = 0;
+    section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">EnviStats India</p><h2 class="h2">Explore India’s environment</h2>
+      <div class="ux-switch" role="group" aria-label="Environment collection">${controls(['Environment statistics','Environment accounts'],0,'mode')}</div>
+      <div class="ux-environment"><div class="ux-env-scene"></div><div class="ux-env-detail"><div class="ux-topics" role="group" aria-label="Choose a topic"></div><div class="ux-result" aria-live="polite"></div></div></div></div>`;
+    function update() {
+      const choices = groups.filter(group => group.collection === (mode ? 'Environment accounts' : 'Environment statistics'));
+      const group = choices[selected];
+      section.querySelectorAll('[data-mode]').forEach((b,i) => b.setAttribute('aria-pressed', i === mode));
+      const topics = section.querySelector('.ux-topics');
+      if (topics.dataset.mode !== String(mode)) {
+        topics.innerHTML = controls(choices.map(g => g.name), selected, 'topic');
+        topics.dataset.mode = mode;
+      }
+      topics.querySelectorAll('button').forEach((b,i) => b.setAttribute('aria-pressed', i === selected));
+      const scene = section.querySelector('.ux-env-scene');
+      scene.classList.toggle('accounts', Boolean(mode));
+      scene.innerHTML = mode ? `<p>Environment accounts</p><h3>${selected ? 'How do ecosystems change?' : 'How do natural assets change?'}</h3>
+        <ol>${(selected ? ['Ecosystem extent','Ecosystem condition','Ecosystem services'] : ['Opening stock','Changes during the period','Closing stock']).map(x=>'<li>'+x+'</li>').join('')}</ol>` :
+        `<img src="img/${pictures[group.name]}" alt=""><div><p>Environment statistics</p><h3>${escape(group.name)}</h3></div>`;
+      const explanation = mode ? (selected ? 'Explore changes in ecosystems and the services they provide to people and the economy.' : 'Trace changes in natural resources as they grow, are extracted or are depleted.') : '';
+      section.querySelector('.ux-result').innerHTML = `${explanation ? '<p class="ux-account-intro">'+explanation+'</p>' : ''}<h3>Available tables</h3><ul>${group.rows.map(r => '<li>'+escape(r.title)+'</li>').join('')}</ul>${browse('catalogue-env/'+group.key, 'Explore '+group.name.toLowerCase())}`;
+    }
+    section.addEventListener('click', e => {
+      const b=e.target.closest('button'); if (!b) return;
+      if (b.hasAttribute('data-mode')) { mode=Number(b.dataset.mode); selected=0; }
+      else selected=Number(b.dataset.topic);
+      update();
+    });
+    update();
+  }
+
+  function brics(section) {
+    const groups = catalogueGroups('brics');
+    section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">BRICS Joint Statistical Publication</p><h2 class="h2">Compare BRICS statistics</h2>
+      <div class="ux-brics"><div class="ux-chapters" role="group" aria-label="Publication theme">${controls(groups.map(g=>g.name),0,'chapter')}</div>
+      <div class="ux-sheet" aria-live="polite"></div></div></div>`;
+    function update(i) {
+      const g=groups[i];
+      section.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+      section.querySelector('.ux-sheet').innerHTML = `<p class="ux-caption">Joint Statistical Publication · Table index</p><h3>${escape(g.name)}</h3>
+        <table><thead><tr><th>Measure</th><th>Coverage</th><th>Frequency</th></tr></thead><tbody>${g.rows.map(r=>`<tr><th scope="row">${escape(r.title)}</th><td>${escape(r.meta[1])}</td><td>${escape(r.meta[2])}</td></tr>`).join('')}</tbody></table>
+        ${browse('catalogue-brics/'+g.key,'Browse '+g.name.toLowerCase()+' tables')}`;
+    }
+    section.addEventListener('click',e=>{const b=e.target.closest('[data-chapter]'); if(b) update(Number(b.dataset.chapter));});
+    update(0);
+  }
+
+  window.initDivisionExplorer = (view, route) => {
+    const section=document.createElement('section');
+    section.className='ux-explorer ux-'+route+'-page acc-'+({environment:'env',sws:'sws',brics:'brics'})[route];
+    ({sws:people,environment,brics})[route](section);
+    view.querySelector('.dx').after(section);
+  };
+})();
