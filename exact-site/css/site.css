@@ -737,6 +737,22 @@ a:hover .frame img,.frame:hover img{transform:scale(1.03)}
 .nx-row:hover .icon{color:var(--primary);transform:translateX(3px)}
 .nx-foot{padding:16px 24px 24px;border-top:1px solid var(--line)}
 .nx-all{width:100%;justify-content:center}
+.nx-panels { display: grid; gap: 20px; min-width: 0; }
+.nx-panels .nx-side-h { gap: 12px; padding: 16px 22px; }
+.nx-panel-title { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; }
+.nx-panel-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--primary-tint); color: var(--primary); }
+.nx-panels .nx-list { flex: auto; height: 290px; min-height: 0; padding-inline: 22px; }
+.nx-panels .nx-foot { padding: 12px 22px; color: var(--muted); font-size: .875rem; }
+.nx-press .nx-row { grid-template-columns: minmax(0,1fr) 16px; }
+.nx-press .nx-t { display: block; }
+@media (min-width: 861px) {
+  .newsx:has(.nx-panels) { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 32px; }
+  .newsx:has(.nx-panels) .nx-img { flex: 1 1 auto; }
+  .newsx:has(.nx-panels) .nx-bd { flex: 0 0 auto; }
+}
+@media (max-width: 860px) {
+  .newsx:has(.nx-panels) { grid-template-columns: minmax(0,1fr); }
+}
 /* no breadcrumbs: index heroes start straight with the eyebrow */
 .ph2-hero{padding-top:64px}
 .ph2{margin-top:0}
