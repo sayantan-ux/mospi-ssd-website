@@ -1,0 +1,374 @@
+[
+  {
+    "division": "sdg",
+    "route": "/sdg",
+    "kicker": "SDG Monitoring",
+    "title": "Tracking India’s progress on all 17 Goals",
+    "lead": "The National Indicator Framework measures India’s path to the 2030 Agenda through 277 national indicators, updated every year on National Statistics Day.",
+    "theme": {
+      "mode": "dark",
+      "bg1": "#0B1F3A",
+      "bg2": "#0A1A33",
+      "glow": "rgba(46,111,201,.45)",
+      "accentOnDark": "#8DBBF7"
+    },
+    "ctas": [
+      {
+        "label": "View dashboard",
+        "href": "/dashboards?division=sdg",
+        "prototypeRoute": "#catalogue-sdg",
+        "style": "primary"
+      },
+      {
+        "label": "View publications",
+        "href": "/publications?division=sdg",
+        "prototypeRoute": "#publications (with the \"SDG Monitoring\" filter ticked)",
+        "style": "outline"
+      }
+    ],
+    "art": {
+      "alt": "A wheel of 17 photographs, one for each Sustainable Development Goal, each tinted in its Goal colour",
+      "concept": "A wheel of 17 photographs, one per Goal, each duotone-tinted in its official Goal colour. Centre shows \"17 Goals\"; hovering or focusing a slice dims the others, lifts it 3.5% and shows \"Goal N\" plus the Goal name in the centre. Floating labels: \"Progress Report 2026, Released on 29 June\" and \"277 national indicators\".",
+      "goals": [
+        {
+          "goal": 1,
+          "name": "No Poverty",
+          "nameLines": [
+            "No",
+            "Poverty"
+          ],
+          "colour": "#E5243B",
+          "photo": "/img/village19.jpg",
+          "focalPoint": "42% 55%"
+        },
+        {
+          "goal": 2,
+          "name": "Zero Hunger",
+          "nameLines": [
+            "Zero",
+            "Hunger"
+          ],
+          "colour": "#DDA63A",
+          "photo": "/img/sws_farmer.jpg",
+          "focalPoint": "52% 38%"
+        },
+        {
+          "goal": 3,
+          "name": "Good Health and Well-being",
+          "nameLines": [
+            "Good Health",
+            "and Well-being"
+          ],
+          "colour": "#4C9F38",
+          "photo": "/img/sws_family.jpg",
+          "focalPoint": "30% 40%"
+        },
+        {
+          "goal": 4,
+          "name": "Quality Education",
+          "nameLines": [
+            "Quality",
+            "Education"
+          ],
+          "colour": "#C5192D",
+          "photo": "/img/sdg_school.jpg",
+          "focalPoint": "72% 45%"
+        },
+        {
+          "goal": 5,
+          "name": "Gender Equality",
+          "nameLines": [
+            "Gender",
+            "Equality"
+          ],
+          "colour": "#FF3A21",
+          "photo": "/img/sws_youth.jpg",
+          "focalPoint": "50% 40%"
+        },
+        {
+          "goal": 6,
+          "name": "Clean Water and Sanitation",
+          "nameLines": [
+            "Clean Water",
+            "and Sanitation"
+          ],
+          "colour": "#26BDE2",
+          "photo": "/img/sdg_water.jpg",
+          "focalPoint": "45% 62%"
+        },
+        {
+          "goal": 7,
+          "name": "Affordable and Clean Energy",
+          "nameLines": [
+            "Affordable and",
+            "Clean Energy"
+          ],
+          "colour": "#FCC30B",
+          "photo": "/img/sdg_hero.jpg",
+          "focalPoint": "50% 60%"
+        },
+        {
+          "goal": 8,
+          "name": "Decent Work and Economic Growth",
+          "nameLines": [
+            "Decent Work and",
+            "Economic Growth"
+          ],
+          "colour": "#A21942",
+          "photo": "/img/sws_stem.jpg",
+          "focalPoint": "62% 42%"
+        },
+        {
+          "goal": 9,
+          "name": "Industry, Innovation and Infrastructure",
+          "nameLines": [
+            "Industry, Innovation",
+            "and Infrastructure"
+          ],
+          "colour": "#FD6925",
+          "photo": "/img/sws_hero.jpg",
+          "focalPoint": "62% 40%"
+        },
+        {
+          "goal": 10,
+          "name": "Reduced Inequalities",
+          "nameLines": [
+            "Reduced",
+            "Inequalities"
+          ],
+          "colour": "#DD1367",
+          "photo": "/img/sws_disab.jpg",
+          "focalPoint": "57% 58%"
+        },
+        {
+          "goal": 11,
+          "name": "Sustainable Cities and Communities",
+          "nameLines": [
+            "Sustainable Cities",
+            "and Communities"
+          ],
+          "colour": "#FD9D24",
+          "photo": "/img/brics_hero.jpg",
+          "focalPoint": "60% 45%"
+        },
+        {
+          "goal": 12,
+          "name": "Responsible Consumption and Production",
+          "nameLines": [
+            "Responsible Consumption",
+            "and Production"
+          ],
+          "colour": "#BF8B2E",
+          "photo": "/img/story.jpg",
+          "focalPoint": "55% 45%"
+        },
+        {
+          "goal": 13,
+          "name": "Climate Action",
+          "nameLines": [
+            "Climate",
+            "Action"
+          ],
+          "colour": "#3F7E44",
+          "photo": "/img/sdg_wind.jpg",
+          "focalPoint": "62% 40%"
+        },
+        {
+          "goal": 14,
+          "name": "Life Below Water",
+          "nameLines": [
+            "Life Below",
+            "Water"
+          ],
+          "colour": "#0A97D9",
+          "photo": "/img/env_mangrove.jpg",
+          "focalPoint": "50% 50%"
+        },
+        {
+          "goal": 15,
+          "name": "Life on Land",
+          "nameLines": [
+            "Life",
+            "on Land"
+          ],
+          "colour": "#56C02B",
+          "photo": "/img/env_bee.jpg",
+          "focalPoint": "55% 50%"
+        },
+        {
+          "goal": 16,
+          "name": "Peace, Justice and Strong Institutions",
+          "nameLines": [
+            "Peace, Justice and",
+            "Strong Institutions"
+          ],
+          "colour": "#00689D",
+          "photo": "/img/brics_conf_b.jpg",
+          "focalPoint": "50% 50%"
+        },
+        {
+          "goal": 17,
+          "name": "Partnerships for the Goals",
+          "nameLines": [
+            "Partnerships",
+            "for the Goals"
+          ],
+          "colour": "#19486A",
+          "photo": "/img/brics_conf.jpg",
+          "focalPoint": "50% 45%"
+        }
+      ]
+    },
+    "breadcrumb": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "SDG Monitoring"
+      }
+    ]
+  },
+  {
+    "division": "sws",
+    "route": "/sws",
+    "kicker": "Social and Welfare Statistics",
+    "title": "Statistics that count every citizen",
+    "lead": "Gender, children, youth, elderly and disability statistics from across Government, compiled into one trusted reference for policy that reaches everyone.",
+    "theme": {
+      "mode": "light",
+      "bg1": "#FBF1E4",
+      "bg2": "#F7E6CF",
+      "glow": "rgba(242,166,90,.55)",
+      "accentOnDark": "#A85A06",
+      "text": "#2A1A0C",
+      "textMuted": "#5B4330",
+      "primaryButton": "#A85A06"
+    },
+    "ctas": [
+      {
+        "label": "View dashboard",
+        "href": "/dashboards?division=sws",
+        "prototypeRoute": "#sws-catalogue",
+        "style": "primary"
+      },
+      {
+        "label": "View publications",
+        "href": "/publications?division=sws",
+        "prototypeRoute": "#publications (with the \"Social and Welfare Statistics\" filter ticked)",
+        "style": "outline"
+      }
+    ],
+    "art": {
+      "alt": "A bar chart made of portraits: children, youth, women, the elderly and persons with disabilities",
+      "concept": "A bar chart made of portraits: five arched photo columns (Children, Youth, Women, Elderly, Disability) rising from a baseline, a trend line joining their tops, and a \"Women and Men in India, published every year since 1995\" label. Bar heights are decorative."
+    },
+    "breadcrumb": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Social and Welfare Statistics"
+      }
+    ]
+  },
+  {
+    "division": "env",
+    "route": "/environment",
+    "kicker": "EnviStats India",
+    "title": "Measuring nature’s value to the economy",
+    "lead": "EnviStats India brings together environment statistics and SEEA-aligned environment accounts, from forests and water to pollination services.",
+    "theme": {
+      "mode": "dark",
+      "bg1": "#0B2B20",
+      "bg2": "#08211A",
+      "glow": "rgba(47,160,98,.38)",
+      "accentOnDark": "#7EE0A6"
+    },
+    "ctas": [
+      {
+        "label": "View dashboard",
+        "href": "/dashboards?division=env",
+        "prototypeRoute": "#catalogue-env",
+        "style": "primary"
+      },
+      {
+        "label": "View publications",
+        "href": "/publications?division=env",
+        "prototypeRoute": "#publications (with the \"EnviStats India\" filter ticked)",
+        "style": "outline"
+      }
+    ],
+    "art": {
+      "alt": "A leaf filled with an aerial photograph of mangroves, with samples of forests, water and pollination",
+      "concept": "A leaf filled with an aerial mangrove photo, ringed by contour lines, with three round photo samples labelled Forests, Water and Pollination, and an \"Environment accounts, aligned with UN SEEA\" label."
+    },
+    "breadcrumb": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "EnviStats India"
+      }
+    ]
+  },
+  {
+    "division": "brics",
+    "route": "/brics",
+    "kicker": "BRICS Statistics",
+    "title": "Shared statistics for a shared future",
+    "lead": "In 2026 India chairs the BRICS Statistics Track under the theme Quality Statistics as a Driver of Change.",
+    "theme": {
+      "mode": "dark",
+      "bg1": "#341109",
+      "bg2": "#2A0E08",
+      "glow": "rgba(196,84,52,.42)",
+      "accentOnDark": "#F2C14E"
+    },
+    "ctas": [
+      {
+        "label": "View dashboard",
+        "href": "/dashboards?division=brics",
+        "prototypeRoute": "#catalogue-brics",
+        "style": "primary"
+      },
+      {
+        "label": "View publications",
+        "href": "/publications?division=brics",
+        "prototypeRoute": "#publications (with the \"BRICS Statistics\" filter ticked)",
+        "style": "outline"
+      }
+    ],
+    "art": {
+      "alt": "A globe linking India with its BRICS partners, with the Heads of NSOs meeting in Lucknow",
+      "concept": "A dotted globe (real coastline data) with coloured arcs from India to partner countries visible from that side, India marked with a pulse, and a round photo of the Heads of NSOs meeting tagged \"Lucknow, India, 3-4 Aug 2026\"."
+    },
+    "breadcrumb": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "BRICS Statistics"
+      }
+    ]
+  }
+]
