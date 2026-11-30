@@ -346,7 +346,7 @@
   }
 
   /* ------------------------------------------------------------ primary navigation, mega menus, mobile menu */
-  var NAVGROUP = { home: 'home', about: 'about', div: 'about', pubs: 'docs', docs: 'docs', res: 'docs', news: 'news', media: 'media', links: 'links', contact: 'contact', data: 'dash', swscat: 'dash', dash: 'dash' };
+  var NAVGROUP = { home: 'home', about: 'about', div: 'about', pubs: 'pubs', news: 'news', media: 'media', links: 'links', contact: 'contact', data: 'dash', swscat: 'dash', dash: 'dash' };
   var DIVOF = { sdg: 'sdg', sws: 'sws', environment: 'env', brics: 'brics' };
   var megaWrap = $('#mega-wrap'), megaDim = $('#mega-dim'), megaBox = $('.mega', megaWrap), pnav = $('.pnav'), ink = $('.nav-ink');
   var megaOpen = false, megaKey = null, megaT = null, swapT = null;
@@ -610,7 +610,7 @@
   }
 
   /* ------------------------------------------------------------ language */
-  var HI = { 'home': 'मुख्य पृष्ठ', 'about': 'हमारे बारे में', 'docs': 'दस्तावेज़', 'news': 'समाचार और कार्यक्रम', 'media': 'मीडिया', 'links': 'प्रमुख लिंक', 'dash': 'डैशबोर्ड' };
+  var HI = { 'home': 'मुख्य पृष्ठ', 'about': 'हमारे बारे में', 'pubs': 'प्रकाशन', 'news': 'समाचार और कार्यक्रम', 'media': 'मीडिया', 'links': 'प्रमुख लिंक', 'dash': 'डैशबोर्ड' };
   function setLang(l) {
     S.lang = l;
     $$('.topbar .lang a').forEach(function (a) { a.classList.toggle('on', a.dataset.lang === l); });

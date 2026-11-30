@@ -18,17 +18,15 @@
     "href": "/dashboards"
   },
   {
-    "label": "Documents",
-    "menu": [
-      "Publications",
-      "Press releases"
-    ]
+    "label": "Publications",
+    "href": "/publications"
   },
   {
     "label": "News and events",
     "menu": [
       "Latest news",
-      "Events and meetings"
+      "Events and meetings",
+      "Press releases"
     ]
   },
   {
