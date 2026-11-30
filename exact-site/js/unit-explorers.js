@@ -4,6 +4,20 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
   const label = (el, selector) => el.querySelector(selector).textContent.trim();
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function reveal(element) {
+    element.getAnimations().forEach(animation => animation.cancel());
+    if (!reducedMotion.matches) element.animate([
+      { opacity: 0.55, transform: 'translateY(5px)' },
+      { opacity: 1, transform: 'translateY(0)' }
+    ], { duration: 260, easing: 'cubic-bezier(.22,.68,.25,1)' });
+  }
+  function photoStack(files) {
+    return files.map((file, i) => `<img class="ux-photo${i === 0 ? ' is-current' : ''}" src="img/${file}" loading="lazy" alt="">`).join('');
+  }
+  function selectPhoto(container, index) {
+    container.querySelectorAll('.ux-photo').forEach((photo, i) => photo.classList.toggle('is-current', i === index));
+  }
   function controls(items, active, key) {
     return items.map((title, i) => `<button type="button" data-${key}="${i}" aria-pressed="${i === active}">${escape(title)}</button>`).join('');
   }
@@ -21,8 +35,8 @@
     const titles = groups.map(group => label(group[0], '.sc-gp'));
     section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">Social and welfare statistics</p>
       <h2 class="h2">Whose lives would you like to explore?</h2>
-      <div class="ux-people"><figure><img src="img/${families[0][2]}" alt=""><figcaption>${escape(titles[0])}</figcaption></figure>
-      <div class="ux-families">${families.map(([key,name], i) => `<details ${i === 0 ? 'open' : ''}><summary>${name}</summary>
+      <div class="ux-people"><figure>${photoStack(families.map(f => f[2]))}<figcaption>${escape(titles[0])}</figcaption></figure>
+      <div class="ux-families">${families.map(([key,name], i) => `<details name="sws-publication-family" ${i === 0 ? 'open' : ''}><summary>${name}</summary>
         <div class="ux-family-body"><p>${escape(titles[i])}</p><div class="ux-topics">${groups[i].map(group => {
           const topic = group.querySelector('.sc-gt').firstChild.textContent.trim();
           return `<a href="#catalogue-sws/${key}/${group.querySelector('.sc-row').dataset.ch}">${escape(topic)}</a>`;
@@ -30,8 +44,7 @@
     const details = [...section.querySelectorAll('details')];
     details.forEach((item, i) => item.addEventListener('toggle', () => {
       if (!item.open) return;
-      details.forEach(other => { if (other !== item) other.open = false; });
-      section.querySelector('img').src = 'img/' + families[i][2];
+      selectPhoto(section, i);
       section.querySelector('figcaption').textContent = titles[i];
     }));
   }
@@ -65,18 +78,28 @@
       }
       topics.querySelectorAll('button').forEach((b,i) => b.setAttribute('aria-pressed', i === selected));
       const scene = section.querySelector('.ux-env-scene');
+      const wasAccounts = scene.classList.contains('accounts');
       scene.classList.toggle('accounts', Boolean(mode));
-      scene.innerHTML = mode ? `<p>Environment accounts</p><h3>${selected ? 'How do ecosystems change?' : 'How do natural assets change?'}</h3>
-        <ol>${(selected ? ['Ecosystem extent','Ecosystem condition','Ecosystem services'] : ['Opening stock','Changes during the period','Closing stock']).map(x=>'<li>'+x+'</li>').join('')}</ol>` :
-        `<img src="img/${pictures[group.name]}" alt=""><div><p>Environment statistics</p><h3>${escape(group.name)}</h3></div>`;
+      if (mode) {
+        scene.innerHTML = `<p>Environment accounts</p><h3>${selected ? 'How do ecosystems change?' : 'How do natural assets change?'}</h3>
+          <ol>${(selected ? ['Ecosystem extent','Ecosystem condition','Ecosystem services'] : ['Opening stock','Changes during the period','Closing stock']).map(x=>'<li>'+x+'</li>').join('')}</ol>`;
+      } else {
+        if (wasAccounts || !scene.firstChild) {
+          scene.innerHTML = photoStack(choices.map(g => pictures[g.name])) + '<div><p>Environment statistics</p><h3></h3></div>';
+        }
+        selectPhoto(scene, selected);
+        scene.querySelector('h3').textContent = group.name;
+      }
       const explanation = mode ? (selected ? 'Explore changes in ecosystems and the services they provide to people and the economy.' : 'Trace changes in natural resources as they grow, are extracted or are depleted.') : '';
       section.querySelector('.ux-result').innerHTML = `${explanation ? '<p class="ux-account-intro">'+explanation+'</p>' : ''}<h3>Available tables</h3><ul>${group.rows.map(r => '<li>'+escape(r.title)+'</li>').join('')}</ul>${browse('catalogue-env/'+group.key, 'Explore '+group.name.toLowerCase())}`;
     }
     section.addEventListener('click', e => {
       const b=e.target.closest('button'); if (!b) return;
+      if (b.getAttribute('aria-pressed') === 'true') return;
       if (b.hasAttribute('data-mode')) { mode=Number(b.dataset.mode); selected=0; }
       else selected=Number(b.dataset.topic);
       update();
+      reveal(section.querySelector('.ux-result'));
     });
     update();
   }
@@ -93,7 +116,12 @@
         <table><thead><tr><th>Measure</th><th>Coverage</th><th>Frequency</th></tr></thead><tbody>${g.rows.map(r=>`<tr><th scope="row">${escape(r.title)}</th><td>${escape(r.meta[1])}</td><td>${escape(r.meta[2])}</td></tr>`).join('')}</tbody></table>
         ${browse('catalogue-brics/'+g.key,'Browse '+g.name.toLowerCase()+' tables')}`;
     }
-    section.addEventListener('click',e=>{const b=e.target.closest('[data-chapter]'); if(b) update(Number(b.dataset.chapter));});
+    section.addEventListener('click', e => {
+      const button = e.target.closest('[data-chapter]');
+      if (!button || button.getAttribute('aria-pressed') === 'true') return;
+      update(Number(button.dataset.chapter));
+      reveal(section.querySelector('.ux-sheet'));
+    });
     update(0);
   }
 
