@@ -237,8 +237,8 @@
     "division": "sws",
     "route": "/sws",
     "kicker": "Social and Welfare Statistics",
-    "title": "Statistics that count every citizen",
-    "lead": "Gender, children, youth, elderly and disability statistics from across Government, compiled into one trusted reference for policy that reaches everyone.",
+    "title": "Social statistics across India’s population",
+    "lead": "Explore Children in India, Youth in India, Women and Men in India, and Elderly in India, alongside statistics on persons with disabilities.",
     "theme": {
       "mode": "light",
       "bg1": "#FBF1E4",
@@ -251,7 +251,7 @@
     },
     "ctas": [
       {
-        "label": "View dashboard",
+        "label": "Browse tables",
         "href": "/dashboards?division=sws",
         "prototypeRoute": "#sws-catalogue",
         "style": "primary"
@@ -264,8 +264,8 @@
       }
     ],
     "art": {
-      "alt": "A bar chart made of portraits: children, youth, women, the elderly and persons with disabilities",
-      "concept": "A bar chart made of portraits: five arched photo columns (Children, Youth, Women, Elderly, Disability) rising from a baseline, a trend line joining their tops, and a \"Women and Men in India, published every year since 1995\" label. Bar heights are decorative."
+      "alt": "A bar chart made of portraits: children, youth, women and men, older people and persons with disabilities",
+      "concept": "A bar chart made of portraits: five arched photo columns (Children, Youth, Women and men, Older people, Disability) rising from a baseline, a trend line joining their tops, and a \"Women and Men in India, published every year since 1995\" label. Bar heights are decorative."
     },
     "breadcrumb": [
       {
@@ -285,8 +285,8 @@
     "division": "env",
     "route": "/environment",
     "kicker": "EnviStats India",
-    "title": "Measuring nature’s value to the economy",
-    "lead": "EnviStats India brings together environment statistics and SEEA-aligned environment accounts, from forests and water to pollination services.",
+    "title": "Tracking the state of India’s environment",
+    "lead": "EnviStats India organises environment statistics into six components of the Framework for the Development of Environment Statistics (FDES 2013).",
     "theme": {
       "mode": "dark",
       "bg1": "#0B2B20",
@@ -296,7 +296,7 @@
     },
     "ctas": [
       {
-        "label": "View dashboard",
+        "label": "Browse tables",
         "href": "/dashboards?division=env",
         "prototypeRoute": "#catalogue-env",
         "style": "primary"
@@ -310,7 +310,7 @@
     ],
     "art": {
       "alt": "A leaf filled with an aerial photograph of mangroves, with samples of forests, water and pollination",
-      "concept": "A leaf filled with an aerial mangrove photo, ringed by contour lines, with three round photo samples labelled Forests, Water and Pollination, and an \"Environment accounts, aligned with UN SEEA\" label."
+      "concept": "A leaf filled with an aerial mangrove photo, ringed by contour lines, with three round photo samples labelled Forests, Water and Pollination, and an \"Six components, FDES 2013\" label."
     },
     "breadcrumb": [
       {

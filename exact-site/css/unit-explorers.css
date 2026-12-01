@@ -118,3 +118,7 @@
   .ux-brics .ux-chapters { padding:12px; gap:4px; }
   .ux-switch { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+
+/* Keep long FDES chapter names legible in the explorer and catalogue rail. */
+.ux-env-detail .ux-topics button { text-align: start; white-space: normal; }
+.cat-tree[data-tree-div="env"] .ct-label { white-space: normal; line-height: 1.35; }

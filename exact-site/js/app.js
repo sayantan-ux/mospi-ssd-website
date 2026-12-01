@@ -986,12 +986,22 @@
       if (div === 'sws') {
         Object.assign(S.swscat, { pub: group, ch: chapter ? [chapter] : [], geo: [], q: '', dash: false, open: null, restore: false });
       } else {
-        Object.assign(S.cat, { div, tree: group, type: 'all', geo: 'all', dash: false, q: '', open: null, restore: false });
+        // Preserve bookmarks to the earlier environment topic groups.
+        const oldTopics = { 'env-00': 'fdes-1', 'env-01': 'all', 'env-02': 'fdes-1', 'env-03': 'fdes-1', 'env-04': 'fdes-2' };
+        const tree = div === 'env' ? oldTopics[group] || group : group;
+        Object.assign(S.cat, { div, tree, type: 'all', geo: 'all', dash: false, q: '', open: null, restore: false });
       }
     }
     if (['sws', 'environment', 'brics'].includes(route)) window.initDivisionExplorer(view, route);
     if (route === 'environment-accounts') {
       document.title = 'Environment Accounts · MoSPI';
+      const hero = view.querySelector('.dx');
+      hero.querySelector('[aria-current="page"]').textContent = 'Environment Accounts';
+      hero.querySelector('.dx-title').textContent = 'Measuring nature’s value to the economy';
+      hero.querySelector('.dx-lead').textContent = 'Explore India’s asset and ecosystem accounts under the System of Environmental-Economic Accounting (SEEA).';
+      hero.querySelector('.dx-components').remove();
+      hero.querySelector('.dx-ct').textContent = 'Environment accounts';
+      hero.querySelector('.dx-cs').textContent = 'Aligned with UN SEEA';
       const explorer = window.initDivisionExplorer(view, 'environment', true);
       explorer.scrollIntoView({ block: 'start', behavior: 'instant' });
     }

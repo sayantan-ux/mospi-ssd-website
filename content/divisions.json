@@ -55,7 +55,7 @@
         ]
       }
     ],
-    "tagline": "Statistics that count every citizen",
+    "tagline": "Social statistics across India’s population",
     "summary": "Brings out Women and Men in India every year since 1995, with Children, Youth and Elderly in India.",
     "keyFigure": {
       "value": "1995",
@@ -70,13 +70,13 @@
     "slug": "environment",
     "color": "#1D704A",
     "tint": "#E4F2EA",
-    "intro": "Environmental Economic Accounting helps in understanding the linkages between environment and the economy using the internationally accepted System of Environmental Economic Accounting (SEEA). NSO, India initiated compiling SEEA-compliant accounts in 2018, which has now become a regular feature (EnviStats India: Environment Accounts), covering land, water, soil, minerals, energy, forests, ocean and more.",
+    "intro": "The 2025 edition brings together observations on the natural environment, the use of resources and the places people live. Each chapter follows one of the six FDES components.",
     "sections": [
       {
         "title": "Environment statistics",
         "points": [
           "EnviStats India: Environment Statistics, published since 2018 following the UNSD Framework for Development of Environment Statistics (FDES 2013).",
-          "Covers six components: environment conditions and quality; environment resources and their uses; residuals; extreme events and disasters; human settlements and environment health; environment protection, management and regulations."
+          "The six components are Environmental Conditions and Quality; Environmental Resources and Their Use; Residuals; Extreme Events and Disasters; Human Settlements and Environmental Health; Environmental Protection, Management and Engagement."
         ]
       },
       {
@@ -89,7 +89,7 @@
         ]
       }
     ],
-    "tagline": "Measuring nature’s value to the economy",
+    "tagline": "Tracking the state of India’s environment",
     "summary": "Compiles environment statistics and SEEA-compliant environment accounts for India.",
     "keyFigure": {
       "value": "SEEA",

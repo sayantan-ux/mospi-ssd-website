@@ -2068,7 +2068,7 @@
     "n": "EnviStats India 2025: Environment Statistics",
     "c": [
       {
-        "n": "Environment statistics · Forests",
+        "n": "Environment statistics · Environmental Conditions and Quality",
         "t": [
           [
             "F.1",
@@ -2077,34 +2077,15 @@
           [
             "F.2",
             "Tree cover outside forests"
-          ]
-        ]
-      },
-      {
-        "n": "Environment statistics · Water",
-        "t": [
-          [
-            "W.1",
-            "Dynamic groundwater resources by State"
           ],
           [
             "W.2",
             "Water quality of major rivers"
-          ]
-        ]
-      },
-      {
-        "n": "Environment statistics · Air",
-        "t": [
+          ],
           [
             "A.1",
             "Ambient air quality in major cities"
-          ]
-        ]
-      },
-      {
-        "n": "Environment statistics · Biodiversity",
-        "t": [
+          ],
           [
             "B.1",
             "Protected areas by State"
@@ -2116,8 +2097,12 @@
         ]
       },
       {
-        "n": "Environment statistics · Energy and minerals",
+        "n": "Environment statistics · Environmental Resources and Their Use",
         "t": [
+          [
+            "W.1",
+            "Dynamic groundwater resources by State"
+          ],
           [
             "M.1",
             "Production of major minerals"
@@ -2125,6 +2110,42 @@
           [
             "M.2",
             "Energy consumption by source"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Residuals",
+        "t": [
+          [
+            "3.03",
+            "State-wise Summary of Sewage Management"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Extreme Events and Disasters",
+        "t": [
+          [
+            "4.01",
+            "Average Number of Heat Wave days reported"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Human Settlements and Environmental Health",
+        "t": [
+          [
+            "5.01",
+            "Houses, Households and Population in India"
+          ]
+        ]
+      },
+      {
+        "n": "Environment statistics · Environmental Protection, Management and Engagement",
+        "t": [
+          [
+            "6.02",
+            "Annual government expenditure on environment protection"
           ]
         ]
       }

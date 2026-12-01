@@ -192,3 +192,8 @@
 .dx-wheel:has(.dx-w:hover,.dx-w:focus-visible) .c0{opacity:0}
 .dx-wheel:has(.w1:hover,.w1:focus-visible) .c1{opacity:1}.dx-wheel:has(.w2:hover,.w2:focus-visible) .c2{opacity:1}.dx-wheel:has(.w3:hover,.w3:focus-visible) .c3{opacity:1}.dx-wheel:has(.w4:hover,.w4:focus-visible) .c4{opacity:1}.dx-wheel:has(.w5:hover,.w5:focus-visible) .c5{opacity:1}.dx-wheel:has(.w6:hover,.w6:focus-visible) .c6{opacity:1}.dx-wheel:has(.w7:hover,.w7:focus-visible) .c7{opacity:1}.dx-wheel:has(.w8:hover,.w8:focus-visible) .c8{opacity:1}.dx-wheel:has(.w9:hover,.w9:focus-visible) .c9{opacity:1}.dx-wheel:has(.w10:hover,.w10:focus-visible) .c10{opacity:1}.dx-wheel:has(.w11:hover,.w11:focus-visible) .c11{opacity:1}.dx-wheel:has(.w12:hover,.w12:focus-visible) .c12{opacity:1}.dx-wheel:has(.w13:hover,.w13:focus-visible) .c13{opacity:1}.dx-wheel:has(.w14:hover,.w14:focus-visible) .c14{opacity:1}.dx-wheel:has(.w15:hover,.w15:focus-visible) .c15{opacity:1}.dx-wheel:has(.w16:hover,.w16:focus-visible) .c16{opacity:1}.dx-wheel:has(.w17:hover,.w17:focus-visible) .c17{opacity:1}
 @media (prefers-reduced-motion:no-preference){.view.in .dx-w{opacity:0;animation:dxIn .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--d,0ms) + .15s)}.view.in .dx-wheel:has(.dx-w:hover) .dx-w{animation:none;opacity:1}}
+
+.dx-components { margin-top: 18px; }
+.dx-components summary { width: fit-content; cursor: pointer; font-weight: 600; }
+.dx-components ol { padding-inline-start: 1.7em; margin: 12px 0 0; }
+.dx-components a { display: inline-block; padding: 4px 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; }

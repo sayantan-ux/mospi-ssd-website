@@ -62,7 +62,10 @@
 
   function environment(section, accountsFirst = false) {
     const groups = catalogueGroups('env');
-    const pictures = { Forests: 'env_mangrove.jpg', Water: 'env_pond.jpg', Air: 'env_hero.jpg', Biodiversity: 'env_bee.jpg', 'Energy and minerals': 'sdg_wind.jpg' };
+    const pictures = {
+      'fdes-1': 'env_mangrove.jpg', 'fdes-2': 'sdg_wind.jpg', 'fdes-3': 'env_pond.jpg',
+      'fdes-4': 'env_hero.jpg', 'fdes-5': 'village19.jpg', 'fdes-6': 'env_bee.jpg'
+    };
     let mode = Number(accountsFirst), selected = 0;
     section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">EnviStats India</p><h2 class="h2">Explore India’s environment</h2>
       <div class="ux-switch" role="group" aria-label="Environment collection">${controls(['Environment statistics','Environment accounts'],0,'mode')}</div>
@@ -85,9 +88,10 @@
           <ol>${(selected ? ['Ecosystem extent','Ecosystem condition','Ecosystem services'] : ['Opening stock','Changes during the period','Closing stock']).map(x=>'<li>'+x+'</li>').join('')}</ol>`;
       } else {
         if (wasAccounts || !scene.firstChild) {
-          scene.innerHTML = photoStack(choices.map(g => pictures[g.name])) + '<div><p>Environment statistics</p><h3></h3></div>';
+          scene.innerHTML = photoStack(choices.map(g => pictures[g.key])) + '<div><p></p><h3></h3></div>';
         }
         selectPhoto(scene, selected);
+        scene.querySelector('p').textContent = 'FDES component ' + (selected + 1) + ' of 6';
         scene.querySelector('h3').textContent = group.name;
       }
       const explanation = mode ? (selected ? 'Explore changes in ecosystems and the services they provide to people and the economy.' : 'Trace changes in natural resources as they grow, are extracted or are depleted.') : '';
