@@ -1010,6 +1010,16 @@
     $$('.da-item', view).forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) $$('.da-item', view).forEach(function (o) { if (o !== d) o.open = false; }); }); });
     setupReveal(view);
     if (route === 'publications') initLibrary();
+    if (route === 'press-releases') {
+      const picker = view.querySelector('[data-press-pillar]');
+      picker.addEventListener('change', () => {
+        const entries = Array.from(view.querySelectorAll('.press-entry'));
+        const matches = entries.filter(entry => picker.value === 'all' || entry.dataset.div === picker.value);
+        entries.forEach(entry => { entry.hidden = !matches.includes(entry); });
+        view.querySelector('[data-press-count]').textContent = matches.length + (matches.length === 1 ? ' release' : ' releases');
+        view.querySelector('.press-empty').hidden = matches.length > 0;
+      });
+    }
     catInit();
     scInit();
     if (route === 'search') { runSearch(); var si = $('#search-q', view); if (si) si.addEventListener('input', function () { S.q = si.value; runSearch(); }); }
