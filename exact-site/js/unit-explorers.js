@@ -60,10 +60,10 @@
     }));
   }
 
-  function environment(section) {
+  function environment(section, accountsFirst = false) {
     const groups = catalogueGroups('env');
     const pictures = { Forests: 'env_mangrove.jpg', Water: 'env_pond.jpg', Air: 'env_hero.jpg', Biodiversity: 'env_bee.jpg', 'Energy and minerals': 'sdg_wind.jpg' };
-    let mode = 0, selected = 0;
+    let mode = Number(accountsFirst), selected = 0;
     section.innerHTML = `<div class="wrap"><p class="eyebrow ruled">EnviStats India</p><h2 class="h2">Explore India’s environment</h2>
       <div class="ux-switch" role="group" aria-label="Environment collection">${controls(['Environment statistics','Environment accounts'],0,'mode')}</div>
       <div class="ux-environment"><div class="ux-env-scene"></div><div class="ux-env-detail"><div class="ux-topics" role="group" aria-label="Choose a topic"></div><div class="ux-result" aria-live="polite"></div></div></div></div>`;
@@ -125,10 +125,11 @@
     update(0);
   }
 
-  window.initDivisionExplorer = (view, route) => {
+  window.initDivisionExplorer = (view, route, accountsFirst = false) => {
     const section=document.createElement('section');
     section.className='ux-explorer ux-'+route+'-page acc-'+({environment:'env',sws:'sws',brics:'brics'})[route];
-    ({sws:people,environment,brics})[route](section);
+    ({sws:people,environment,brics})[route](section, accountsFirst);
     view.querySelector('.dx').after(section);
+    return section;
   };
 })();

@@ -1,7 +1,7 @@
 {
   "title": "Social Statistics Division",
   "kicker": "National Statistics Office · MoSPI",
-  "lead": "Coordinating India’s social, environment and multi-domain statistics, across four divisions.",
+  "lead": "Coordinating India’s social, environment and multi-domain statistics, across five pillars.",
   "statement": "We bring together India’s social, environmental and international statistics, so the country can plan with evidence.",
   "statementNote": "Draft copy written for the prototype. Needs approval.",
   "mandate": "SSD is responsible for coordinating development of social, environment and multi-domain statistics. One of its major activities is the development of the National Indicator Framework (NIF) for facilitating the monitoring of Sustainable Development Goals (SDGs) at national and subnational level. The division also develops the methodology and compiles environment accounts using the UN System of Environmental Economic Accounting (UN SEEA) framework, and environment statistics using the UN Framework for Development of Environment Statistics (UN FDES, 2013).",
@@ -27,8 +27,8 @@
   ],
   "facts": [
     {
-      "label": "Divisions",
-      "value": "4"
+      "label": "Pillars",
+      "value": "5"
     },
     {
       "label": "Based at",

@@ -832,8 +832,8 @@
     "t": "Press releases",
     "d": null,
     "m": "Page",
-    "s": "Press notes and joint statements from the four divisions",
-    "x": "press releases press notes and joint statements from the four divisions page",
+    "s": "Press notes and joint statements from the five pillars",
+    "x": "press releases press notes and joint statements from the five pillars page",
     "e": false
   },
   {
@@ -872,8 +872,8 @@
     "t": "Dashboards",
     "d": null,
     "m": "Page",
-    "s": "Interactive dashboards and data tables from the four divisions",
-    "x": "dashboards interactive dashboards and data tables from the four divisions page",
+    "s": "Interactive dashboards and data tables from the five pillars",
+    "x": "dashboards interactive dashboards and data tables from the five pillars page",
     "e": false
   },
   {

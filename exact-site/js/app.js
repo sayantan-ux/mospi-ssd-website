@@ -60,13 +60,14 @@
     const selection = explorerRoute.exec(route);
     if (selection) return ROUTES[selection[1] === 'sws' ? 'sws-catalogue' : 'catalogue'];
     if (route === 'divisions') return ROUTES['about'];
+    if (route === 'environment-accounts') return ROUTES.environment;
     if (route === 'dashboards' && ROUTES['catalogue']) { if (S.cat.div === 'all') S.cat.div = 'sdg'; return ROUTES['catalogue']; }
     if (ROUTES[route]) return ROUTES[route];
     if (route === 'catalogue-sws') return ROUTES['sws-catalogue'];
     var m = CATRX.exec(route); if (m && ROUTES['catalogue']) { var d = m[1] || (S.cat.div !== 'all' ? S.cat.div : 'sdg'); if (S.cat.div !== d) { S.cat.div = d; S.cat.tree = 'all'; } return ROUTES['catalogue']; }
     return null;
   }
-  function isRoute(r) { return !!ROUTES[r] || CATRX.test(r) || explorerRoute.test(r) || r === 'dashboards' || r === 'divisions'; }
+  function isRoute(r) { return !!ROUTES[r] || CATRX.test(r) || explorerRoute.test(r) || r === 'dashboards' || r === 'divisions' || r === 'environment-accounts'; }
   function render(route, first) {
     var tpl = tplFor(route) || ROUTES['not-found'];
     closeMega(true); closeMnav(); closeSort(); closeDrawer();
@@ -786,7 +787,7 @@
     $('#dr-code').textContent = (it.div === 'sdg' ? 'Indicator ' : it.type + ' ') + it.code;
     $('#dr-title').textContent = it.name;
     var def = 'This ' + it.type.toLowerCase() + ' is published in ' + it.pub + '. It covers ' + it.geo.toLowerCase() + ' data, updated ' + it.freq.toLowerCase() + '.';
-    $('#dr-body').innerHTML = '<p class="dr-def">' + esc(def) + '</p><dl><dt>Division</dt><dd>' + esc(window.DIVNAME[it.div]) + '</dd><dt>Group</dt><dd>' + esc(it.group) + '</dd><dt>Type</dt><dd>' + esc(it.type) +
+    $('#dr-body').innerHTML = '<p class="dr-def">' + esc(def) + '</p><dl><dt>Pillar</dt><dd>' + esc(window.DIVNAME[it.div]) + '</dd><dt>Group</dt><dd>' + esc(it.group) + '</dd><dt>Type</dt><dd>' + esc(it.type) +
       '</dd><dt>Coverage</dt><dd>' + esc(it.geo) + '</dd><dt>Frequency</dt><dd>' + esc(it.freq) + '</dd><dt>Source</dt><dd>' + esc(it.src) + '</dd><dt>Publication</dt><dd><a class="tlink" href="#' + it.pubid + '">' + esc(it.pub) +
       '</a></dd><dt>Dashboard</dt><dd>' + (it.dash ? 'Available' : 'Under construction') + '</dd></dl>';
     $('#dr-foot').innerHTML = '<a href="#' + id + '" class="btn btn-primary">' + (it.dash ? 'Open dashboard' : 'Open page') + '</a><a href="#' + current() + '" class="btn btn-secondary" data-action="download" data-name="' + esc(it.code + ' ' + it.name + ' (CSV)') + '">Download CSV</a>';
@@ -989,6 +990,11 @@
       }
     }
     if (['sws', 'environment', 'brics'].includes(route)) window.initDivisionExplorer(view, route);
+    if (route === 'environment-accounts') {
+      document.title = 'Environment Accounts · MoSPI';
+      const explorer = window.initDivisionExplorer(view, 'environment', true);
+      explorer.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
     $$('.da-item', view).forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) $$('.da-item', view).forEach(function (o) { if (o !== d) o.open = false; }); }); });
     setupReveal(view);
     if (route === 'publications') initLibrary();
