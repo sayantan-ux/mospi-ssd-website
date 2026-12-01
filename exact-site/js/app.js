@@ -999,7 +999,7 @@
       hero.querySelector('[aria-current="page"]').textContent = 'Environment Accounts';
       hero.querySelector('.dx-title').textContent = 'Measuring nature’s value to the economy';
       hero.querySelector('.dx-lead').textContent = 'Explore India’s asset and ecosystem accounts under the System of Environmental-Economic Accounting (SEEA).';
-      hero.querySelector('.dx-components').remove();
+      hero.querySelector('.dx-art').replaceChildren(document.getElementById('art-environment-accounts').content.cloneNode(true));
       hero.querySelector('.dx-ct').textContent = 'Environment accounts';
       hero.querySelector('.dx-cs').textContent = 'Aligned with UN SEEA';
       const explorer = window.initDivisionExplorer(view, 'environment', true);
