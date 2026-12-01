@@ -908,13 +908,14 @@
   function scApply(animate) {
     var root = scRoot(); if (!root) return;
     var c = S.swscat, q = norm(c.q).split(' ').filter(Boolean);
+    const terms = q.map(term => /^(disability|disabilities|disabled)$/.test(term) ? 'disab' : term);
     function ok(r, skip) {
       var d = r.dataset;
       return (skip === 'pub' || c.pub === 'all' || d.pub === c.pub) &&
              (skip === 'ch' || !c.ch.length || c.ch.indexOf(d.ch) >= 0) &&
              (skip === 'geo' || !c.geo.length || c.geo.indexOf(d.geo) >= 0) &&
              (skip === 'dash' || !c.dash || d.dash === '1') &&
-             q.every(function (t) { return d.text.indexOf(t) >= 0; });
+             terms.every(function (t) { return d.text.indexOf(t) >= 0; });
     }
     var cnt = { pub: { all: 0 }, ch: {}, geo: {}, dash: 0 }, total = 0;
     root._rows.forEach(function (r) {
@@ -984,7 +985,8 @@
     if (selection) {
       const [, div, group, chapter] = selection;
       if (div === 'sws') {
-        Object.assign(S.swscat, { pub: group, ch: chapter ? [chapter] : [], geo: [], q: '', dash: false, open: null, restore: false });
+        const disability = group === 'disability';
+        Object.assign(S.swscat, { pub: disability ? 'all' : group, ch: chapter ? [chapter] : [], geo: [], q: disability ? 'Disability' : '', dash: false, open: null, restore: false });
       } else {
         // Preserve bookmarks to the earlier environment topic groups.
         const oldTopics = { 'env-00': 'fdes-1', 'env-01': 'all', 'env-02': 'fdes-1', 'env-03': 'fdes-1', 'env-04': 'fdes-2' };

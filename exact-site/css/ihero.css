@@ -222,3 +222,12 @@
   .dx-fdes-link:is(:hover,:focus-visible) span { transform:translateY(-1px); }
   .fdes-branches path { transition:stroke 220ms, stroke-width 220ms; }
 }
+
+.sws-portrait { cursor:pointer; }
+.sws-portrait:is(:hover,:focus-visible) .dx-rise path { stroke:#ab5c08; }
+.sws-portrait:is(:hover,:focus-visible) .dx-bl { fill:#783b00; text-decoration:underline; }
+@media (prefers-reduced-motion:no-preference) {
+  .sws-portrait-face { transition:transform 220ms ease-out; }
+  .sws-portrait .dx-rise path { transition:stroke 220ms; }
+  .sws-portrait:is(:hover,:focus-visible) .sws-portrait-face { transform:translateY(-6px); }
+}
