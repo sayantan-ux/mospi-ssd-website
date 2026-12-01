@@ -199,12 +199,26 @@
 .fdes-orbit .dx-fdes-link { position:absolute; left:var(--cx); top:var(--cy); transform:translate(-50%,-50%); width:29%; display:flex; align-items:center; flex-direction:column; text-align:center; color:#ecfff2; font-weight:600; font-size:clamp(13px,2.45cqw,16px); line-height:1.25; text-decoration:none; }
 .dx-fdes-link img { width:clamp(52px,12.5cqw,78px); aspect-ratio:1; object-fit:cover; border:2px solid #e4f4e9; border-radius:50%; box-shadow:0 0 0 4px #9bdbad24; }
 .dx-fdes-link span { margin-top:8px; background:#103a2c; border-radius:12px; padding:2px 6px; }
-.dx-fdes-link:is(:hover,:focus-visible) span { text-decoration:underline; text-underline-offset:3px; }
-.dx-fdes-link:is(:hover,:focus-visible) img { border-color:#8af1b9; box-shadow:0 0 0 5px #9bdbad52; }
+.dx-fdes-link:is(:hover,:focus-visible) span { color:#082d20; background:#bcf4d2; }
+.dx-fdes-link:is(:hover,:focus-visible) img { border-color:#8af1b9; box-shadow:0 0 0 5px #9bdbad52, 0 6px 20px #031b154d; }
 @media(max-width:600px){
   .fdes-orbit { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 8px; aspect-ratio:auto; }
-  .fdes-canopy { position:static; grid-column:1/-1; height:145px; transform:scale(1.45); }
+  .fdes-canopy { position:static; grid-column:1/-1; height:178px; width:100%; transform:none; }
+  .fdes-canopy > g { transform:translate(310px,250px) scale(1.14) translate(-270px,-268px); }
   .fdes-branches { display:none; }
   .fdes-orbit .dx-fdes-link { position:relative; inset:auto; transform:none; width:100%; font-size:14px; }
   .dx-fdes-link img { width:62px; }
+}
+
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(1):is(:hover,:focus-visible)) .fdes-branches path:nth-child(1),
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(2):is(:hover,:focus-visible)) .fdes-branches path:nth-child(2),
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(3):is(:hover,:focus-visible)) .fdes-branches path:nth-child(3),
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(4):is(:hover,:focus-visible)) .fdes-branches path:nth-child(4),
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(5):is(:hover,:focus-visible)) .fdes-branches path:nth-child(5),
+.fdes-orbit:has(.dx-fdes-link:nth-of-type(6):is(:hover,:focus-visible)) .fdes-branches path:nth-child(6) { stroke:#caffdc; stroke-width:2.6; }
+@media (prefers-reduced-motion:no-preference) {
+  .dx-fdes-link img,.dx-fdes-link span { transition:transform 220ms ease-out, background-color 220ms, color 220ms, box-shadow 220ms, border-color 220ms; }
+  .dx-fdes-link:is(:hover,:focus-visible) img { transform:translateY(-3px) scale(1.08); }
+  .dx-fdes-link:is(:hover,:focus-visible) span { transform:translateY(-1px); }
+  .fdes-branches path { transition:stroke 220ms, stroke-width 220ms; }
 }
