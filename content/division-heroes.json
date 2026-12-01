@@ -309,8 +309,12 @@
       }
     ],
     "art": {
-      "alt": "Mangrove leaf and three inset photographs with links to the six FDES components",
-      "concept": "The mangrove leaf, contour lines and three circular photographs retain their original positions. Two linked FDES component labels sit beneath each photograph."
+      "alt": "A mangrove leaf surrounded by six labelled photographs, one for each FDES component",
+      "concept": "Six photographic links follow a clockwise sequence around the central mangrove leaf. Each opens the corresponding FDES catalogue.",
+      "photoCredits": {
+        "fdes-residuals.jpg": "Reused industrial waste material, NASA/Kim Shiflett (2013-1813)",
+        "fdes-extreme-events.jpg": "Tropical cyclone photographed from the International Space Station, NASA (ISS005-E-15375)"
+      }
     },
     "breadcrumb": [
       {
