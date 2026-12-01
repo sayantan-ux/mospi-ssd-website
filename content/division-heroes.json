@@ -28,7 +28,7 @@
     ],
     "art": {
       "alt": "A wheel of 17 photographs, one for each Sustainable Development Goal, each tinted in its Goal colour",
-      "concept": "A wheel of 17 photographs, one per Goal, each duotone-tinted in its official Goal colour. Centre shows \"17 Goals\"; hovering or focusing a slice dims the others, lifts it 3.5% and shows \"Goal N\" plus the Goal name in the centre. Floating labels: \"Progress Report 2026, Released on 29 June\" and \"277 national indicators\".",
+      "concept": "A wheel of 17 photographs, one per Goal, each duotone-tinted in its official Goal colour. Centre shows \"17 Goals\"; hovering or focusing a slice dims the others, lifts it 3.5% and shows \"Goal N\" plus the Goal name in the centre.",
       "goals": [
         {
           "goal": 1,
